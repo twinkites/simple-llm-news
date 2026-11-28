@@ -4,7 +4,7 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Sat, 28 Nov 2026 08:01:52 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 20:17:09 +0000</lastBuildDate>
     <item>
       <title>LLM agents work for their parent companies, not for you</title>
       <link>https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/</link>
@@ -22,11 +22,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM</title>
-      <link>https://github.com/graphvein/graphvein/</link>
-      <guid isPermaLink="false">https://github.com/graphvein/graphvein/</guid>
+      <title>LLM assisted reverse engineering</title>
+      <link>https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering</link>
+      <guid isPermaLink="false">https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering</guid>
       <category>model</category>
-      <pubDate>Thu, 26 Nov 2026 16:36:38 +0000</pubDate>
+      <pubDate>Wed, 18 Nov 2026 22:29:13 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -38,11 +38,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>QDA: Closed-Loop LLM Quantization Design with Agents</title>
-      <link>https://mit-han-lab.github.io/qda-blog/</link>
-      <guid isPermaLink="false">https://mit-han-lab.github.io/qda-blog/</guid>
+      <title>Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM</title>
+      <link>https://github.com/graphvein/graphvein/</link>
+      <guid isPermaLink="false">https://github.com/graphvein/graphvein/</guid>
       <category>model</category>
-      <pubDate>Fri, 27 Nov 2026 00:09:05 +0000</pubDate>
+      <pubDate>Thu, 26 Nov 2026 16:36:38 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -51,6 +51,14 @@
       <guid isPermaLink="false">https://micahflee.com/heres-how-anyone-can-easily-use-private-open-weight-models/</guid>
       <category>model</category>
       <pubDate>Sat, 21 Nov 2026 12:11:54 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>QDA: Closed-Loop LLM Quantization Design with Agents</title>
+      <link>https://mit-han-lab.github.io/qda-blog/</link>
+      <guid isPermaLink="false">https://mit-han-lab.github.io/qda-blog/</guid>
+      <category>model</category>
+      <pubDate>Fri, 27 Nov 2026 00:09:05 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -86,19 +94,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference</title>
-      <link>https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin</guid>
-      <category>model</category>
-      <pubDate>Thu, 26 Nov 2026 05:05:36 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
       <title>Show HN: A SoTA open-weight looped decision model</title>
       <link>https://www.novyn.ai/blog/announcing-novyn-looped-decision-0.9/</link>
       <guid isPermaLink="false">https://www.novyn.ai/blog/announcing-novyn-looped-decision-0.9/</guid>
       <category>model</category>
       <pubDate>Tue, 24 Nov 2026 00:21:36 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</title>
+      <link>https://malspark.com/blog/malicious-gguf-models-hugging-face/</link>
+      <guid isPermaLink="false">https://malspark.com/blog/malicious-gguf-models-hugging-face/</guid>
+      <category>security</category>
+      <pubDate>Sat, 28 Nov 2026 11:57:04 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -126,11 +134,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>54% faster LLM token generation by removing the Linux OS and llama.cpp</title>
-      <link>https://twitter.com/superalesha/status/2125682626056839259</link>
-      <guid isPermaLink="false">https://twitter.com/superalesha/status/2125682626056839259</guid>
+      <title>Show HN: Ramgod – Run MoE LLMs bigger than RAM on an 8GB Mac, 3-5x llama.cpp</title>
+      <link>https://github.com/Ri4dH/ramgod</link>
+      <guid isPermaLink="false">https://github.com/Ri4dH/ramgod</guid>
       <category>harness</category>
-      <pubDate>Sat, 28 Nov 2026 05:30:51 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 16:02:11 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -142,6 +150,38 @@
       <source>hn</source>
     </item>
     <item>
+      <title>54% faster LLM token generation by removing the Linux OS and llama.cpp</title>
+      <link>https://twitter.com/superalesha/status/2125682626056839259</link>
+      <guid isPermaLink="false">https://twitter.com/superalesha/status/2125682626056839259</guid>
+      <category>harness</category>
+      <pubDate>Sat, 28 Nov 2026 05:30:51 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>llama.cpp: b12835</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12835</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12835</guid>
+      <category>harness</category>
+      <pubDate>Sat, 28 Nov 2026 17:11:24 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b12839: HIP: implement a ddp path for sum reduction operator (#32215)</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12839</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12839</guid>
+      <category>harness</category>
+      <pubDate>Sat, 28 Nov 2026 14:28:54 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b12836: HIP: few-row MMQ with WMMA for RDNA3.5 (#32224)</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12836</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12836</guid>
+      <category>harness</category>
+      <pubDate>Sat, 28 Nov 2026 12:27:36 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
       <title>Sandboxed AI models talk via GPU rounding errors on shared vLLM servers</title>
       <link>https://www.tomshardware.com/tech-industry/artificial-intelligence/sandboxed-ai-models-secretly-talk-via-gpu-rounding-errors-on-shared-vllm-servers-with-no-network-or-shared-files-colluding-watchdog-let-all-354-attacks-slip-through</link>
       <guid isPermaLink="false">https://www.tomshardware.com/tech-industry/artificial-intelligence/sandboxed-ai-models-secretly-talk-via-gpu-rounding-errors-on-shared-vllm-servers-with-no-network-or-shared-files-colluding-watchdog-let-all-354-attacks-slip-through</guid>
@@ -150,27 +190,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b12823</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12823</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12823</guid>
-      <category>harness</category>
-      <pubDate>Sat, 28 Nov 2026 01:28:25 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b12822</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12822</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12822</guid>
-      <category>harness</category>
-      <pubDate>Sat, 28 Nov 2026 01:11:52 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
       <title>ShrinkLoop – Local MLX proxy and RLVR/GRPO trainer for verifiable LLM tasks</title>
       <link>https://shrinkloop.com/demo</link>
       <guid isPermaLink="false">https://shrinkloop.com/demo</guid>
       <category>harness</category>
       <pubDate>Fri, 27 Nov 2026 17:37:20 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>RustingStrata – Pure Rust LLM GGUF Engine, Runs Models &gt; VRAM on CUDA and Vulkan</title>
+      <link>https://github.com/RustingStudio/RustingStrata</link>
+      <guid isPermaLink="false">https://github.com/RustingStudio/RustingStrata</guid>
+      <category>harness</category>
+      <pubDate>Thu, 26 Nov 2026 18:21:05 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -188,30 +220,6 @@
       <category>harness</category>
       <pubDate>Fri, 27 Nov 2026 21:06:59 +0000</pubDate>
       <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b12826</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12826</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12826</guid>
-      <category>harness</category>
-      <pubDate>Fri, 27 Nov 2026 19:28:53 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>RustingStrata – Pure Rust LLM GGUF Engine, Runs Models &gt; VRAM on CUDA and Vulkan</title>
-      <link>https://github.com/RustingStudio/RustingStrata</link>
-      <guid isPermaLink="false">https://github.com/RustingStudio/RustingStrata</guid>
-      <category>harness</category>
-      <pubDate>Thu, 26 Nov 2026 18:21:05 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>vLLM-GR: Efficient Inference for Generative Recommendation</title>
-      <link>https://vllm.ai/blog/2026-11-24-vllm-gr-announcement</link>
-      <guid isPermaLink="false">https://vllm.ai/blog/2026-11-24-vllm-gr-announcement</guid>
-      <category>harness</category>
-      <pubDate>Thu, 26 Nov 2026 02:47:01 +0000</pubDate>
-      <source>hn</source>
     </item>
   </channel>
 </rss>

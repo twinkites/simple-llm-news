@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-28T08:01:52.886662+00:00",
+  "generated_at": "2026-11-28T20:17:09.545301+00:00",
   "sections": {
     "model": [
       {
         "title": "LLM agents work for their parent companies, not for you",
         "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
         "source": "hn",
-        "score": 1032,
+        "score": 1033,
         "published": "2026-11-24T12:40:15Z",
         "truthiness": {
           "label": "green",
@@ -25,14 +25,14 @@
         }
       },
       {
-        "title": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
-        "url": "https://github.com/graphvein/graphvein/",
+        "title": "LLM assisted reverse engineering",
+        "url": "https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering",
         "source": "hn",
-        "score": 3,
-        "published": "2026-11-26T16:36:38Z",
+        "score": 318,
+        "published": "2026-11-18T22:29:13Z",
         "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 318 points)"
         }
       },
       {
@@ -47,14 +47,14 @@
         }
       },
       {
-        "title": "QDA: Closed-Loop LLM Quantization Design with Agents",
-        "url": "https://mit-han-lab.github.io/qda-blog/",
+        "title": "Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM",
+        "url": "https://github.com/graphvein/graphvein/",
         "source": "hn",
-        "score": 1,
-        "published": "2026-11-27T00:09:05Z",
+        "score": 3,
+        "published": "2026-11-26T16:36:38Z",
         "truthiness": {
           "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
         }
       },
       {
@@ -66,6 +66,17 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 25 points)"
+        }
+      },
+      {
+        "title": "QDA: Closed-Loop LLM Quantization Design with Agents",
+        "url": "https://mit-han-lab.github.io/qda-blog/",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-11-27T00:09:05Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
       {
@@ -113,17 +124,6 @@
         }
       },
       {
-        "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-        "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-11-26T05:05:36+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "Show HN: A SoTA open-weight looped decision model",
         "url": "https://www.novyn.ai/blog/announcing-novyn-looped-decision-0.9/",
         "source": "hn",
@@ -136,6 +136,17 @@
       }
     ],
     "security": [
+      {
+        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+        "source": "hn",
+        "score": 202,
+        "published": "2026-11-28T11:57:04Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 202 points)"
+        }
+      },
       {
         "title": "Prompt injection in a job application makes AI recruiting agents leak salaries",
         "url": "https://vortner.de/blog/prompt-injection-job-application",
@@ -164,7 +175,7 @@
         "title": "AMD-specific fork of llama.cpp",
         "url": "https://devnull.land/amd-specific-llama-cpp",
         "source": "hn",
-        "score": 442,
+        "score": 445,
         "published": "2026-11-26T17:11:29Z",
         "truthiness": {
           "label": "green",
@@ -172,10 +183,32 @@
         }
       },
       {
+        "title": "Show HN: Ramgod – Run MoE LLMs bigger than RAM on an 8GB Mac, 3-5x llama.cpp",
+        "url": "https://github.com/Ri4dH/ramgod",
+        "source": "hn",
+        "score": 4,
+        "published": "2026-11-28T16:02:11Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
+        }
+      },
+      {
+        "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
+        "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
+        "source": "hn",
+        "score": 62,
+        "published": "2026-11-27T18:59:55Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
+        }
+      },
+      {
         "title": "54% faster LLM token generation by removing the Linux OS and llama.cpp",
         "url": "https://twitter.com/superalesha/status/2125682626056839259",
         "source": "hn",
-        "score": 7,
+        "score": 14,
         "published": "2026-11-28T05:30:51Z",
         "truthiness": {
           "label": "red",
@@ -183,14 +216,36 @@
         }
       },
       {
-        "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-        "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
-        "source": "hn",
-        "score": 54,
-        "published": "2026-11-27T18:59:55Z",
+        "title": "llama.cpp: b12835",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12835",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-11-28T17:11:24+00:00",
         "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b12839: HIP: implement a ddp path for sum reduction operator (#32215)",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12839",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-11-28T14:28:54+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b12836: HIP: few-row MMQ with WMMA for RDNA3.5 (#32224)",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12836",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-11-28T12:27:36+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
@@ -205,28 +260,6 @@
         }
       },
       {
-        "title": "llama.cpp: b12823",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12823",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-11-28T01:28:25+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b12822",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12822",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-11-28T01:11:52+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "ShrinkLoop – Local MLX proxy and RLVR/GRPO trainer for verifiable LLM tasks",
         "url": "https://shrinkloop.com/demo",
         "source": "hn",
@@ -235,6 +268,17 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "RustingStrata – Pure Rust LLM GGUF Engine, Runs Models > VRAM on CUDA and Vulkan",
+        "url": "https://github.com/RustingStudio/RustingStrata",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-11-26T18:21:05Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -257,39 +301,6 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b12826",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12826",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-11-27T19:28:53+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "RustingStrata – Pure Rust LLM GGUF Engine, Runs Models > VRAM on CUDA and Vulkan",
-        "url": "https://github.com/RustingStudio/RustingStrata",
-        "source": "hn",
-        "score": 3,
-        "published": "2026-11-26T18:21:05Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
-        "title": "vLLM-GR: Efficient Inference for Generative Recommendation",
-        "url": "https://vllm.ai/blog/2026-11-24-vllm-gr-announcement",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-11-26T02:47:01Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       }
     ]
