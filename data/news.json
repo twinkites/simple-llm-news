@@ -1,18 +1,7 @@
 {
-  "generated_at": "2026-11-29T07:40:28.038575+00:00",
+  "generated_at": "2026-11-29T20:41:33.363460+00:00",
   "sections": {
     "model": [
-      {
-        "title": "Show HN: laiaric-open – Fast, open-weight text-to-JSON model",
-        "url": "https://github.com/raycollabs/laiaric",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-11-29T06:36:08Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
       {
         "title": "LLM agents work for their parent companies, not for you",
         "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
@@ -25,6 +14,39 @@
         }
       },
       {
+        "title": "Show HN: AAMT v0.7 – Local WebGPU LLM and Diffusion CLI/SDK for Node.js",
+        "url": "https://www.npmjs.com/package/@asamanthinks/aamt",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-11-29T18:22:55Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Show HN: I built a game where you are an LLM's subagent",
+        "url": "https://github.com/gulivan/worker755",
+        "source": "hn",
+        "score": 363,
+        "published": "2026-11-22T13:56:58Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 309 points)"
+        }
+      },
+      {
+        "title": "Show HN: laiaric-open – Fast, open-weight text-to-JSON model",
+        "url": "https://github.com/raycollabs/laiaric",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-11-29T06:36:08Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
         "title": "Show HN: Compunity – Local LLM with Monitoring",
         "url": "https://compunity.ai/",
         "source": "hn",
@@ -33,28 +55,6 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
-        "title": "Show HN: I built a game where you are an LLM's subagent",
-        "url": "https://github.com/gulivan/worker755",
-        "source": "hn",
-        "score": 362,
-        "published": "2026-11-22T13:56:58Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 309 points)"
-        }
-      },
-      {
-        "title": "Top open problems in mathematics ranked by LLM-assessed importance",
-        "url": "https://www.proofatlas.ai/open-problems/",
-        "source": "hn",
-        "score": 106,
-        "published": "2026-11-25T03:01:36Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 106 points)"
         }
       },
       {
@@ -113,6 +113,17 @@
         }
       },
       {
+        "title": "Show HN: `please-cli`, a local LLM with SSH socket bridging and a Metal 4 engine",
+        "url": "https://github.com/xhjkl/please",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-11-23T16:53:23Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+        }
+      },
+      {
         "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
         "url": "https://huggingface.co/blog/video-trainium3",
         "source": "rss",
@@ -122,17 +133,6 @@
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
-      },
-      {
-        "title": "Six local-first Python engines for 10M-cell PII, LLM security and SEO",
-        "url": "https://www.sideprojectors.com/user/profile/288750",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-11-25T19:49:46Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
       }
     ],
     "security": [
@@ -140,7 +140,7 @@
         "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
         "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
         "source": "hn",
-        "score": 302,
+        "score": 317,
         "published": "2026-11-28T11:57:04Z",
         "truthiness": {
           "label": "green",
@@ -183,17 +183,6 @@
     ],
     "harness": [
       {
-        "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
-        "url": "https://github.com/webbrain-one/webbrain",
-        "source": "hn",
-        "score": 24,
-        "published": "2026-11-29T02:52:45Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 24 points)"
-        }
-      },
-      {
         "title": "AMD-specific fork of llama.cpp",
         "url": "https://devnull.land/amd-specific-llama-cpp",
         "source": "hn",
@@ -205,14 +194,80 @@
         }
       },
       {
+        "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+        "url": "https://github.com/webbrain-one/webbrain",
+        "source": "hn",
+        "score": 28,
+        "published": "2026-11-29T02:52:45Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 24 points)"
+        }
+      },
+      {
+        "title": "I built Veltra: a custom C++20 CPU inference engine for local LLMs",
+        "url": "https://github.com/MrRetslav/veltra-public",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-11-29T16:34:40Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "llama.cpp: b12849",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12849",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-11-29T18:19:13+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b12847",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12847",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-11-29T18:16:20+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
         "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
         "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
         "source": "hn",
-        "score": 62,
+        "score": 64,
         "published": "2026-11-27T18:59:55Z",
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
+        }
+      },
+      {
+        "title": "llama.cpp: b12846",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12846",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-11-29T17:19:20+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "Why JSON escaping broke llama.cpp prompt lookup (79% –> 11%), but not native MTP",
+        "url": "https://l8w8.github.io/videos/json-escaping-prompt-lookup-vs-mtp/",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-11-29T13:17:29Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
       {
@@ -249,39 +304,6 @@
         }
       },
       {
-        "title": "llama.cpp: b12843",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12843",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-11-28T22:35:15+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b12842",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12842",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-11-28T22:02:57+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b12840",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12840",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-11-28T21:43:29+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "Sandboxed AI models talk via GPU rounding errors on shared vLLM servers",
         "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/sandboxed-ai-models-secretly-talk-via-gpu-rounding-errors-on-shared-vllm-servers-with-no-network-or-shared-files-colluding-watchdog-let-all-354-attacks-slip-through",
         "source": "hn",
@@ -290,28 +312,6 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
-        }
-      },
-      {
-        "title": "ShrinkLoop – Local MLX proxy and RLVR/GRPO trainer for verifiable LLM tasks",
-        "url": "https://shrinkloop.com/demo",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-11-27T17:37:20Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
-        "title": "RustingStrata – Pure Rust LLM GGUF Engine, Runs Models > VRAM on CUDA and Vulkan",
-        "url": "https://github.com/RustingStudio/RustingStrata",
-        "source": "hn",
-        "score": 3,
-        "published": "2026-11-26T18:21:05Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       }
     ]
