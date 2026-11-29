@@ -4,13 +4,29 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Sat, 28 Nov 2026 20:17:09 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 07:40:28 +0000</lastBuildDate>
+    <item>
+      <title>Show HN: laiaric-open – Fast, open-weight text-to-JSON model</title>
+      <link>https://github.com/raycollabs/laiaric</link>
+      <guid isPermaLink="false">https://github.com/raycollabs/laiaric</guid>
+      <category>model</category>
+      <pubDate>Sun, 29 Nov 2026 06:36:08 +0000</pubDate>
+      <source>hn</source>
+    </item>
     <item>
       <title>LLM agents work for their parent companies, not for you</title>
       <link>https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/</link>
       <guid isPermaLink="false">https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/</guid>
       <category>model</category>
       <pubDate>Tue, 24 Nov 2026 12:40:15 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Show HN: Compunity – Local LLM with Monitoring</title>
+      <link>https://compunity.ai/</link>
+      <guid isPermaLink="false">https://compunity.ai/</guid>
+      <category>model</category>
+      <pubDate>Sun, 29 Nov 2026 01:08:03 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -22,11 +38,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>LLM assisted reverse engineering</title>
-      <link>https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering</link>
-      <guid isPermaLink="false">https://www.slowchronicle.com/posts/llm-assisted-reverse-engineering</guid>
+      <title>Top open problems in mathematics ranked by LLM-assessed importance</title>
+      <link>https://www.proofatlas.ai/open-problems/</link>
+      <guid isPermaLink="false">https://www.proofatlas.ai/open-problems/</guid>
       <category>model</category>
-      <pubDate>Wed, 18 Nov 2026 22:29:13 +0000</pubDate>
+      <pubDate>Wed, 25 Nov 2026 03:01:36 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -38,19 +54,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM</title>
-      <link>https://github.com/graphvein/graphvein/</link>
-      <guid isPermaLink="false">https://github.com/graphvein/graphvein/</guid>
-      <category>model</category>
-      <pubDate>Thu, 26 Nov 2026 16:36:38 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Anyone can easily use private, open weight models</title>
       <link>https://micahflee.com/heres-how-anyone-can-easily-use-private-open-weight-models/</link>
       <guid isPermaLink="false">https://micahflee.com/heres-how-anyone-can-easily-use-private-open-weight-models/</guid>
       <category>model</category>
       <pubDate>Sat, 21 Nov 2026 12:11:54 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM</title>
+      <link>https://github.com/graphvein/graphvein/</link>
+      <guid isPermaLink="false">https://github.com/graphvein/graphvein/</guid>
+      <category>model</category>
+      <pubDate>Thu, 26 Nov 2026 16:36:38 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -86,27 +102,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: `please-cli`, a local LLM with SSH socket bridging and a Metal 4 engine</title>
-      <link>https://github.com/xhjkl/please</link>
-      <guid isPermaLink="false">https://github.com/xhjkl/please</guid>
-      <category>model</category>
-      <pubDate>Mon, 23 Nov 2026 16:53:23 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: A SoTA open-weight looped decision model</title>
-      <link>https://www.novyn.ai/blog/announcing-novyn-looped-decision-0.9/</link>
-      <guid isPermaLink="false">https://www.novyn.ai/blog/announcing-novyn-looped-decision-0.9/</guid>
-      <category>model</category>
-      <pubDate>Tue, 24 Nov 2026 00:21:36 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</title>
       <link>https://malspark.com/blog/malicious-gguf-models-hugging-face/</link>
       <guid isPermaLink="false">https://malspark.com/blog/malicious-gguf-models-hugging-face/</guid>
       <category>security</category>
       <pubDate>Sat, 28 Nov 2026 11:57:04 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Show HN: Appstore for your AI (that also checks for malware)</title>
+      <link>https://calyban.com/</link>
+      <guid isPermaLink="false">https://calyban.com/</guid>
+      <category>security</category>
+      <pubDate>Sun, 29 Nov 2026 05:27:07 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -126,19 +134,19 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)</title>
+      <link>https://github.com/webbrain-one/webbrain</link>
+      <guid isPermaLink="false">https://github.com/webbrain-one/webbrain</guid>
+      <category>harness</category>
+      <pubDate>Sun, 29 Nov 2026 02:52:45 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>AMD-specific fork of llama.cpp</title>
       <link>https://devnull.land/amd-specific-llama-cpp</link>
       <guid isPermaLink="false">https://devnull.land/amd-specific-llama-cpp</guid>
       <category>harness</category>
       <pubDate>Thu, 26 Nov 2026 17:11:29 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: Ramgod – Run MoE LLMs bigger than RAM on an 8GB Mac, 3-5x llama.cpp</title>
-      <link>https://github.com/Ri4dH/ramgod</link>
-      <guid isPermaLink="false">https://github.com/Ri4dH/ramgod</guid>
-      <category>harness</category>
-      <pubDate>Sat, 28 Nov 2026 16:02:11 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -158,27 +166,43 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b12835</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12835</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12835</guid>
+      <title>Show HN: Ramgod – Run MoE LLMs bigger than RAM on an 8GB Mac, 3-5x llama.cpp</title>
+      <link>https://github.com/Ri4dH/ramgod</link>
+      <guid isPermaLink="false">https://github.com/Ri4dH/ramgod</guid>
       <category>harness</category>
-      <pubDate>Sat, 28 Nov 2026 17:11:24 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 16:02:11 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>ollama: v0.40.20</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0</guid>
+      <category>harness</category>
+      <pubDate>Sat, 28 Nov 2026 23:06:39 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b12839: HIP: implement a ddp path for sum reduction operator (#32215)</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12839</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12839</guid>
+      <title>llama.cpp: b12843</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12843</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12843</guid>
       <category>harness</category>
-      <pubDate>Sat, 28 Nov 2026 14:28:54 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 22:35:15 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b12836: HIP: few-row MMQ with WMMA for RDNA3.5 (#32224)</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12836</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12836</guid>
+      <title>llama.cpp: b12842</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12842</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12842</guid>
       <category>harness</category>
-      <pubDate>Sat, 28 Nov 2026 12:27:36 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 22:02:57 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b12840</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12840</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12840</guid>
+      <category>harness</category>
+      <pubDate>Sat, 28 Nov 2026 21:43:29 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -204,22 +228,6 @@
       <category>harness</category>
       <pubDate>Thu, 26 Nov 2026 18:21:05 +0000</pubDate>
       <source>hn</source>
-    </item>
-    <item>
-      <title>ollama: v0.40.19</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.19</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.19</guid>
-      <category>harness</category>
-      <pubDate>Fri, 27 Nov 2026 21:47:32 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>ollama: v0.40.20-rc0</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0</guid>
-      <category>harness</category>
-      <pubDate>Fri, 27 Nov 2026 21:06:59 +0000</pubDate>
-      <source>rss</source>
     </item>
   </channel>
 </rss>
