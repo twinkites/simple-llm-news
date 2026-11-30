@@ -4,7 +4,7 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 20:41:33 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 08:38:40 +0000</lastBuildDate>
     <item>
       <title>LLM agents work for their parent companies, not for you</title>
       <link>https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/</link>
@@ -14,19 +14,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: AAMT v0.7 – Local WebGPU LLM and Diffusion CLI/SDK for Node.js</title>
-      <link>https://www.npmjs.com/package/@asamanthinks/aamt</link>
-      <guid isPermaLink="false">https://www.npmjs.com/package/@asamanthinks/aamt</guid>
-      <category>model</category>
-      <pubDate>Sun, 29 Nov 2026 18:22:55 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Show HN: I built a game where you are an LLM&#x27;s subagent</title>
       <link>https://github.com/gulivan/worker755</link>
       <guid isPermaLink="false">https://github.com/gulivan/worker755</guid>
       <category>model</category>
       <pubDate>Sun, 22 Nov 2026 13:56:58 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Show HN: AAMT v0.7 – Local WebGPU LLM and Diffusion CLI/SDK for Node.js</title>
+      <link>https://www.npmjs.com/package/@asamanthinks/aamt</link>
+      <guid isPermaLink="false">https://www.npmjs.com/package/@asamanthinks/aamt</guid>
+      <category>model</category>
+      <pubDate>Sun, 29 Nov 2026 18:22:55 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -94,12 +94,12 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Taking Trainium3 to the Track: Generating Videos with LTX-2.5</title>
-      <link>https://huggingface.co/blog/video-trainium3</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/video-trainium3</guid>
+      <title>Six local-first Python engines for 10M-cell PII, LLM security and SEO</title>
+      <link>https://www.sideprojectors.com/user/profile/288750</link>
+      <guid isPermaLink="false">https://www.sideprojectors.com/user/profile/288750</guid>
       <category>model</category>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <source>rss</source>
+      <pubDate>Wed, 25 Nov 2026 19:49:46 +0000</pubDate>
+      <source>hn</source>
     </item>
     <item>
       <title>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</title>
@@ -126,12 +126,28 @@
       <source>hn</source>
     </item>
     <item>
-      <title>AI Agent Authorization That Limits the Damage of Prompt Injection</title>
-      <link>https://www.stackbuilders.com/insights/ai-agent-authorization-that-limits-the-damage-of-prompt-injection/</link>
-      <guid isPermaLink="false">https://www.stackbuilders.com/insights/ai-agent-authorization-that-limits-the-damage-of-prompt-injection/</guid>
-      <category>security</category>
-      <pubDate>Thu, 19 Nov 2026 21:55:07 +0000</pubDate>
-      <source>hn</source>
+      <title>llama.cpp: b12858</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12858</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12858</guid>
+      <category>harness</category>
+      <pubDate>Mon, 30 Nov 2026 08:30:53 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b12857</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12857</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12857</guid>
+      <category>harness</category>
+      <pubDate>Mon, 30 Nov 2026 07:54:01 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b12859: ggml : clean up FA bias API (#33178)</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12859</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12859</guid>
+      <category>harness</category>
+      <pubDate>Mon, 30 Nov 2026 07:39:56 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>AMD-specific fork of llama.cpp</title>
@@ -150,30 +166,6 @@
       <source>hn</source>
     </item>
     <item>
-      <title>I built Veltra: a custom C++20 CPU inference engine for local LLMs</title>
-      <link>https://github.com/MrRetslav/veltra-public</link>
-      <guid isPermaLink="false">https://github.com/MrRetslav/veltra-public</guid>
-      <category>harness</category>
-      <pubDate>Sun, 29 Nov 2026 16:34:40 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>llama.cpp: b12849</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12849</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12849</guid>
-      <category>harness</category>
-      <pubDate>Sun, 29 Nov 2026 18:19:13 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b12847</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12847</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12847</guid>
-      <category>harness</category>
-      <pubDate>Sun, 29 Nov 2026 18:16:20 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
       <title>Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10</title>
       <link>https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/</link>
       <guid isPermaLink="false">https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/</guid>
@@ -182,19 +174,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b12846</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12846</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12846</guid>
+      <title>I built Veltra: a custom C++20 CPU inference engine for local LLMs</title>
+      <link>https://github.com/MrRetslav/veltra-public</link>
+      <guid isPermaLink="false">https://github.com/MrRetslav/veltra-public</guid>
       <category>harness</category>
-      <pubDate>Sun, 29 Nov 2026 17:19:20 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>Why JSON escaping broke llama.cpp prompt lookup (79% –&gt; 11%), but not native MTP</title>
-      <link>https://l8w8.github.io/videos/json-escaping-prompt-lookup-vs-mtp/</link>
-      <guid isPermaLink="false">https://l8w8.github.io/videos/json-escaping-prompt-lookup-vs-mtp/</guid>
-      <category>harness</category>
-      <pubDate>Sun, 29 Nov 2026 13:17:29 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 16:34:40 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -206,11 +190,27 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Why JSON escaping broke llama.cpp prompt lookup (79% –&gt; 11%), but not native MTP</title>
+      <link>https://l8w8.github.io/videos/json-escaping-prompt-lookup-vs-mtp/</link>
+      <guid isPermaLink="false">https://l8w8.github.io/videos/json-escaping-prompt-lookup-vs-mtp/</guid>
+      <category>harness</category>
+      <pubDate>Sun, 29 Nov 2026 13:17:29 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>Show HN: Ramgod – Run MoE LLMs bigger than RAM on an 8GB Mac, 3-5x llama.cpp</title>
       <link>https://github.com/Ri4dH/ramgod</link>
       <guid isPermaLink="false">https://github.com/Ri4dH/ramgod</guid>
       <category>harness</category>
       <pubDate>Sat, 28 Nov 2026 16:02:11 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Sandboxed AI models talk via GPU rounding errors on shared vLLM servers</title>
+      <link>https://www.tomshardware.com/tech-industry/artificial-intelligence/sandboxed-ai-models-secretly-talk-via-gpu-rounding-errors-on-shared-vllm-servers-with-no-network-or-shared-files-colluding-watchdog-let-all-354-attacks-slip-through</link>
+      <guid isPermaLink="false">https://www.tomshardware.com/tech-industry/artificial-intelligence/sandboxed-ai-models-secretly-talk-via-gpu-rounding-errors-on-shared-vllm-servers-with-no-network-or-shared-files-colluding-watchdog-let-all-354-attacks-slip-through</guid>
+      <category>harness</category>
+      <pubDate>Fri, 27 Nov 2026 18:40:22 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -220,14 +220,6 @@
       <category>harness</category>
       <pubDate>Sat, 28 Nov 2026 23:06:39 +0000</pubDate>
       <source>rss</source>
-    </item>
-    <item>
-      <title>Sandboxed AI models talk via GPU rounding errors on shared vLLM servers</title>
-      <link>https://www.tomshardware.com/tech-industry/artificial-intelligence/sandboxed-ai-models-secretly-talk-via-gpu-rounding-errors-on-shared-vllm-servers-with-no-network-or-shared-files-colluding-watchdog-let-all-354-attacks-slip-through</link>
-      <guid isPermaLink="false">https://www.tomshardware.com/tech-industry/artificial-intelligence/sandboxed-ai-models-secretly-talk-via-gpu-rounding-errors-on-shared-vllm-servers-with-no-network-or-shared-files-colluding-watchdog-let-all-354-attacks-slip-through</guid>
-      <category>harness</category>
-      <pubDate>Fri, 27 Nov 2026 18:40:22 +0000</pubDate>
-      <source>hn</source>
     </item>
   </channel>
 </rss>
