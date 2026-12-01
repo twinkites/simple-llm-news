@@ -4,7 +4,15 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 08:38:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 02:27:17 +0000</lastBuildDate>
+    <item>
+      <title>I built an LLM where Gemini 4 wrote the initial weights as code</title>
+      <link>https://weights-as-code.pages.dev/</link>
+      <guid isPermaLink="false">https://weights-as-code.pages.dev/</guid>
+      <category>model</category>
+      <pubDate>Mon, 30 Nov 2026 13:00:19 +0000</pubDate>
+      <source>hn</source>
+    </item>
     <item>
       <title>LLM agents work for their parent companies, not for you</title>
       <link>https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/</link>
@@ -12,6 +20,38 @@
       <category>model</category>
       <pubDate>Tue, 24 Nov 2026 12:40:15 +0000</pubDate>
       <source>hn</source>
+    </item>
+    <item>
+      <title>(Probably) SOTA AI image detector open weights model</title>
+      <link>https://huggingface.co/mesmertech/mesmer-ai-image-detector</link>
+      <guid isPermaLink="false">https://huggingface.co/mesmertech/mesmer-ai-image-detector</guid>
+      <category>model</category>
+      <pubDate>Mon, 30 Nov 2026 23:20:56 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Chinese giants use only local tech on best open-weight model to date</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239</link>
+      <guid isPermaLink="false">https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239</guid>
+      <category>model</category>
+      <pubDate>Mon, 30 Nov 2026 12:51:10 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>I needed a tool to for an LLM the design of the app, so I made Mermaid Sketcher</title>
+      <link>https://news.ycombinator.com/item?id=50705172</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50705172</guid>
+      <category>model</category>
+      <pubDate>Mon, 30 Nov 2026 19:50:31 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>State of Open Source on Hugging Face: Fall 2026</title>
+      <link>https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026</guid>
+      <category>model</category>
+      <pubDate>Mon, 30 Nov 2026 22:15:02 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>Show HN: I built a game where you are an LLM&#x27;s subagent</title>
@@ -22,12 +62,28 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: AAMT v0.7 – Local WebGPU LLM and Diffusion CLI/SDK for Node.js</title>
-      <link>https://www.npmjs.com/package/@asamanthinks/aamt</link>
-      <guid isPermaLink="false">https://www.npmjs.com/package/@asamanthinks/aamt</guid>
+      <title>Show HN: PocketRL – Train a 7B LLM with RL on one RTX 5090 for $4.71</title>
+      <link>https://github.com/dualverse-ai/pocketrl</link>
+      <guid isPermaLink="false">https://github.com/dualverse-ai/pocketrl</guid>
       <category>model</category>
-      <pubDate>Sun, 29 Nov 2026 18:22:55 +0000</pubDate>
+      <pubDate>Mon, 30 Nov 2026 15:18:07 +0000</pubDate>
       <source>hn</source>
+    </item>
+    <item>
+      <title>Introducing Olmicro: Small, efficient hybrid models built in the open</title>
+      <link>https://huggingface.co/blog/allenai/olmicro</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/allenai/olmicro</guid>
+      <category>model</category>
+      <pubDate>Mon, 30 Nov 2026 16:17:39 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion</title>
+      <link>https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models</guid>
+      <category>model</category>
+      <pubDate>Mon, 30 Nov 2026 15:10:01 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>Show HN: laiaric-open – Fast, open-weight text-to-JSON model</title>
@@ -38,67 +94,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: Compunity – Local LLM with Monitoring</title>
-      <link>https://compunity.ai/</link>
-      <guid isPermaLink="false">https://compunity.ai/</guid>
+      <title>Show HN: AAMT v0.7 – Local WebGPU LLM and Diffusion CLI/SDK for Node.js</title>
+      <link>https://www.npmjs.com/package/@asamanthinks/aamt</link>
+      <guid isPermaLink="false">https://www.npmjs.com/package/@asamanthinks/aamt</guid>
       <category>model</category>
-      <pubDate>Sun, 29 Nov 2026 01:08:03 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Kolibri 1.1: English-German open-weight model with sparse attention</title>
-      <link>https://aleph-alpha.com/en/blog/kolibri-1-1/</link>
-      <guid isPermaLink="false">https://aleph-alpha.com/en/blog/kolibri-1-1/</guid>
-      <category>model</category>
-      <pubDate>Mon, 23 Nov 2026 15:08:43 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Anyone can easily use private, open weight models</title>
-      <link>https://micahflee.com/heres-how-anyone-can-easily-use-private-open-weight-models/</link>
-      <guid isPermaLink="false">https://micahflee.com/heres-how-anyone-can-easily-use-private-open-weight-models/</guid>
-      <category>model</category>
-      <pubDate>Sat, 21 Nov 2026 12:11:54 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: Graphvein – Trace calls to handlers and tables across repos, no LLM</title>
-      <link>https://github.com/graphvein/graphvein/</link>
-      <guid isPermaLink="false">https://github.com/graphvein/graphvein/</guid>
-      <category>model</category>
-      <pubDate>Thu, 26 Nov 2026 16:36:38 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>QDA: Closed-Loop LLM Quantization Design with Agents</title>
-      <link>https://mit-han-lab.github.io/qda-blog/</link>
-      <guid isPermaLink="false">https://mit-han-lab.github.io/qda-blog/</guid>
-      <category>model</category>
-      <pubDate>Fri, 27 Nov 2026 00:09:05 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Pushing the US Open-Weight Frontier</title>
-      <link>https://www.harvey.ai/blog/applying-the-harvey-tenet-training-recipe-to-us-open-weight-models</link>
-      <guid isPermaLink="false">https://www.harvey.ai/blog/applying-the-harvey-tenet-training-recipe-to-us-open-weight-models</guid>
-      <category>model</category>
-      <pubDate>Thu, 26 Nov 2026 00:17:18 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: `please-cli`, a local LLM with SSH socket bridging and a Metal 4 engine</title>
-      <link>https://github.com/xhjkl/please</link>
-      <guid isPermaLink="false">https://github.com/xhjkl/please</guid>
-      <category>model</category>
-      <pubDate>Mon, 23 Nov 2026 16:53:23 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Six local-first Python engines for 10M-cell PII, LLM security and SEO</title>
-      <link>https://www.sideprojectors.com/user/profile/288750</link>
-      <guid isPermaLink="false">https://www.sideprojectors.com/user/profile/288750</guid>
-      <category>model</category>
-      <pubDate>Wed, 25 Nov 2026 19:49:46 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 18:22:55 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -126,28 +126,12 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b12858</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12858</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12858</guid>
+      <title>Show HN: PocketLLM Lite – open-source Android app that runs GGUF models offline</title>
+      <link>https://github.com/PocketLLM/pocketllm-lite</link>
+      <guid isPermaLink="false">https://github.com/PocketLLM/pocketllm-lite</guid>
       <category>harness</category>
-      <pubDate>Mon, 30 Nov 2026 08:30:53 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b12857</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12857</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12857</guid>
-      <category>harness</category>
-      <pubDate>Mon, 30 Nov 2026 07:54:01 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b12859: ggml : clean up FA bias API (#33178)</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12859</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12859</guid>
-      <category>harness</category>
-      <pubDate>Mon, 30 Nov 2026 07:39:56 +0000</pubDate>
-      <source>rss</source>
+      <pubDate>Mon, 30 Nov 2026 23:21:37 +0000</pubDate>
+      <source>hn</source>
     </item>
     <item>
       <title>AMD-specific fork of llama.cpp</title>
@@ -156,6 +140,38 @@
       <category>harness</category>
       <pubDate>Thu, 26 Nov 2026 17:11:29 +0000</pubDate>
       <source>hn</source>
+    </item>
+    <item>
+      <title>sglang: v1.0.0</title>
+      <link>https://github.com/sgl-project/sglang/releases/tag/v1.0.0</link>
+      <guid isPermaLink="false">https://github.com/sgl-project/sglang/releases/tag/v1.0.0</guid>
+      <category>harness</category>
+      <pubDate>Tue, 01 Dec 2026 00:44:14 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b12886</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12886</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12886</guid>
+      <category>harness</category>
+      <pubDate>Mon, 30 Nov 2026 23:50:42 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b12885</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12885</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12885</guid>
+      <category>harness</category>
+      <pubDate>Mon, 30 Nov 2026 23:27:09 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b12884: llama : allow prism.hadamard folded weights for LFM3 (#33387)</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12884</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12884</guid>
+      <category>harness</category>
+      <pubDate>Mon, 30 Nov 2026 22:58:38 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)</title>
@@ -174,14 +190,6 @@
       <source>hn</source>
     </item>
     <item>
-      <title>I built Veltra: a custom C++20 CPU inference engine for local LLMs</title>
-      <link>https://github.com/MrRetslav/veltra-public</link>
-      <guid isPermaLink="false">https://github.com/MrRetslav/veltra-public</guid>
-      <category>harness</category>
-      <pubDate>Sun, 29 Nov 2026 16:34:40 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>54% faster LLM token generation by removing the Linux OS and llama.cpp</title>
       <link>https://twitter.com/superalesha/status/2125682626056839259</link>
       <guid isPermaLink="false">https://twitter.com/superalesha/status/2125682626056839259</guid>
@@ -190,11 +198,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Why JSON escaping broke llama.cpp prompt lookup (79% –&gt; 11%), but not native MTP</title>
-      <link>https://l8w8.github.io/videos/json-escaping-prompt-lookup-vs-mtp/</link>
-      <guid isPermaLink="false">https://l8w8.github.io/videos/json-escaping-prompt-lookup-vs-mtp/</guid>
+      <title>I built Veltra: a custom C++20 CPU inference engine for local LLMs</title>
+      <link>https://github.com/MrRetslav/veltra-public</link>
+      <guid isPermaLink="false">https://github.com/MrRetslav/veltra-public</guid>
       <category>harness</category>
-      <pubDate>Sun, 29 Nov 2026 13:17:29 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 16:34:40 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -206,20 +214,12 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Sandboxed AI models talk via GPU rounding errors on shared vLLM servers</title>
-      <link>https://www.tomshardware.com/tech-industry/artificial-intelligence/sandboxed-ai-models-secretly-talk-via-gpu-rounding-errors-on-shared-vllm-servers-with-no-network-or-shared-files-colluding-watchdog-let-all-354-attacks-slip-through</link>
-      <guid isPermaLink="false">https://www.tomshardware.com/tech-industry/artificial-intelligence/sandboxed-ai-models-secretly-talk-via-gpu-rounding-errors-on-shared-vllm-servers-with-no-network-or-shared-files-colluding-watchdog-let-all-354-attacks-slip-through</guid>
+      <title>Why JSON escaping broke llama.cpp prompt lookup (79% –&gt; 11%), but not native MTP</title>
+      <link>https://l8w8.github.io/videos/json-escaping-prompt-lookup-vs-mtp/</link>
+      <guid isPermaLink="false">https://l8w8.github.io/videos/json-escaping-prompt-lookup-vs-mtp/</guid>
       <category>harness</category>
-      <pubDate>Fri, 27 Nov 2026 18:40:22 +0000</pubDate>
+      <pubDate>Sun, 29 Nov 2026 13:17:29 +0000</pubDate>
       <source>hn</source>
-    </item>
-    <item>
-      <title>ollama: v0.40.20</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.20-rc0</guid>
-      <category>harness</category>
-      <pubDate>Sat, 28 Nov 2026 23:06:39 +0000</pubDate>
-      <source>rss</source>
     </item>
   </channel>
 </rss>

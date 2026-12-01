@@ -1,0 +1,308 @@
+{
+  "generated_at": "2026-12-01T02:27:17.719310+00:00",
+  "sections": {
+    "model": [
+      {
+        "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+        "url": "https://weights-as-code.pages.dev/",
+        "source": "hn",
+        "score": 484,
+        "published": "2026-11-30T13:00:19Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 484 points)"
+        }
+      },
+      {
+        "title": "LLM agents work for their parent companies, not for you",
+        "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
+        "source": "hn",
+        "score": 1034,
+        "published": "2026-11-24T12:40:15Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 845 points)"
+        }
+      },
+      {
+        "title": "(Probably) SOTA AI image detector open weights model",
+        "url": "https://huggingface.co/mesmertech/mesmer-ai-image-detector",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-11-30T23:20:56Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Chinese giants use only local tech on best open-weight model to date",
+        "url": "https://www.theregister.com/ai-and-ml/2026/11/30/chinese-giants-use-only-local-tech-on-best-open-weight-model-to-date/5313239",
+        "source": "hn",
+        "score": 5,
+        "published": "2026-11-30T12:51:10Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 5 points)"
+        }
+      },
+      {
+        "title": "I needed a tool to for an LLM the design of the app, so I made Mermaid Sketcher",
+        "url": "https://news.ycombinator.com/item?id=50705172",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-11-30T19:50:31Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "State of Open Source on Hugging Face: Fall 2026",
+        "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-11-30T22:15:02+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "Show HN: I built a game where you are an LLM's subagent",
+        "url": "https://github.com/gulivan/worker755",
+        "source": "hn",
+        "score": 363,
+        "published": "2026-11-22T13:56:58Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 309 points)"
+        }
+      },
+      {
+        "title": "Show HN: PocketRL – Train a 7B LLM with RL on one RTX 5090 for $4.71",
+        "url": "https://github.com/dualverse-ai/pocketrl",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-11-30T15:18:07Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+        "url": "https://huggingface.co/blog/allenai/olmicro",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-11-30T16:17:39+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+        "url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-11-30T15:10:01+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "Show HN: laiaric-open – Fast, open-weight text-to-JSON model",
+        "url": "https://github.com/raycollabs/laiaric",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-11-29T06:36:08Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "Show HN: AAMT v0.7 – Local WebGPU LLM and Diffusion CLI/SDK for Node.js",
+        "url": "https://www.npmjs.com/package/@asamanthinks/aamt",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-11-29T18:22:55Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      }
+    ],
+    "security": [
+      {
+        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+        "source": "hn",
+        "score": 323,
+        "published": "2026-11-28T11:57:04Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 202 points)"
+        }
+      },
+      {
+        "title": "Show HN: Appstore for your AI (that also checks for malware)",
+        "url": "https://calyban.com/",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-11-29T05:27:07Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "Prompt injection in a job application makes AI recruiting agents leak salaries",
+        "url": "https://vortner.de/blog/prompt-injection-job-application",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-11-25T14:29:48Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      }
+    ],
+    "harness": [
+      {
+        "title": "Show HN: PocketLLM Lite – open-source Android app that runs GGUF models offline",
+        "url": "https://github.com/PocketLLM/pocketllm-lite",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-11-30T23:21:37Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "AMD-specific fork of llama.cpp",
+        "url": "https://devnull.land/amd-specific-llama-cpp",
+        "source": "hn",
+        "score": 449,
+        "published": "2026-11-26T17:11:29Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 211 points)"
+        }
+      },
+      {
+        "title": "sglang: v1.0.0",
+        "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-01T00:44:14+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b12886",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12886",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-11-30T23:50:42+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b12885",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12885",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-11-30T23:27:09+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b12884: llama : allow prism.hadamard folded weights for LFM3 (#33387)",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12884",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-11-30T22:58:38+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
+        "url": "https://github.com/webbrain-one/webbrain",
+        "source": "hn",
+        "score": 32,
+        "published": "2026-11-29T02:52:45Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 24 points)"
+        }
+      },
+      {
+        "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
+        "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
+        "source": "hn",
+        "score": 64,
+        "published": "2026-11-27T18:59:55Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
+        }
+      },
+      {
+        "title": "54% faster LLM token generation by removing the Linux OS and llama.cpp",
+        "url": "https://twitter.com/superalesha/status/2125682626056839259",
+        "source": "hn",
+        "score": 16,
+        "published": "2026-11-28T05:30:51Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+        }
+      },
+      {
+        "title": "I built Veltra: a custom C++20 CPU inference engine for local LLMs",
+        "url": "https://github.com/MrRetslav/veltra-public",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-11-29T16:34:40Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "Show HN: Ramgod – Run MoE LLMs bigger than RAM on an 8GB Mac, 3-5x llama.cpp",
+        "url": "https://github.com/Ri4dH/ramgod",
+        "source": "hn",
+        "score": 5,
+        "published": "2026-11-28T16:02:11Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
+        }
+      },
+      {
+        "title": "Why JSON escaping broke llama.cpp prompt lookup (79% –> 11%), but not native MTP",
+        "url": "https://l8w8.github.io/videos/json-escaping-prompt-lookup-vs-mtp/",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-11-29T13:17:29Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      }
+    ]
+  }
+}
