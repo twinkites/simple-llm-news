@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-02T02:53:48.395605+00:00",
+  "generated_at": "2026-12-03T07:43:12.948362+00:00",
   "sections": {
     "model": [
       {
         "title": "Amazon Ergo: A fast, cost-effective open-weights model",
         "url": "https://www.aboutamazon.com/amazon-ergo",
         "source": "hn",
-        "score": 1045,
+        "score": 1790,
         "published": "2026-12-01T17:52:30Z",
         "truthiness": {
           "label": "green",
@@ -14,10 +14,21 @@
         }
       },
       {
+        "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+        "url": "https://weights-as-code.pages.dev/",
+        "source": "hn",
+        "score": 533,
+        "published": "2026-11-30T13:00:19Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 484 points)"
+        }
+      },
+      {
         "title": "Amazon releases its first open-weight model, Ergo",
         "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
         "source": "hn",
-        "score": 174,
+        "score": 177,
         "published": "2026-12-01T17:52:57Z",
         "truthiness": {
           "label": "green",
@@ -25,14 +36,25 @@
         }
       },
       {
-        "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-        "url": "https://weights-as-code.pages.dev/",
+        "title": "LLM agents work for their parent companies, not for you",
+        "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
         "source": "hn",
-        "score": 528,
-        "published": "2026-11-30T13:00:19Z",
+        "score": 1036,
+        "published": "2026-11-24T12:40:15Z",
         "truthiness": {
           "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 484 points)"
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 845 points)"
+        }
+      },
+      {
+        "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+        "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-03T05:01:31+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
@@ -47,10 +69,32 @@
         }
       },
       {
+        "title": "Show HN: Resident – another Local LLM app (that tries not to suck)",
+        "url": "https://getresident.app",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-12-02T18:03:35Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+        }
+      },
+      {
+        "title": "A 44M open-weights model for log anomalies that works on logs it has never seen",
+        "url": "https://superlog.sh/blog/introducing-photon",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-12-02T16:21:38Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+        }
+      },
+      {
         "title": "Why Open-Weight AI Models Are Critical for Freedom – Journal of Democracy",
         "url": "https://www.journalofdemocracy.org/online-exclusive/why-open-weight-ai-models-are-critical-for-freedom/",
         "source": "hn",
-        "score": 6,
+        "score": 12,
         "published": "2026-12-01T22:33:58Z",
         "truthiness": {
           "label": "yellow",
@@ -69,84 +113,29 @@
         }
       },
       {
+        "title": "Japanese govt talks of possibly restricting open weight models [pdf]",
+        "url": "https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_4kai/shiryo1.pdf",
+        "source": "hn",
+        "score": 5,
+        "published": "2026-12-02T04:14:07Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 5 points)"
+        }
+      },
+      {
         "title": "Amazon releases open-weight AI model as potential China crackdown looms",
         "url": "https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html",
         "source": "hn",
-        "score": 6,
+        "score": 7,
         "published": "2026-12-01T19:10:07Z",
         "truthiness": {
           "label": "yellow",
           "reason": "Sober framing, moderate corroboration (a Hacker News submission, 6 points)"
         }
-      },
-      {
-        "title": "LLM agents work for their parent companies, not for you",
-        "url": "https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/",
-        "source": "hn",
-        "score": 1036,
-        "published": "2026-11-24T12:40:15Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 845 points)"
-        }
-      },
-      {
-        "title": "Free pilot: BitSong AI, a music generator studio built on an open-weight model",
-        "url": "https://news.ycombinator.com/item?id=50713441",
-        "source": "hn",
-        "score": 9,
-        "published": "2026-12-01T11:13:25Z",
-        "truthiness": {
-          "label": "yellow",
-          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 9 points)"
-        }
-      },
-      {
-        "title": "Show HN: LLM-security-pipeline – Async, Redis-backed LLM guards for multi-pod",
-        "url": "https://pypi.org/project/llm-security-pipeline/",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-01T21:00:39Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
-        "title": "Can open-weight models reverse-engineer a stripped Rust binary?",
-        "url": "https://www.eiken.dev/blog/2026/11/can-open-weight-models-reverse-engineer-a-stripped-rust-binary/",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-01T17:38:38Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
-        "title": "Nvidia Nemotron 4 Open-Weight Models",
-        "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-01T17:36:51Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
       }
     ],
     "security": [
-      {
-        "title": "Shopify sites' robots.txt files are doing (mild) prompt injection",
-        "url": "https://scalperless.com/posts/shopify-robots-txt-ai-agents",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-01T22:21:18Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
       {
         "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
         "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
@@ -156,6 +145,17 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 202 points)"
+        }
+      },
+      {
+        "title": "Shopify sites' robots.txt files are doing (mild) prompt injection",
+        "url": "https://scalperless.com/posts/shopify-robots-txt-ai-agents",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-01T22:21:18Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -183,28 +183,6 @@
     ],
     "harness": [
       {
-        "title": "llama.cpp: b12912",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12912",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-02T02:45:42+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b12911",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12911",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-02T02:28:01+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "AMD-specific fork of llama.cpp",
         "url": "https://devnull.land/amd-specific-llama-cpp",
         "source": "hn",
@@ -213,6 +191,28 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 211 points)"
+        }
+      },
+      {
+        "title": "llama.cpp: b12939",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12939",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-03T02:57:50+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "BasinKV, Drop-In RAM/NVMe KV Offloading for Llama.cpp, SGLang, vLLM",
+        "url": "https://zellige.ai/research/basinkv-launch",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-02T16:05:33Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -227,17 +227,6 @@
         }
       },
       {
-        "title": "vLLM: v0.35.0rc0",
-        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-01T18:27:20+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)",
         "url": "https://github.com/webbrain-one/webbrain",
         "source": "hn",
@@ -249,11 +238,33 @@
         }
       },
       {
-        "title": "llama.cpp: b12913",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12913",
+        "title": "Show HN: Production Grammar-Guided Decoding in vLLM with Xgrammar Benchmarks",
+        "url": "https://github.com/grfdsasdvef/vllm-constrained-decoding-cookbook",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-02T05:44:21Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "llama.cpp: b12949: jinja: use bitmask for input marking (#33553)",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12949",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-01T15:24:37+00:00",
+        "published": "2026-12-02T17:46:17+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b12940",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12940",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-02T13:22:50+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -271,6 +282,28 @@
         }
       },
       {
+        "title": "ollama: v0.40.20",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-02T03:37:31+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "vLLM: v0.35.0rc0",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-01T18:27:20+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
         "title": "Show HN: PocketLLM Lite – open-source Android app that runs GGUF models offline",
         "url": "https://github.com/PocketLLM/pocketllm-lite",
         "source": "hn",
@@ -279,39 +312,6 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
-        "title": "sglang: v1.0.0",
-        "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-01T00:44:14+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "Show HN: Ramgod – Run MoE LLMs bigger than RAM on an 8GB Mac, 3-5x llama.cpp",
-        "url": "https://github.com/Ri4dH/ramgod",
-        "source": "hn",
-        "score": 5,
-        "published": "2026-11-28T16:02:11Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
-        }
-      },
-      {
-        "title": "I built Veltra: a custom C++20 CPU inference engine for local LLMs",
-        "url": "https://github.com/MrRetslav/veltra-public",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-11-29T16:34:40Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       }
     ]
