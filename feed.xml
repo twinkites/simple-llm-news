@@ -4,7 +4,15 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Thu, 03 Dec 2026 07:43:12 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 08:03:28 +0000</lastBuildDate>
+    <item>
+      <title>How far behind are open-weight models?</title>
+      <link>https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</link>
+      <guid isPermaLink="false">https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</guid>
+      <category>model</category>
+      <pubDate>Thu, 03 Dec 2026 16:22:57 +0000</pubDate>
+      <source>hn</source>
+    </item>
     <item>
       <title>Amazon Ergo: A fast, cost-effective open-weights model</title>
       <link>https://www.aboutamazon.com/amazon-ergo</link>
@@ -30,6 +38,14 @@
       <source>hn</source>
     </item>
     <item>
+      <title>DoorDash reduced LLM search costs by 98% without losing accuracy</title>
+      <link>https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/</link>
+      <guid isPermaLink="false">https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/</guid>
+      <category>model</category>
+      <pubDate>Mon, 30 Nov 2026 18:11:45 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>LLM agents work for their parent companies, not for you</title>
       <link>https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/</link>
       <guid isPermaLink="false">https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/</guid>
@@ -38,11 +54,27 @@
       <source>hn</source>
     </item>
     <item>
-      <title>VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs</title>
-      <link>https://huggingface.co/blog/qvac/visionpsy2-blog</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/qvac/visionpsy2-blog</guid>
+      <title>MiniCPM5-15B-A2.5B is the best open model with &lt;4B active parameters</title>
+      <link>https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters</link>
+      <guid isPermaLink="false">https://artificialanalysis.ai/articles/openbmb-s-minicpm5-15b-a2-5b-scores-the-highest-of-any-open-weights-model-under-4b-active-parameters</guid>
       <category>model</category>
-      <pubDate>Thu, 03 Dec 2026 05:01:31 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 14:12:04 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>The bigger model failed our prompt-injection tests by refusing to work</title>
+      <link>https://stepan4002.github.io/plumbcheck/blog/tool-safety-benchmark.html</link>
+      <guid isPermaLink="false">https://stepan4002.github.io/plumbcheck/blog/tool-safety-benchmark.html</guid>
+      <category>model</category>
+      <pubDate>Thu, 03 Dec 2026 19:34:44 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Welcome Qwen 4: Cutting-edge intelligence on-device</title>
+      <link>https://huggingface.co/blog/qwen4</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/qwen4</guid>
+      <category>model</category>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -54,19 +86,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: Resident – another Local LLM app (that tries not to suck)</title>
-      <link>https://getresident.app</link>
-      <guid isPermaLink="false">https://getresident.app</guid>
+      <title>Frontier Open Weight Model – Amazon Ergo</title>
+      <link>https://aws.amazon.com/products/ergo/</link>
+      <guid isPermaLink="false">https://aws.amazon.com/products/ergo/</guid>
       <category>model</category>
-      <pubDate>Wed, 02 Dec 2026 18:03:35 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>A 44M open-weights model for log anomalies that works on logs it has never seen</title>
-      <link>https://superlog.sh/blog/introducing-photon</link>
-      <guid isPermaLink="false">https://superlog.sh/blog/introducing-photon</guid>
-      <category>model</category>
-      <pubDate>Wed, 02 Dec 2026 16:21:38 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 14:40:45 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -75,30 +99,6 @@
       <guid isPermaLink="false">https://www.journalofdemocracy.org/online-exclusive/why-open-weight-ai-models-are-critical-for-freedom/</guid>
       <category>model</category>
       <pubDate>Tue, 01 Dec 2026 22:33:58 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>AWS Reveals Open-Weight Model Ergo</title>
-      <link>https://huggingface.co/Amazon-FMR/Ergo</link>
-      <guid isPermaLink="false">https://huggingface.co/Amazon-FMR/Ergo</guid>
-      <category>model</category>
-      <pubDate>Tue, 01 Dec 2026 17:55:08 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Japanese govt talks of possibly restricting open weight models [pdf]</title>
-      <link>https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_4kai/shiryo1.pdf</link>
-      <guid isPermaLink="false">https://www8.cao.go.jp/cstp/ai/ai_expert_wg/seido_4kai/shiryo1.pdf</guid>
-      <category>model</category>
-      <pubDate>Wed, 02 Dec 2026 04:14:07 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Amazon releases open-weight AI model as potential China crackdown looms</title>
-      <link>https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html</link>
-      <guid isPermaLink="false">https://www.cnbc.com/2026/12/01/aws-ergo-open-weight-ai-model.html</guid>
-      <category>model</category>
-      <pubDate>Tue, 01 Dec 2026 19:10:07 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -134,6 +134,38 @@
       <source>hn</source>
     </item>
     <item>
+      <title>llama.cpp: b12977</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12977</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12977</guid>
+      <category>harness</category>
+      <pubDate>Fri, 04 Dec 2026 07:50:03 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b12974</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12974</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12974</guid>
+      <category>harness</category>
+      <pubDate>Fri, 04 Dec 2026 06:29:01 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)</title>
+      <link>https://github.com/veniallc/cell-llm</link>
+      <guid isPermaLink="false">https://github.com/veniallc/cell-llm</guid>
+      <category>harness</category>
+      <pubDate>Thu, 03 Dec 2026 20:25:15 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>ollama: v0.40.21</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.21</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.21</guid>
+      <category>harness</category>
+      <pubDate>Fri, 04 Dec 2026 05:22:25 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
       <title>AMD-specific fork of llama.cpp</title>
       <link>https://devnull.land/amd-specific-llama-cpp</link>
       <guid isPermaLink="false">https://devnull.land/amd-specific-llama-cpp</guid>
@@ -142,19 +174,43 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b12939</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12939</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12939</guid>
+      <title>Llama.cpp added support for unreleased qwen4 models</title>
+      <link>https://github.com/ggml-org/llama.cpp/pull/33626</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/pull/33626</guid>
       <category>harness</category>
-      <pubDate>Thu, 03 Dec 2026 02:57:50 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 20:41:59 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>ollama: v0.40.20</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.20</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.20</guid>
+      <category>harness</category>
+      <pubDate>Fri, 04 Dec 2026 01:22:45 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>BasinKV, Drop-In RAM/NVMe KV Offloading for Llama.cpp, SGLang, vLLM</title>
-      <link>https://zellige.ai/research/basinkv-launch</link>
-      <guid isPermaLink="false">https://zellige.ai/research/basinkv-launch</guid>
+      <title>ollama: v0.40.21-rc0</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.21-rc0</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.21-rc0</guid>
       <category>harness</category>
-      <pubDate>Wed, 02 Dec 2026 16:05:33 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 00:29:06 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b12973</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12973</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12973</guid>
+      <category>harness</category>
+      <pubDate>Thu, 03 Dec 2026 23:50:43 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>A100 vLLM speculative decoding runs: highest acceptance was slowest</title>
+      <link>https://huggingface.co/blog/ZuhalSicim/speculative-decoding-under-load-a100</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/ZuhalSicim/speculative-decoding-under-load-a100</guid>
+      <category>harness</category>
+      <pubDate>Thu, 03 Dec 2026 12:50:06 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -171,62 +227,6 @@
       <guid isPermaLink="false">https://github.com/webbrain-one/webbrain</guid>
       <category>harness</category>
       <pubDate>Sun, 29 Nov 2026 02:52:45 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: Production Grammar-Guided Decoding in vLLM with Xgrammar Benchmarks</title>
-      <link>https://github.com/grfdsasdvef/vllm-constrained-decoding-cookbook</link>
-      <guid isPermaLink="false">https://github.com/grfdsasdvef/vllm-constrained-decoding-cookbook</guid>
-      <category>harness</category>
-      <pubDate>Wed, 02 Dec 2026 05:44:21 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>llama.cpp: b12949: jinja: use bitmask for input marking (#33553)</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12949</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12949</guid>
-      <category>harness</category>
-      <pubDate>Wed, 02 Dec 2026 17:46:17 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b12940</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12940</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12940</guid>
-      <category>harness</category>
-      <pubDate>Wed, 02 Dec 2026 13:22:50 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>54% faster LLM token generation by removing the Linux OS and llama.cpp</title>
-      <link>https://twitter.com/superalesha/status/2125682626056839259</link>
-      <guid isPermaLink="false">https://twitter.com/superalesha/status/2125682626056839259</guid>
-      <category>harness</category>
-      <pubDate>Sat, 28 Nov 2026 05:30:51 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>ollama: v0.40.20</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.20-rc1</guid>
-      <category>harness</category>
-      <pubDate>Wed, 02 Dec 2026 03:37:31 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>vLLM: v0.35.0rc0</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0</link>
-      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc0</guid>
-      <category>harness</category>
-      <pubDate>Tue, 01 Dec 2026 18:27:20 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>Show HN: PocketLLM Lite – open-source Android app that runs GGUF models offline</title>
-      <link>https://github.com/PocketLLM/pocketllm-lite</link>
-      <guid isPermaLink="false">https://github.com/PocketLLM/pocketllm-lite</guid>
-      <category>harness</category>
-      <pubDate>Mon, 30 Nov 2026 23:21:37 +0000</pubDate>
       <source>hn</source>
     </item>
   </channel>
