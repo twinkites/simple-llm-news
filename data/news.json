@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T08:02:11.643626+00:00",
+  "generated_at": "2026-12-05T20:41:42.190746+00:00",
   "sections": {
     "model": [
       {
         "title": "How far behind are open-weight models?",
         "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
         "source": "hn",
-        "score": 805,
+        "score": 819,
         "published": "2026-12-03T16:22:57Z",
         "truthiness": {
           "label": "green",
@@ -14,21 +14,10 @@
         }
       },
       {
-        "title": "C64 3D first person game written in assembly by an LLM",
-        "url": "https://github.com/needlestack/lest-c64",
-        "source": "hn",
-        "score": 114,
-        "published": "2026-12-04T19:33:25Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 114 points)"
-        }
-      },
-      {
         "title": "Amazon Ergo: A fast, cost-effective open-weights model",
         "url": "https://www.aboutamazon.com/amazon-ergo",
         "source": "hn",
-        "score": 1825,
+        "score": 1827,
         "published": "2026-12-01T17:52:30Z",
         "truthiness": {
           "label": "green",
@@ -36,14 +25,14 @@
         }
       },
       {
-        "title": "Quantization topic on GitHub – The Key to run larger LLM's on lesser hardware",
-        "url": "https://github.com/topics/quantization",
+        "title": "C64 3D first person game written in assembly by an LLM",
+        "url": "https://github.com/needlestack/lest-c64",
         "source": "hn",
-        "score": 1,
-        "published": "2026-12-05T06:58:09Z",
+        "score": 125,
+        "published": "2026-12-04T19:33:25Z",
         "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 114 points)"
         }
       },
       {
@@ -58,17 +47,6 @@
         }
       },
       {
-        "title": "Amazon releases its first open-weight model, Ergo",
-        "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-        "source": "hn",
-        "score": 177,
-        "published": "2026-12-01T17:52:57Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 174 points)"
-        }
-      },
-      {
         "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
         "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
         "source": "hn",
@@ -80,11 +58,33 @@
         }
       },
       {
-        "title": "Amazon's New AI Recipe: Open-Weight Models and Chips Made to Run Them",
-        "url": "https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f",
+        "title": "Amazon releases its first open-weight model, Ergo",
+        "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
         "source": "hn",
-        "score": 1,
-        "published": "2026-12-04T21:33:04Z",
+        "score": 177,
+        "published": "2026-12-01T17:52:57Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 174 points)"
+        }
+      },
+      {
+        "title": "SubQSavant: 4M Context Window LLM",
+        "url": "https://subq.ai/",
+        "source": "hn",
+        "score": 64,
+        "published": "2026-12-02T16:21:27Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 64 points)"
+        }
+      },
+      {
+        "title": "Quantization topic on GitHub – The Key to run larger LLM's on lesser hardware",
+        "url": "https://github.com/topics/quantization",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-05T06:58:09Z",
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
@@ -102,17 +102,6 @@
         }
       },
       {
-        "title": "Show HN: Tempora-1 – An open-weight 27B model for semantic video segmentation",
-        "url": "https://goambient.ai/blog/tempora-1/",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-04T15:49:43Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
         "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
         "source": "hn",
@@ -124,14 +113,25 @@
         }
       },
       {
-        "title": "Ash: a leading Physical AI model built for the edge",
-        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-04T15:30:06+00:00",
+        "title": "Amazon's New AI Recipe: Open-Weight Models and Chips Made to Run Them",
+        "url": "https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-04T21:33:04Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Ask HN: What software and hardware are you sing for self hosted LLM rigs?",
+        "url": "https://news.ycombinator.com/item?id=50695664",
+        "source": "hn",
+        "score": 39,
+        "published": "2026-11-30T04:12:57Z",
         "truthiness": {
           "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 39 points)"
         }
       }
     ],
@@ -168,26 +168,59 @@
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
-      },
-      {
-        "title": "Prompt injection in a job application makes AI recruiting agents leak salaries",
-        "url": "https://vortner.de/blog/prompt-injection-job-application",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-11-25T14:29:48Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
       }
     ],
     "harness": [
       {
-        "title": "llama.cpp: b13004",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13004",
+        "title": "Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
+        "url": "https://github.com/haschka/qe",
+        "source": "hn",
+        "score": 16,
+        "published": "2026-12-05T14:41:55Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 16 points)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13019",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13019",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-05T05:02:50+00:00",
+        "published": "2026-12-05T18:31:01+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13018",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13018",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-05T18:12:52+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13017",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13017",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-05T17:46:40+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "ollama: v0.40.22",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-05T16:41:42+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -205,22 +238,11 @@
         }
       },
       {
-        "title": "llama.cpp: b13003",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13003",
+        "title": "koboldcpp: koboldcpp-1.126.1",
+        "url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.1",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-05T01:28:38+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "koboldcpp: koboldcpp-1.126",
-        "url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-05T01:09:17+00:00",
+        "published": "2026-12-05T15:03:33+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -238,25 +260,14 @@
         }
       },
       {
-        "title": "sglang: v1.0.0",
-        "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-04T23:33:38+00:00",
+        "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
+        "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
+        "source": "hn",
+        "score": 64,
+        "published": "2026-11-27T18:59:55Z",
         "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "ollama: v0.40.22-rc0",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-04T23:15:13+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
         }
       },
       {
@@ -290,28 +301,6 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
-        "title": "vLLM: v0.35.0rc1",
-        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-04T17:25:36+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
-        "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
-        "source": "hn",
-        "score": 64,
-        "published": "2026-11-27T18:59:55Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
         }
       }
     ]
