@@ -4,7 +4,7 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 21:01:04 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:02:11 +0000</lastBuildDate>
     <item>
       <title>How far behind are open-weight models?</title>
       <link>https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</link>
@@ -14,11 +14,27 @@
       <source>hn</source>
     </item>
     <item>
+      <title>C64 3D first person game written in assembly by an LLM</title>
+      <link>https://github.com/needlestack/lest-c64</link>
+      <guid isPermaLink="false">https://github.com/needlestack/lest-c64</guid>
+      <category>model</category>
+      <pubDate>Fri, 04 Dec 2026 19:33:25 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>Amazon Ergo: A fast, cost-effective open-weights model</title>
       <link>https://www.aboutamazon.com/amazon-ergo</link>
       <guid isPermaLink="false">https://www.aboutamazon.com/amazon-ergo</guid>
       <category>model</category>
       <pubDate>Tue, 01 Dec 2026 17:52:30 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Quantization topic on GitHub – The Key to run larger LLM&#x27;s on lesser hardware</title>
+      <link>https://github.com/topics/quantization</link>
+      <guid isPermaLink="false">https://github.com/topics/quantization</guid>
+      <category>model</category>
+      <pubDate>Sat, 05 Dec 2026 06:58:09 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -46,6 +62,14 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Amazon&#x27;s New AI Recipe: Open-Weight Models and Chips Made to Run Them</title>
+      <link>https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f</link>
+      <guid isPermaLink="false">https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f</guid>
+      <category>model</category>
+      <pubDate>Fri, 04 Dec 2026 21:33:04 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>New Qwen4-35B-A3B model knew it didn&#x27;t know the book. Then it made up three more</title>
       <link>https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/discussions/10</link>
       <guid isPermaLink="false">https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/discussions/10</guid>
@@ -62,14 +86,6 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Ash: a leading Physical AI model built for the edge</title>
-      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</guid>
-      <category>model</category>
-      <pubDate>Fri, 04 Dec 2026 15:30:06 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
       <title>Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
       <link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
       <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
@@ -78,28 +94,12 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Why Open-Weight AI Models Are Critical for Freedom – Journal of Democracy</title>
-      <link>https://www.journalofdemocracy.org/online-exclusive/why-open-weight-ai-models-are-critical-for-freedom/</link>
-      <guid isPermaLink="false">https://www.journalofdemocracy.org/online-exclusive/why-open-weight-ai-models-are-critical-for-freedom/</guid>
+      <title>Ash: a leading Physical AI model built for the edge</title>
+      <link>https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model</guid>
       <category>model</category>
-      <pubDate>Tue, 01 Dec 2026 22:33:58 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Top open problems in mathematics ranked by LLM-assessed importance</title>
-      <link>https://www.proofatlas.ai/open-problems/</link>
-      <guid isPermaLink="false">https://www.proofatlas.ai/open-problems/</guid>
-      <category>model</category>
-      <pubDate>Wed, 25 Nov 2026 03:01:36 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>The bigger model failed our prompt-injection tests by refusing to work</title>
-      <link>https://stepan4002.github.io/plumbcheck/blog/tool-safety-benchmark.html</link>
-      <guid isPermaLink="false">https://stepan4002.github.io/plumbcheck/blog/tool-safety-benchmark.html</guid>
-      <category>model</category>
-      <pubDate>Thu, 03 Dec 2026 19:34:44 +0000</pubDate>
-      <source>hn</source>
+      <pubDate>Fri, 04 Dec 2026 15:30:06 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</title>
@@ -134,19 +134,59 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b12995</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12995</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12995</guid>
+      <title>llama.cpp: b13004</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13004</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13004</guid>
       <category>harness</category>
-      <pubDate>Fri, 04 Dec 2026 20:17:06 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 05:02:50 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b12997: hexagon: optimize fused GLU and rescale W8A8 matmul  (#33581)</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b12997</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b12997</guid>
+      <title>AMD-specific fork of llama.cpp</title>
+      <link>https://devnull.land/amd-specific-llama-cpp</link>
+      <guid isPermaLink="false">https://devnull.land/amd-specific-llama-cpp</guid>
       <category>harness</category>
-      <pubDate>Fri, 04 Dec 2026 19:14:22 +0000</pubDate>
+      <pubDate>Thu, 26 Nov 2026 17:11:29 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13003</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13003</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13003</guid>
+      <category>harness</category>
+      <pubDate>Sat, 05 Dec 2026 01:28:38 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>koboldcpp: koboldcpp-1.126</title>
+      <link>https://github.com/LostRuins/koboldcpp/releases/tag/v1.126</link>
+      <guid isPermaLink="false">https://github.com/LostRuins/koboldcpp/releases/tag/v1.126</guid>
+      <category>harness</category>
+      <pubDate>Sat, 05 Dec 2026 01:09:17 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)</title>
+      <link>https://github.com/veniallc/cell-llm</link>
+      <guid isPermaLink="false">https://github.com/veniallc/cell-llm</guid>
+      <category>harness</category>
+      <pubDate>Thu, 03 Dec 2026 20:25:15 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>sglang: v1.0.0</title>
+      <link>https://github.com/sgl-project/sglang/releases/tag/v1.0.0</link>
+      <guid isPermaLink="false">https://github.com/sgl-project/sglang/releases/tag/v1.0.0</guid>
+      <category>harness</category>
+      <pubDate>Fri, 04 Dec 2026 23:33:38 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>ollama: v0.40.22-rc0</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0</guid>
+      <category>harness</category>
+      <pubDate>Fri, 04 Dec 2026 23:15:13 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -166,14 +206,6 @@
       <source>hn</source>
     </item>
     <item>
-      <title>vLLM: v0.35.0rc1</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1</link>
-      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1</guid>
-      <category>harness</category>
-      <pubDate>Fri, 04 Dec 2026 17:25:36 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
       <title>Qwen4-35B-A3B vs. Qwen3.8-27B on one H200: vLLM and SGLang, benchmarked</title>
       <link>https://gurubase.io/blog/2026/qwen4-35b-a3b-vs-qwen3-8-27b-h200-vllm-sglang-benchmark/</link>
       <guid isPermaLink="false">https://gurubase.io/blog/2026/qwen4-35b-a3b-vs-qwen3-8-27b-h200-vllm-sglang-benchmark/</guid>
@@ -182,43 +214,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>AMD-specific fork of llama.cpp</title>
-      <link>https://devnull.land/amd-specific-llama-cpp</link>
-      <guid isPermaLink="false">https://devnull.land/amd-specific-llama-cpp</guid>
+      <title>vLLM: v0.35.0rc1</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1</link>
+      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1</guid>
       <category>harness</category>
-      <pubDate>Thu, 26 Nov 2026 17:11:29 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>koboldcpp: koboldcpp-1.126</title>
-      <link>https://github.com/LostRuins/koboldcpp/releases/tag/v1.126</link>
-      <guid isPermaLink="false">https://github.com/LostRuins/koboldcpp/releases/tag/v1.126</guid>
-      <category>harness</category>
-      <pubDate>Fri, 04 Dec 2026 16:14:02 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)</title>
-      <link>https://github.com/veniallc/cell-llm</link>
-      <guid isPermaLink="false">https://github.com/veniallc/cell-llm</guid>
-      <category>harness</category>
-      <pubDate>Thu, 03 Dec 2026 20:25:15 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Llama.cpp added support for unreleased qwen4 models</title>
-      <link>https://github.com/ggml-org/llama.cpp/pull/33626</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/pull/33626</guid>
-      <category>harness</category>
-      <pubDate>Thu, 03 Dec 2026 20:41:59 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>llama.cpp: v1.1.1</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1</guid>
-      <category>harness</category>
-      <pubDate>Fri, 04 Dec 2026 08:27:51 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 17:25:36 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>

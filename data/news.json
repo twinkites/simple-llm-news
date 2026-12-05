@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-04T21:01:04.964509+00:00",
+  "generated_at": "2026-12-05T08:02:11.643626+00:00",
   "sections": {
     "model": [
       {
         "title": "How far behind are open-weight models?",
         "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
         "source": "hn",
-        "score": 793,
+        "score": 805,
         "published": "2026-12-03T16:22:57Z",
         "truthiness": {
           "label": "green",
@@ -14,14 +14,36 @@
         }
       },
       {
+        "title": "C64 3D first person game written in assembly by an LLM",
+        "url": "https://github.com/needlestack/lest-c64",
+        "source": "hn",
+        "score": 114,
+        "published": "2026-12-04T19:33:25Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 114 points)"
+        }
+      },
+      {
         "title": "Amazon Ergo: A fast, cost-effective open-weights model",
         "url": "https://www.aboutamazon.com/amazon-ergo",
         "source": "hn",
-        "score": 1824,
+        "score": 1825,
         "published": "2026-12-01T17:52:30Z",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 1045 points)"
+        }
+      },
+      {
+        "title": "Quantization topic on GitHub – The Key to run larger LLM's on lesser hardware",
+        "url": "https://github.com/topics/quantization",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-05T06:58:09Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
       {
@@ -58,6 +80,17 @@
         }
       },
       {
+        "title": "Amazon's New AI Recipe: Open-Weight Models and Chips Made to Run Them",
+        "url": "https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-04T21:33:04Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
         "title": "New Qwen4-35B-A3B model knew it didn't know the book. Then it made up three more",
         "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/discussions/10",
         "source": "hn",
@@ -80,17 +113,6 @@
         }
       },
       {
-        "title": "Ash: a leading Physical AI model built for the edge",
-        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-04T15:30:06+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
         "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
         "source": "hn",
@@ -102,36 +124,14 @@
         }
       },
       {
-        "title": "Why Open-Weight AI Models Are Critical for Freedom – Journal of Democracy",
-        "url": "https://www.journalofdemocracy.org/online-exclusive/why-open-weight-ai-models-are-critical-for-freedom/",
-        "source": "hn",
-        "score": 12,
-        "published": "2026-12-01T22:33:58Z",
-        "truthiness": {
-          "label": "yellow",
-          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 6 points)"
-        }
-      },
-      {
-        "title": "Top open problems in mathematics ranked by LLM-assessed importance",
-        "url": "https://www.proofatlas.ai/open-problems/",
-        "source": "hn",
-        "score": 107,
-        "published": "2026-11-25T03:01:36Z",
+        "title": "Ash: a leading Physical AI model built for the edge",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-04T15:30:06+00:00",
         "truthiness": {
           "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 107 points)"
-        }
-      },
-      {
-        "title": "The bigger model failed our prompt-injection tests by refusing to work",
-        "url": "https://stepan4002.github.io/plumbcheck/blog/tool-safety-benchmark.html",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-03T19:34:44Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+          "reason": "Sober framing, official release feed (an official release feed)"
         }
       }
     ],
@@ -183,22 +183,77 @@
     ],
     "harness": [
       {
-        "title": "llama.cpp: b12995",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12995",
+        "title": "llama.cpp: b13004",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13004",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-04T20:17:06+00:00",
+        "published": "2026-12-05T05:02:50+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b12997: hexagon: optimize fused GLU and rescale W8A8 matmul  (#33581)",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b12997",
+        "title": "AMD-specific fork of llama.cpp",
+        "url": "https://devnull.land/amd-specific-llama-cpp",
+        "source": "hn",
+        "score": 450,
+        "published": "2026-11-26T17:11:29Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 211 points)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13003",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13003",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-04T19:14:22+00:00",
+        "published": "2026-12-05T01:28:38+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "koboldcpp: koboldcpp-1.126",
+        "url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-05T01:09:17+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)",
+        "url": "https://github.com/veniallc/cell-llm",
+        "source": "hn",
+        "score": 10,
+        "published": "2026-12-03T20:25:15Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 10 points)"
+        }
+      },
+      {
+        "title": "sglang: v1.0.0",
+        "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-04T23:33:38+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "ollama: v0.40.22-rc0",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-04T23:15:13+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -227,17 +282,6 @@
         }
       },
       {
-        "title": "vLLM: v0.35.0rc1",
-        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-04T17:25:36+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "Qwen4-35B-A3B vs. Qwen3.8-27B on one H200: vLLM and SGLang, benchmarked",
         "url": "https://gurubase.io/blog/2026/qwen4-35b-a3b-vs-qwen3-8-27b-h200-vllm-sglang-benchmark/",
         "source": "hn",
@@ -249,55 +293,11 @@
         }
       },
       {
-        "title": "AMD-specific fork of llama.cpp",
-        "url": "https://devnull.land/amd-specific-llama-cpp",
-        "source": "hn",
-        "score": 450,
-        "published": "2026-11-26T17:11:29Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 211 points)"
-        }
-      },
-      {
-        "title": "koboldcpp: koboldcpp-1.126",
-        "url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126",
+        "title": "vLLM: v0.35.0rc1",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-04T16:14:02+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)",
-        "url": "https://github.com/veniallc/cell-llm",
-        "source": "hn",
-        "score": 10,
-        "published": "2026-12-03T20:25:15Z",
-        "truthiness": {
-          "label": "yellow",
-          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 10 points)"
-        }
-      },
-      {
-        "title": "Llama.cpp added support for unreleased qwen4 models",
-        "url": "https://github.com/ggml-org/llama.cpp/pull/33626",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-03T20:41:59Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
-        "title": "llama.cpp: v1.1.1",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-04T08:27:51+00:00",
+        "published": "2026-12-04T17:25:36+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"

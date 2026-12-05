@@ -1,0 +1,319 @@
+{
+  "generated_at": "2026-12-05T08:02:11.643626+00:00",
+  "sections": {
+    "model": [
+      {
+        "title": "How far behind are open-weight models?",
+        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+        "source": "hn",
+        "score": 805,
+        "published": "2026-12-03T16:22:57Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 643 points)"
+        }
+      },
+      {
+        "title": "C64 3D first person game written in assembly by an LLM",
+        "url": "https://github.com/needlestack/lest-c64",
+        "source": "hn",
+        "score": 114,
+        "published": "2026-12-04T19:33:25Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 114 points)"
+        }
+      },
+      {
+        "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+        "url": "https://www.aboutamazon.com/amazon-ergo",
+        "source": "hn",
+        "score": 1825,
+        "published": "2026-12-01T17:52:30Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 1045 points)"
+        }
+      },
+      {
+        "title": "Quantization topic on GitHub – The Key to run larger LLM's on lesser hardware",
+        "url": "https://github.com/topics/quantization",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-05T06:58:09Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
+        "url": "https://weights-as-code.pages.dev/",
+        "source": "hn",
+        "score": 534,
+        "published": "2026-11-30T13:00:19Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 484 points)"
+        }
+      },
+      {
+        "title": "Amazon releases its first open-weight model, Ergo",
+        "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+        "source": "hn",
+        "score": 177,
+        "published": "2026-12-01T17:52:57Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 174 points)"
+        }
+      },
+      {
+        "title": "DoorDash reduced LLM search costs by 98% without losing accuracy",
+        "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+        "source": "hn",
+        "score": 268,
+        "published": "2026-11-30T18:11:45Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 267 points)"
+        }
+      },
+      {
+        "title": "Amazon's New AI Recipe: Open-Weight Models and Chips Made to Run Them",
+        "url": "https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-04T21:33:04Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "New Qwen4-35B-A3B model knew it didn't know the book. Then it made up three more",
+        "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/discussions/10",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-12-04T12:37:40Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+        }
+      },
+      {
+        "title": "Show HN: Tempora-1 – An open-weight 27B model for semantic video segmentation",
+        "url": "https://goambient.ai/blog/tempora-1/",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-04T15:49:43Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Amazon Ergo open weight foundation model is now available on Amazon Bedrock",
+        "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/",
+        "source": "hn",
+        "score": 26,
+        "published": "2026-12-01T17:55:18Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 26 points)"
+        }
+      },
+      {
+        "title": "Ash: a leading Physical AI model built for the edge",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-04T15:30:06+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      }
+    ],
+    "security": [
+      {
+        "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
+        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+        "source": "hn",
+        "score": 323,
+        "published": "2026-11-28T11:57:04Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 202 points)"
+        }
+      },
+      {
+        "title": "Shopify sites' robots.txt files are doing (mild) prompt injection",
+        "url": "https://scalperless.com/posts/shopify-robots-txt-ai-agents",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-01T22:21:18Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "Show HN: Appstore for your AI (that also checks for malware)",
+        "url": "https://calyban.com/",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-11-29T05:27:07Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "Prompt injection in a job application makes AI recruiting agents leak salaries",
+        "url": "https://vortner.de/blog/prompt-injection-job-application",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-11-25T14:29:48Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      }
+    ],
+    "harness": [
+      {
+        "title": "llama.cpp: b13004",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13004",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-05T05:02:50+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "AMD-specific fork of llama.cpp",
+        "url": "https://devnull.land/amd-specific-llama-cpp",
+        "source": "hn",
+        "score": 450,
+        "published": "2026-11-26T17:11:29Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 211 points)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13003",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13003",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-05T01:28:38+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "koboldcpp: koboldcpp-1.126",
+        "url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-05T01:09:17+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)",
+        "url": "https://github.com/veniallc/cell-llm",
+        "source": "hn",
+        "score": 10,
+        "published": "2026-12-03T20:25:15Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 10 points)"
+        }
+      },
+      {
+        "title": "sglang: v1.0.0",
+        "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-04T23:33:38+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "ollama: v0.40.22-rc0",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-04T23:15:13+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "Running DeepSeek-V4-Flash on 4× AMD MI300A with vLLM",
+        "url": "https://somewatson.com/blog/post.html?p=2026-11-28/deepseek-v4-flash-on-4x-amd-mi300a-with-vllm",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-04T15:21:38Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Self-hosting a vision model on ARM Neoverse-N1 CPUs with llama.cpp",
+        "url": "https://somewatson.com/blog/post.html?p=2026-12-04/llama-cpp-vision-neoverse-n1",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-04T15:21:10Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Qwen4-35B-A3B vs. Qwen3.8-27B on one H200: vLLM and SGLang, benchmarked",
+        "url": "https://gurubase.io/blog/2026/qwen4-35b-a3b-vs-qwen3-8-27b-h200-vllm-sglang-benchmark/",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-04T13:31:52Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "vLLM: v0.35.0rc1",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc1",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-04T17:25:36+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10",
+        "url": "https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/",
+        "source": "hn",
+        "score": 64,
+        "published": "2026-11-27T18:59:55Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
+        }
+      }
+    ]
+  }
+}
