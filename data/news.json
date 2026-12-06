@@ -1,12 +1,23 @@
 {
-  "generated_at": "2026-12-06T07:46:35.841500+00:00",
+  "generated_at": "2026-12-06T20:42:18.168825+00:00",
   "sections": {
     "model": [
+      {
+        "title": "LLM UI Smells and How to Avoid Them",
+        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+        "source": "hn",
+        "score": 469,
+        "published": "2026-12-06T13:36:11Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 469 points)"
+        }
+      },
       {
         "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
         "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
         "source": "hn",
-        "score": 58,
+        "score": 105,
         "published": "2026-12-06T02:30:00Z",
         "truthiness": {
           "label": "green",
@@ -17,7 +28,7 @@
         "title": "How far behind are open-weight models?",
         "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
         "source": "hn",
-        "score": 821,
+        "score": 823,
         "published": "2026-12-03T16:22:57Z",
         "truthiness": {
           "label": "green",
@@ -28,7 +39,7 @@
         "title": "Amazon Ergo: A fast, cost-effective open-weights model",
         "url": "https://www.aboutamazon.com/amazon-ergo",
         "source": "hn",
-        "score": 1827,
+        "score": 1829,
         "published": "2026-12-01T17:52:30Z",
         "truthiness": {
           "label": "green",
@@ -36,10 +47,21 @@
         }
       },
       {
+        "title": "Rambling thoughts on LLM consistency and harness inflexibility",
+        "url": "https://news.ycombinator.com/item?id=50785957",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-06T18:03:13Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
         "title": "C64 3D first person game written in assembly by an LLM",
         "url": "https://github.com/needlestack/lest-c64",
         "source": "hn",
-        "score": 128,
+        "score": 129,
         "published": "2026-12-04T19:33:25Z",
         "truthiness": {
           "label": "green",
@@ -47,32 +69,10 @@
         }
       },
       {
-        "title": "4B model beats Claude Opus 5.5 at prompt-injection detection on BrowseSafe++",
-        "url": "https://github.com/IamLumae/IamLumae/blob/main/beweise/2026-12-06_browsesafe-pp_northstar-4b-r3.1.md",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-06T03:17:09Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
-        "title": "How to properly measure local LLM speed",
-        "url": "https://blog.thepixelary.com/post/835211620290609152/how-to-properly-measure-llm-speed-finale",
-        "source": "hn",
-        "score": 3,
-        "published": "2026-12-06T02:06:48Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
-        }
-      },
-      {
         "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
         "url": "https://weights-as-code.pages.dev/",
         "source": "hn",
-        "score": 535,
+        "score": 536,
         "published": "2026-11-30T13:00:19Z",
         "truthiness": {
           "label": "green",
@@ -102,25 +102,25 @@
         }
       },
       {
-        "title": "SubQSavant: 4M Context Window LLM",
-        "url": "https://subq.ai/",
+        "title": "How to properly measure local LLM speed",
+        "url": "https://blog.thepixelary.com/post/835211620290609152/how-to-properly-measure-llm-speed-finale",
         "source": "hn",
-        "score": 64,
-        "published": "2026-12-02T16:21:27Z",
+        "score": 3,
+        "published": "2026-12-06T02:06:48Z",
         "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 64 points)"
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
         }
       },
       {
-        "title": "Quantization topic on GitHub – The Key to run larger LLM's on lesser hardware",
-        "url": "https://github.com/topics/quantization",
+        "title": "4B model beats Claude Opus 5.5 at prompt-injection detection on BrowseSafe++",
+        "url": "https://github.com/IamLumae/IamLumae/blob/main/beweise/2026-12-06_browsesafe-pp_northstar-4b-r3.1.md",
         "source": "hn",
         "score": 2,
-        "published": "2026-12-05T06:58:09Z",
+        "published": "2026-12-06T03:17:09Z",
         "truthiness": {
           "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -172,10 +172,43 @@
     ],
     "harness": [
       {
+        "title": "vLLM: v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-06T19:43:58+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13034",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13034",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-06T19:16:19+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13033",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13033",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-06T18:56:22+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
         "title": "Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
         "url": "https://github.com/haschka/qe",
         "source": "hn",
-        "score": 31,
+        "score": 36,
         "published": "2026-12-05T14:41:55Z",
         "truthiness": {
           "label": "yellow",
@@ -183,44 +216,11 @@
         }
       },
       {
-        "title": "llama.cpp: b13024",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13024",
+        "title": "llama.cpp: b13035: HIP: implement a dpp path for warp_prefix_inclusive_sum (#32867)",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13035",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-06T03:57:25+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "AMD-specific fork of llama.cpp",
-        "url": "https://devnull.land/amd-specific-llama-cpp",
-        "source": "hn",
-        "score": 450,
-        "published": "2026-11-26T17:11:29Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 211 points)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13023",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13023",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-05T22:54:47+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13019",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13019",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-05T18:31:01+00:00",
+        "published": "2026-12-06T17:30:23+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -235,28 +235,6 @@
         "truthiness": {
           "label": "yellow",
           "reason": "Sober framing, moderate corroboration (a Hacker News submission, 10 points)"
-        }
-      },
-      {
-        "title": "ollama: v0.40.22",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-05T16:41:42+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "koboldcpp: koboldcpp-1.126.1",
-        "url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.1",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-05T15:03:33+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
@@ -279,6 +257,28 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 32 points)"
+        }
+      },
+      {
+        "title": "ollama: v0.40.22",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-05T16:41:42+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "koboldcpp: koboldcpp-1.126.1",
+        "url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.1",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-05T15:03:33+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {

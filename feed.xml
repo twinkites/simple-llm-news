@@ -4,7 +4,15 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 07:46:35 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:42:18 +0000</lastBuildDate>
+    <item>
+      <title>LLM UI Smells and How to Avoid Them</title>
+      <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
+      <guid isPermaLink="false">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</guid>
+      <category>model</category>
+      <pubDate>Sun, 06 Dec 2026 13:36:11 +0000</pubDate>
+      <source>hn</source>
+    </item>
     <item>
       <title>Plato&#x27;s Key-a rotation and a global scale let an LLM use other&#x27;s representations</title>
       <link>https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key</link>
@@ -30,27 +38,19 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Rambling thoughts on LLM consistency and harness inflexibility</title>
+      <link>https://news.ycombinator.com/item?id=50785957</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50785957</guid>
+      <category>model</category>
+      <pubDate>Sun, 06 Dec 2026 18:03:13 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>C64 3D first person game written in assembly by an LLM</title>
       <link>https://github.com/needlestack/lest-c64</link>
       <guid isPermaLink="false">https://github.com/needlestack/lest-c64</guid>
       <category>model</category>
       <pubDate>Fri, 04 Dec 2026 19:33:25 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>4B model beats Claude Opus 5.5 at prompt-injection detection on BrowseSafe++</title>
-      <link>https://github.com/IamLumae/IamLumae/blob/main/beweise/2026-12-06_browsesafe-pp_northstar-4b-r3.1.md</link>
-      <guid isPermaLink="false">https://github.com/IamLumae/IamLumae/blob/main/beweise/2026-12-06_browsesafe-pp_northstar-4b-r3.1.md</guid>
-      <category>model</category>
-      <pubDate>Sun, 06 Dec 2026 03:17:09 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>How to properly measure local LLM speed</title>
-      <link>https://blog.thepixelary.com/post/835211620290609152/how-to-properly-measure-llm-speed-finale</link>
-      <guid isPermaLink="false">https://blog.thepixelary.com/post/835211620290609152/how-to-properly-measure-llm-speed-finale</guid>
-      <category>model</category>
-      <pubDate>Sun, 06 Dec 2026 02:06:48 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -78,19 +78,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>SubQSavant: 4M Context Window LLM</title>
-      <link>https://subq.ai/</link>
-      <guid isPermaLink="false">https://subq.ai/</guid>
+      <title>How to properly measure local LLM speed</title>
+      <link>https://blog.thepixelary.com/post/835211620290609152/how-to-properly-measure-llm-speed-finale</link>
+      <guid isPermaLink="false">https://blog.thepixelary.com/post/835211620290609152/how-to-properly-measure-llm-speed-finale</guid>
       <category>model</category>
-      <pubDate>Wed, 02 Dec 2026 16:21:27 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 02:06:48 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
-      <title>Quantization topic on GitHub – The Key to run larger LLM&#x27;s on lesser hardware</title>
-      <link>https://github.com/topics/quantization</link>
-      <guid isPermaLink="false">https://github.com/topics/quantization</guid>
+      <title>4B model beats Claude Opus 5.5 at prompt-injection detection on BrowseSafe++</title>
+      <link>https://github.com/IamLumae/IamLumae/blob/main/beweise/2026-12-06_browsesafe-pp_northstar-4b-r3.1.md</link>
+      <guid isPermaLink="false">https://github.com/IamLumae/IamLumae/blob/main/beweise/2026-12-06_browsesafe-pp_northstar-4b-r3.1.md</guid>
       <category>model</category>
-      <pubDate>Sat, 05 Dec 2026 06:58:09 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 03:17:09 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -126,6 +126,30 @@
       <source>hn</source>
     </item>
     <item>
+      <title>vLLM: v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2</link>
+      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2</guid>
+      <category>harness</category>
+      <pubDate>Sun, 06 Dec 2026 19:43:58 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13034</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13034</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13034</guid>
+      <category>harness</category>
+      <pubDate>Sun, 06 Dec 2026 19:16:19 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13033</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13033</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13033</guid>
+      <category>harness</category>
+      <pubDate>Sun, 06 Dec 2026 18:56:22 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
       <title>Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp</title>
       <link>https://github.com/haschka/qe</link>
       <guid isPermaLink="false">https://github.com/haschka/qe</guid>
@@ -134,35 +158,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13024</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13024</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13024</guid>
+      <title>llama.cpp: b13035: HIP: implement a dpp path for warp_prefix_inclusive_sum (#32867)</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13035</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13035</guid>
       <category>harness</category>
-      <pubDate>Sun, 06 Dec 2026 03:57:25 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>AMD-specific fork of llama.cpp</title>
-      <link>https://devnull.land/amd-specific-llama-cpp</link>
-      <guid isPermaLink="false">https://devnull.land/amd-specific-llama-cpp</guid>
-      <category>harness</category>
-      <pubDate>Thu, 26 Nov 2026 17:11:29 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13023</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13023</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13023</guid>
-      <category>harness</category>
-      <pubDate>Sat, 05 Dec 2026 22:54:47 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13019</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13019</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13019</guid>
-      <category>harness</category>
-      <pubDate>Sat, 05 Dec 2026 18:31:01 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 17:30:23 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -171,6 +171,22 @@
       <guid isPermaLink="false">https://github.com/veniallc/cell-llm</guid>
       <category>harness</category>
       <pubDate>Thu, 03 Dec 2026 20:25:15 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10</title>
+      <link>https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/</link>
+      <guid isPermaLink="false">https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/</guid>
+      <category>harness</category>
+      <pubDate>Fri, 27 Nov 2026 18:59:55 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)</title>
+      <link>https://github.com/webbrain-one/webbrain</link>
+      <guid isPermaLink="false">https://github.com/webbrain-one/webbrain</guid>
+      <category>harness</category>
+      <pubDate>Sun, 29 Nov 2026 02:52:45 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -188,22 +204,6 @@
       <category>harness</category>
       <pubDate>Sat, 05 Dec 2026 15:03:33 +0000</pubDate>
       <source>rss</source>
-    </item>
-    <item>
-      <title>Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10</title>
-      <link>https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/</link>
-      <guid isPermaLink="false">https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/</guid>
-      <category>harness</category>
-      <pubDate>Fri, 27 Nov 2026 18:59:55 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)</title>
-      <link>https://github.com/webbrain-one/webbrain</link>
-      <guid isPermaLink="false">https://github.com/webbrain-one/webbrain</guid>
-      <category>harness</category>
-      <pubDate>Sun, 29 Nov 2026 02:52:45 +0000</pubDate>
-      <source>hn</source>
     </item>
     <item>
       <title>Running DeepSeek-V4-Flash on 4× AMD MI300A with vLLM</title>
