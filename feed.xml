@@ -4,7 +4,15 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Sat, 05 Dec 2026 20:41:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:46:35 +0000</lastBuildDate>
+    <item>
+      <title>Plato&#x27;s Key-a rotation and a global scale let an LLM use other&#x27;s representations</title>
+      <link>https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key</link>
+      <guid isPermaLink="false">https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key</guid>
+      <category>model</category>
+      <pubDate>Sun, 06 Dec 2026 02:30:00 +0000</pubDate>
+      <source>hn</source>
+    </item>
     <item>
       <title>How far behind are open-weight models?</title>
       <link>https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</link>
@@ -27,6 +35,22 @@
       <guid isPermaLink="false">https://github.com/needlestack/lest-c64</guid>
       <category>model</category>
       <pubDate>Fri, 04 Dec 2026 19:33:25 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>4B model beats Claude Opus 5.5 at prompt-injection detection on BrowseSafe++</title>
+      <link>https://github.com/IamLumae/IamLumae/blob/main/beweise/2026-12-06_browsesafe-pp_northstar-4b-r3.1.md</link>
+      <guid isPermaLink="false">https://github.com/IamLumae/IamLumae/blob/main/beweise/2026-12-06_browsesafe-pp_northstar-4b-r3.1.md</guid>
+      <category>model</category>
+      <pubDate>Sun, 06 Dec 2026 03:17:09 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>How to properly measure local LLM speed</title>
+      <link>https://blog.thepixelary.com/post/835211620290609152/how-to-properly-measure-llm-speed-finale</link>
+      <guid isPermaLink="false">https://blog.thepixelary.com/post/835211620290609152/how-to-properly-measure-llm-speed-finale</guid>
+      <category>model</category>
+      <pubDate>Sun, 06 Dec 2026 02:06:48 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -70,35 +94,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>New Qwen4-35B-A3B model knew it didn&#x27;t know the book. Then it made up three more</title>
-      <link>https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/discussions/10</link>
-      <guid isPermaLink="false">https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF/discussions/10</guid>
-      <category>model</category>
-      <pubDate>Fri, 04 Dec 2026 12:37:40 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
       <link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
       <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
       <category>model</category>
       <pubDate>Tue, 01 Dec 2026 17:55:18 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Amazon&#x27;s New AI Recipe: Open-Weight Models and Chips Made to Run Them</title>
-      <link>https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f</link>
-      <guid isPermaLink="false">https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f</guid>
-      <category>model</category>
-      <pubDate>Fri, 04 Dec 2026 21:33:04 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Ask HN: What software and hardware are you sing for self hosted LLM rigs?</title>
-      <link>https://news.ycombinator.com/item?id=50695664</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50695664</guid>
-      <category>model</category>
-      <pubDate>Mon, 30 Nov 2026 04:12:57 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -134,35 +134,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13019</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13019</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13019</guid>
+      <title>llama.cpp: b13024</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13024</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13024</guid>
       <category>harness</category>
-      <pubDate>Sat, 05 Dec 2026 18:31:01 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13018</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13018</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13018</guid>
-      <category>harness</category>
-      <pubDate>Sat, 05 Dec 2026 18:12:52 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13017</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13017</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13017</guid>
-      <category>harness</category>
-      <pubDate>Sat, 05 Dec 2026 17:46:40 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>ollama: v0.40.22</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0</guid>
-      <category>harness</category>
-      <pubDate>Sat, 05 Dec 2026 16:41:42 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 03:57:25 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -174,11 +150,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>koboldcpp: koboldcpp-1.126.1</title>
-      <link>https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.1</link>
-      <guid isPermaLink="false">https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.1</guid>
+      <title>llama.cpp: b13023</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13023</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13023</guid>
       <category>harness</category>
-      <pubDate>Sat, 05 Dec 2026 15:03:33 +0000</pubDate>
+      <pubDate>Sat, 05 Dec 2026 22:54:47 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13019</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13019</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13019</guid>
+      <category>harness</category>
+      <pubDate>Sat, 05 Dec 2026 18:31:01 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -190,11 +174,35 @@
       <source>hn</source>
     </item>
     <item>
+      <title>ollama: v0.40.22</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0</guid>
+      <category>harness</category>
+      <pubDate>Sat, 05 Dec 2026 16:41:42 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>koboldcpp: koboldcpp-1.126.1</title>
+      <link>https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.1</link>
+      <guid isPermaLink="false">https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.1</guid>
+      <category>harness</category>
+      <pubDate>Sat, 05 Dec 2026 15:03:33 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
       <title>Show HN: Getting 101 tok/s from Inkling 2 Mini in vLLM on one GB10</title>
       <link>https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/</link>
       <guid isPermaLink="false">https://runtimenotes.com/blog/getting-101-tok-s-from-inkling-2-mini-in-vllm-on-one-gb10/</guid>
       <category>harness</category>
       <pubDate>Fri, 27 Nov 2026 18:59:55 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Show HN: WebBrain – Open-source browser agent for local LLMs (Ollama, llama.cpp)</title>
+      <link>https://github.com/webbrain-one/webbrain</link>
+      <guid isPermaLink="false">https://github.com/webbrain-one/webbrain</guid>
+      <category>harness</category>
+      <pubDate>Sun, 29 Nov 2026 02:52:45 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -211,14 +219,6 @@
       <guid isPermaLink="false">https://somewatson.com/blog/post.html?p=2026-12-04/llama-cpp-vision-neoverse-n1</guid>
       <category>harness</category>
       <pubDate>Fri, 04 Dec 2026 15:21:10 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Qwen4-35B-A3B vs. Qwen3.8-27B on one H200: vLLM and SGLang, benchmarked</title>
-      <link>https://gurubase.io/blog/2026/qwen4-35b-a3b-vs-qwen3-8-27b-h200-vllm-sglang-benchmark/</link>
-      <guid isPermaLink="false">https://gurubase.io/blog/2026/qwen4-35b-a3b-vs-qwen3-8-27b-h200-vllm-sglang-benchmark/</guid>
-      <category>harness</category>
-      <pubDate>Fri, 04 Dec 2026 13:31:52 +0000</pubDate>
       <source>hn</source>
     </item>
   </channel>
