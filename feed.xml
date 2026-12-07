@@ -4,29 +4,13 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 20:42:18 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 08:30:37 +0000</lastBuildDate>
     <item>
-      <title>LLM UI Smells and How to Avoid Them</title>
+      <title>LLM UI smells and how to avoid them</title>
       <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
       <guid isPermaLink="false">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</guid>
       <category>model</category>
       <pubDate>Sun, 06 Dec 2026 13:36:11 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Plato&#x27;s Key-a rotation and a global scale let an LLM use other&#x27;s representations</title>
-      <link>https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key</link>
-      <guid isPermaLink="false">https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key</guid>
-      <category>model</category>
-      <pubDate>Sun, 06 Dec 2026 02:30:00 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>How far behind are open-weight models?</title>
-      <link>https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</link>
-      <guid isPermaLink="false">https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</guid>
-      <category>model</category>
-      <pubDate>Thu, 03 Dec 2026 16:22:57 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -38,11 +22,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Rambling thoughts on LLM consistency and harness inflexibility</title>
-      <link>https://news.ycombinator.com/item?id=50785957</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50785957</guid>
+      <title>How far behind are open-weight models?</title>
+      <link>https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</link>
+      <guid isPermaLink="false">https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</guid>
       <category>model</category>
-      <pubDate>Sun, 06 Dec 2026 18:03:13 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 16:22:57 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Plato&#x27;s Key-a rotation and a global scale let an LLM use other&#x27;s representations</title>
+      <link>https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key</link>
+      <guid isPermaLink="false">https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key</guid>
+      <category>model</category>
+      <pubDate>Sun, 06 Dec 2026 02:30:00 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -78,6 +70,14 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Rambling thoughts on LLM consistency and harness inflexibility</title>
+      <link>https://news.ycombinator.com/item?id=50785957</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50785957</guid>
+      <category>model</category>
+      <pubDate>Sun, 06 Dec 2026 18:03:13 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>How to properly measure local LLM speed</title>
       <link>https://blog.thepixelary.com/post/835211620290609152/how-to-properly-measure-llm-speed-finale</link>
       <guid isPermaLink="false">https://blog.thepixelary.com/post/835211620290609152/how-to-properly-measure-llm-speed-finale</guid>
@@ -99,6 +99,14 @@
       <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
       <category>model</category>
       <pubDate>Tue, 01 Dec 2026 17:55:18 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Ask HN: Any Prompt Injection?</title>
+      <link>https://news.ycombinator.com/item?id=50787779</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50787779</guid>
+      <category>security</category>
+      <pubDate>Sun, 06 Dec 2026 21:10:09 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -126,27 +134,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>vLLM: v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2</link>
-      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2</guid>
+      <title>llama.cpp: b13044: chat : fix empty string parameter in qwen3-coder parser (#33772)</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13044</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13044</guid>
       <category>harness</category>
-      <pubDate>Sun, 06 Dec 2026 19:43:58 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13034</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13034</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13034</guid>
-      <category>harness</category>
-      <pubDate>Sun, 06 Dec 2026 19:16:19 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13033</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13033</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13033</guid>
-      <category>harness</category>
-      <pubDate>Sun, 06 Dec 2026 18:56:22 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 06:53:01 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -158,11 +150,35 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13035: HIP: implement a dpp path for warp_prefix_inclusive_sum (#32867)</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13035</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13035</guid>
+      <title>llama.cpp: b13043</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13043</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13043</guid>
       <category>harness</category>
-      <pubDate>Sun, 06 Dec 2026 17:30:23 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 04:47:41 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13042</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13042</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13042</guid>
+      <category>harness</category>
+      <pubDate>Mon, 07 Dec 2026 03:17:09 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>koboldcpp: koboldcpp-1.126.2</title>
+      <link>https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2</link>
+      <guid isPermaLink="false">https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2</guid>
+      <category>harness</category>
+      <pubDate>Mon, 07 Dec 2026 03:01:08 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>vLLM: v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2</link>
+      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2</guid>
+      <category>harness</category>
+      <pubDate>Sun, 06 Dec 2026 19:43:58 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -195,14 +211,6 @@
       <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.22-rc0</guid>
       <category>harness</category>
       <pubDate>Sat, 05 Dec 2026 16:41:42 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>koboldcpp: koboldcpp-1.126.1</title>
-      <link>https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.1</link>
-      <guid isPermaLink="false">https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.1</guid>
-      <category>harness</category>
-      <pubDate>Sat, 05 Dec 2026 15:03:33 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
