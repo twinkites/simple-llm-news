@@ -4,7 +4,15 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Tue, 08 Dec 2026 02:15:37 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:44:12 +0000</lastBuildDate>
+    <item>
+      <title>Local LLM Development is here?</title>
+      <link>https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/</link>
+      <guid isPermaLink="false">https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/</guid>
+      <category>model</category>
+      <pubDate>Tue, 08 Dec 2026 11:43:29 +0000</pubDate>
+      <source>hn</source>
+    </item>
     <item>
       <title>LLM UI smells and how to avoid them</title>
       <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
@@ -14,11 +22,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Learnings from running an LLM honeypot network</title>
-      <link>https://vectoral.com/blog/llm-honeypot-network</link>
-      <guid isPermaLink="false">https://vectoral.com/blog/llm-honeypot-network</guid>
+      <title>Open-weight models don&#x27;t read PDFs. Their providers do, differently</title>
+      <link>https://olivares.cl/blog/2026/12/07/open-weight-models-don-t-read-pdfs-their-providers-do-differently/</link>
+      <guid isPermaLink="false">https://olivares.cl/blog/2026/12/07/open-weight-models-don-t-read-pdfs-their-providers-do-differently/</guid>
       <category>model</category>
-      <pubDate>Sun, 06 Dec 2026 20:02:17 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 16:19:39 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Show HN: Trained a 2B LLM for multilingual grammar checking</title>
+      <link>https://github.com/arnaudsm/Relecture</link>
+      <guid isPermaLink="false">https://github.com/arnaudsm/Relecture</guid>
+      <category>model</category>
+      <pubDate>Tue, 08 Dec 2026 13:09:46 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -46,35 +62,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: Photon – a tiny open-weights model that flags log anomalies on a CPU</title>
-      <link>https://superlog.sh/blog/introducing-photon</link>
-      <guid isPermaLink="false">https://superlog.sh/blog/introducing-photon</guid>
-      <category>model</category>
-      <pubDate>Mon, 07 Dec 2026 15:58:09 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>C64 3D first person game written in assembly by an LLM</title>
       <link>https://github.com/needlestack/lest-c64</link>
       <guid isPermaLink="false">https://github.com/needlestack/lest-c64</guid>
       <category>model</category>
       <pubDate>Fri, 04 Dec 2026 19:33:25 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>I built an LLM where Gemini 4 wrote the initial weights as code</title>
-      <link>https://weights-as-code.pages.dev/</link>
-      <guid isPermaLink="false">https://weights-as-code.pages.dev/</guid>
-      <category>model</category>
-      <pubDate>Mon, 30 Nov 2026 13:00:19 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>DoorDash reduced LLM search costs by 98% without losing accuracy</title>
-      <link>https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/</link>
-      <guid isPermaLink="false">https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/</guid>
-      <category>model</category>
-      <pubDate>Mon, 30 Nov 2026 18:11:45 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -86,27 +78,35 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Rambling thoughts on LLM consistency and harness inflexibility</title>
-      <link>https://news.ycombinator.com/item?id=50785957</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50785957</guid>
+      <title>Show HN: Photon – a tiny open-weights model that flags log anomalies on a CPU</title>
+      <link>https://superlog.sh/blog/introducing-photon</link>
+      <guid isPermaLink="false">https://superlog.sh/blog/introducing-photon</guid>
       <category>model</category>
-      <pubDate>Sun, 06 Dec 2026 18:03:13 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 15:58:09 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
-      <title>How to properly measure local LLM speed</title>
-      <link>https://blog.thepixelary.com/post/835211620290609152/how-to-properly-measure-llm-speed-finale</link>
-      <guid isPermaLink="false">https://blog.thepixelary.com/post/835211620290609152/how-to-properly-measure-llm-speed-finale</guid>
+      <title>Post-quantum SSH on the Hub</title>
+      <link>https://huggingface.co/blog/ssh-post-quantum</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/ssh-post-quantum</guid>
       <category>model</category>
-      <pubDate>Sun, 06 Dec 2026 02:06:48 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>Amazon Ergo open weight foundation model is now available on Amazon Bedrock</title>
+      <link>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</link>
+      <guid isPermaLink="false">https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-ergo-open-weight-foundation-model-amazon-bedrock/</guid>
+      <category>model</category>
+      <pubDate>Tue, 01 Dec 2026 17:55:18 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
-      <title>GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims</title>
-      <link>https://malspark.com/blog/malicious-gguf-models-hugging-face/</link>
-      <guid isPermaLink="false">https://malspark.com/blog/malicious-gguf-models-hugging-face/</guid>
+      <title>4B Prompt Injection Classifier beats Opus 5.5 on Browsersafe++</title>
+      <link>https://browsesafe.perplexity.ai/leaderboard/</link>
+      <guid isPermaLink="false">https://browsesafe.perplexity.ai/leaderboard/</guid>
       <category>security</category>
-      <pubDate>Sat, 28 Nov 2026 11:57:04 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 07:55:47 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -134,11 +134,35 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13056</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13056</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13056</guid>
+      <title>vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB</title>
+      <link>https://vllm.ai/blog/2026-12-07-sleep-whole-gpu</link>
+      <guid isPermaLink="false">https://vllm.ai/blog/2026-12-07-sleep-whole-gpu</guid>
       <category>harness</category>
-      <pubDate>Mon, 07 Dec 2026 21:58:07 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 15:36:00 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>ollama: v0.40.22</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1</guid>
+      <category>harness</category>
+      <pubDate>Tue, 08 Dec 2026 18:24:16 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13077</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13077</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13077</guid>
+      <category>harness</category>
+      <pubDate>Tue, 08 Dec 2026 15:30:31 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>vLLM: v0.35.0</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.35.0</link>
+      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.35.0</guid>
+      <category>harness</category>
+      <pubDate>Tue, 08 Dec 2026 11:07:57 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -158,35 +182,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>vLLM: v0.35.0</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/v0.35.0</link>
-      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.35.0</guid>
+      <title>llama.cpp: b13085</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13085</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13085</guid>
       <category>harness</category>
-      <pubDate>Mon, 07 Dec 2026 07:29:15 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 22:27:27 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13057: metal : skip FA F16 dequant scratch for non-quantized KV (#33915)</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13057</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13057</guid>
+      <title>llama.cpp: b13078: metal : skip FA F16 KV scratch on the sparse path (#33978)</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13078</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13078</guid>
       <category>harness</category>
-      <pubDate>Mon, 07 Dec 2026 07:04:47 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13055</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13055</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13055</guid>
-      <category>harness</category>
-      <pubDate>Mon, 07 Dec 2026 07:04:00 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>koboldcpp: koboldcpp-1.126.2</title>
-      <link>https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2</link>
-      <guid isPermaLink="false">https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2</guid>
-      <category>harness</category>
-      <pubDate>Mon, 07 Dec 2026 03:01:08 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 17:59:24 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -206,28 +214,20 @@
       <source>hn</source>
     </item>
     <item>
+      <title>koboldcpp: koboldcpp-1.126.2</title>
+      <link>https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2</link>
+      <guid isPermaLink="false">https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2</guid>
+      <category>harness</category>
+      <pubDate>Mon, 07 Dec 2026 03:01:08 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
       <title>vLLM: v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)</title>
       <link>https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2</link>
       <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2</guid>
       <category>harness</category>
       <pubDate>Sun, 06 Dec 2026 19:43:58 +0000</pubDate>
       <source>rss</source>
-    </item>
-    <item>
-      <title>54% faster LLM token generation by removing the Linux OS and llama.cpp</title>
-      <link>https://twitter.com/superalesha/status/2125682626056839259</link>
-      <guid isPermaLink="false">https://twitter.com/superalesha/status/2125682626056839259</guid>
-      <category>harness</category>
-      <pubDate>Sat, 28 Nov 2026 05:30:51 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Llama.cpp added support for unreleased qwen4 models</title>
-      <link>https://github.com/ggml-org/llama.cpp/pull/33626</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/pull/33626</guid>
-      <category>harness</category>
-      <pubDate>Thu, 03 Dec 2026 20:41:59 +0000</pubDate>
-      <source>hn</source>
     </item>
   </channel>
 </rss>
