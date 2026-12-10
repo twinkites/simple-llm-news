@@ -4,15 +4,7 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Wed, 09 Dec 2026 11:38:31 +0000</lastBuildDate>
-    <item>
-      <title>Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</title>
-      <link>https://web.eecs.umich.edu/~paulgrub/essay.html</link>
-      <guid isPermaLink="false">https://web.eecs.umich.edu/~paulgrub/essay.html</guid>
-      <category>model</category>
-      <pubDate>Tue, 08 Dec 2026 19:57:30 +0000</pubDate>
-      <source>hn</source>
-    </item>
+    <lastBuildDate>Thu, 10 Dec 2026 03:18:30 +0000</lastBuildDate>
     <item>
       <title>Local LLM development is here?</title>
       <link>https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/</link>
@@ -30,19 +22,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>GreenCube Local AI Index – LLM speeds across 185 GPUs and 10 home PCs</title>
-      <link>https://greencube.app/local-ai-index</link>
-      <guid isPermaLink="false">https://greencube.app/local-ai-index</guid>
-      <category>model</category>
-      <pubDate>Wed, 09 Dec 2026 09:06:39 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Amazon Ergo: A fast, cost-effective open-weights model</title>
       <link>https://www.aboutamazon.com/amazon-ergo</link>
       <guid isPermaLink="false">https://www.aboutamazon.com/amazon-ergo</guid>
       <category>model</category>
       <pubDate>Tue, 01 Dec 2026 17:52:30 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Vercel: Open-weight models went from 7% to 62% of AI Gateway tokens in 2026</title>
+      <link>https://vercel.com/blog/the-state-of-production-ai-in-2026</link>
+      <guid isPermaLink="false">https://vercel.com/blog/the-state-of-production-ai-in-2026</guid>
+      <category>model</category>
+      <pubDate>Wed, 09 Dec 2026 22:16:17 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -54,12 +46,36 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Trace Act Brings KYC Requirements for Open-Weight Models</title>
+      <link>https://www.unite.ai/microsoft-asks-congress-to-pass-comprehensive-ai-safety-legislation/</link>
+      <guid isPermaLink="false">https://www.unite.ai/microsoft-asks-congress-to-pass-comprehensive-ai-safety-legislation/</guid>
+      <category>model</category>
+      <pubDate>Wed, 09 Dec 2026 23:40:15 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>I built an LLM where Gemini 4 wrote the initial weights as code</title>
       <link>https://weights-as-code.pages.dev/</link>
       <guid isPermaLink="false">https://weights-as-code.pages.dev/</guid>
       <category>model</category>
       <pubDate>Mon, 30 Nov 2026 13:00:19 +0000</pubDate>
       <source>hn</source>
+    </item>
+    <item>
+      <title>Ask HN: Where will open weight AI vs. Big-AI be in 3 years?</title>
+      <link>https://news.ycombinator.com/item?id=50825177</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50825177</guid>
+      <category>model</category>
+      <pubDate>Wed, 09 Dec 2026 16:57:41 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)</title>
+      <link>https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx</guid>
+      <category>model</category>
+      <pubDate>Wed, 09 Dec 2026 19:14:53 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>Show HN: Trained a 2B LLM for multilingual grammar checking</title>
@@ -70,11 +86,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Open-weight models don&#x27;t read PDFs. Their providers do, differently</title>
-      <link>https://olivares.cl/blog/2026/12/07/open-weight-models-don-t-read-pdfs-their-providers-do-differently/</link>
-      <guid isPermaLink="false">https://olivares.cl/blog/2026/12/07/open-weight-models-don-t-read-pdfs-their-providers-do-differently/</guid>
+      <title>GreenCube Local AI Index – LLM speeds across 185 GPUs and 10 home PCs</title>
+      <link>https://greencube.app/local-ai-index</link>
+      <guid isPermaLink="false">https://greencube.app/local-ai-index</guid>
       <category>model</category>
-      <pubDate>Tue, 08 Dec 2026 16:19:39 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 09:06:39 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -84,22 +100,6 @@
       <category>model</category>
       <pubDate>Tue, 01 Dec 2026 17:52:57 +0000</pubDate>
       <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: Photon – a tiny open-weights model that flags log anomalies on a CPU</title>
-      <link>https://superlog.sh/blog/introducing-photon</link>
-      <guid isPermaLink="false">https://superlog.sh/blog/introducing-photon</guid>
-      <category>model</category>
-      <pubDate>Mon, 07 Dec 2026 15:58:09 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>SPECTER3: Embeddings for scientific search and patent retrieval</title>
-      <link>https://huggingface.co/blog/allenai/specter3</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/allenai/specter3</guid>
-      <category>model</category>
-      <pubDate>Tue, 08 Dec 2026 20:06:21 +0000</pubDate>
-      <source>rss</source>
     </item>
     <item>
       <title>4B Prompt Injection Classifier beats Opus 5.5 on Browsersafe++</title>
@@ -126,12 +126,20 @@
       <source>hn</source>
     </item>
     <item>
-      <title>I added skills to my local Ollama assistant, and made them work on a 4B model</title>
-      <link>https://github.com/gonicolas12/My_AI/releases/tag/v9.4.0</link>
-      <guid isPermaLink="false">https://github.com/gonicolas12/My_AI/releases/tag/v9.4.0</guid>
+      <title>Gauge and per tensor error diagnostics for llama.cpp quants</title>
+      <link>https://github.com/thisis-Blake/weight-quant-audit</link>
+      <guid isPermaLink="false">https://github.com/thisis-Blake/weight-quant-audit</guid>
       <category>harness</category>
-      <pubDate>Wed, 09 Dec 2026 08:07:51 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 19:53:13 +0000</pubDate>
       <source>hn</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13132</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13132</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13132</guid>
+      <category>harness</category>
+      <pubDate>Wed, 09 Dec 2026 22:11:35 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB</title>
@@ -142,20 +150,20 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13098</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13098</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13098</guid>
+      <title>llama.cpp: b13129</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13129</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13129</guid>
       <category>harness</category>
-      <pubDate>Wed, 09 Dec 2026 07:36:57 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 21:54:35 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13119: openvino: CI fixes, NPU embeddings, GPU GDN and gemma-3 fixes (#34158)</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13119</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13119</guid>
+      <title>Show HN: Rigtune – Measure your GPU instead of guessing vLLM/SGLang flags</title>
+      <link>https://github.com/Aagam-Bothara/rigtune</link>
+      <guid isPermaLink="false">https://github.com/Aagam-Bothara/rigtune</guid>
       <category>harness</category>
-      <pubDate>Wed, 09 Dec 2026 02:32:28 +0000</pubDate>
-      <source>rss</source>
+      <pubDate>Wed, 09 Dec 2026 14:49:07 +0000</pubDate>
+      <source>hn</source>
     </item>
     <item>
       <title>Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp</title>
@@ -166,6 +174,22 @@
       <source>hn</source>
     </item>
     <item>
+      <title>I added skills to my local Ollama assistant, and made them work on a 4B model</title>
+      <link>https://github.com/gonicolas12/My_AI/releases/tag/v9.4.0</link>
+      <guid isPermaLink="false">https://github.com/gonicolas12/My_AI/releases/tag/v9.4.0</guid>
+      <category>harness</category>
+      <pubDate>Wed, 09 Dec 2026 08:07:51 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13133: jinja : parse int filter strings like jinja2 (#33880)</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13133</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13133</guid>
+      <category>harness</category>
+      <pubDate>Wed, 09 Dec 2026 10:43:40 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
       <title>ollama: v0.40.22</title>
       <link>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1</link>
       <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1</guid>
@@ -174,12 +198,12 @@
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13099</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13099</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13099</guid>
+      <title>Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)</title>
+      <link>https://github.com/veniallc/cell-llm</link>
+      <guid isPermaLink="false">https://github.com/veniallc/cell-llm</guid>
       <category>harness</category>
-      <pubDate>Tue, 08 Dec 2026 13:24:54 +0000</pubDate>
-      <source>rss</source>
+      <pubDate>Thu, 03 Dec 2026 20:25:15 +0000</pubDate>
+      <source>hn</source>
     </item>
     <item>
       <title>vLLM: v0.35.0</title>
@@ -196,30 +220,6 @@
       <category>harness</category>
       <pubDate>Mon, 07 Dec 2026 12:54:07 +0000</pubDate>
       <source>hn</source>
-    </item>
-    <item>
-      <title>Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)</title>
-      <link>https://github.com/veniallc/cell-llm</link>
-      <guid isPermaLink="false">https://github.com/veniallc/cell-llm</guid>
-      <category>harness</category>
-      <pubDate>Thu, 03 Dec 2026 20:25:15 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>koboldcpp: koboldcpp-1.126.2</title>
-      <link>https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2</link>
-      <guid isPermaLink="false">https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2</guid>
-      <category>harness</category>
-      <pubDate>Mon, 07 Dec 2026 03:01:08 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>vLLM: v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2</link>
-      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2</guid>
-      <category>harness</category>
-      <pubDate>Sun, 06 Dec 2026 19:43:58 +0000</pubDate>
-      <source>rss</source>
     </item>
   </channel>
 </rss>

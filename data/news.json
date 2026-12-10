@@ -1,23 +1,12 @@
 {
-  "generated_at": "2026-12-09T11:38:31.162432+00:00",
+  "generated_at": "2026-12-10T03:18:30.478010+00:00",
   "sections": {
     "model": [
-      {
-        "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
-        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
-        "source": "hn",
-        "score": 366,
-        "published": "2026-12-08T19:57:30Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 366 points)"
-        }
-      },
       {
         "title": "Local LLM development is here?",
         "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
         "source": "hn",
-        "score": 392,
+        "score": 497,
         "published": "2026-12-08T11:43:29Z",
         "truthiness": {
           "label": "green",
@@ -28,22 +17,11 @@
         "title": "LLM UI smells and how to avoid them",
         "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
         "source": "hn",
-        "score": 1141,
+        "score": 1148,
         "published": "2026-12-06T13:36:11Z",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 469 points)"
-        }
-      },
-      {
-        "title": "GreenCube Local AI Index – LLM speeds across 185 GPUs and 10 home PCs",
-        "url": "https://greencube.app/local-ai-index",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-09T09:06:39Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -58,6 +36,17 @@
         }
       },
       {
+        "title": "Vercel: Open-weight models went from 7% to 62% of AI Gateway tokens in 2026",
+        "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-12-09T22:16:17Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+        }
+      },
+      {
         "title": "How far behind are open-weight models?",
         "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
         "source": "hn",
@@ -66,6 +55,17 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 643 points)"
+        }
+      },
+      {
+        "title": "Trace Act Brings KYC Requirements for Open-Weight Models",
+        "url": "https://www.unite.ai/microsoft-asks-congress-to-pass-comprehensive-ai-safety-legislation/",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-09T23:40:15Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
       {
@@ -80,10 +80,32 @@
         }
       },
       {
+        "title": "Ask HN: Where will open weight AI vs. Big-AI be in 3 years?",
+        "url": "https://news.ycombinator.com/item?id=50825177",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-09T16:57:41Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-09T19:14:53+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
         "title": "Show HN: Trained a 2B LLM for multilingual grammar checking",
         "url": "https://github.com/arnaudsm/Relecture",
         "source": "hn",
-        "score": 9,
+        "score": 10,
         "published": "2026-12-08T13:09:46Z",
         "truthiness": {
           "label": "yellow",
@@ -91,14 +113,14 @@
         }
       },
       {
-        "title": "Open-weight models don't read PDFs. Their providers do, differently",
-        "url": "https://olivares.cl/blog/2026/12/07/open-weight-models-don-t-read-pdfs-their-providers-do-differently/",
+        "title": "GreenCube Local AI Index – LLM speeds across 185 GPUs and 10 home PCs",
+        "url": "https://greencube.app/local-ai-index",
         "source": "hn",
-        "score": 6,
-        "published": "2026-12-08T16:19:39Z",
+        "score": 2,
+        "published": "2026-12-09T09:06:39Z",
         "truthiness": {
           "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -110,28 +132,6 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 174 points)"
-        }
-      },
-      {
-        "title": "Show HN: Photon – a tiny open-weights model that flags log anomalies on a CPU",
-        "url": "https://superlog.sh/blog/introducing-photon",
-        "source": "hn",
-        "score": 6,
-        "published": "2026-12-07T15:58:09Z",
-        "truthiness": {
-          "label": "yellow",
-          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 6 points)"
-        }
-      },
-      {
-        "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-        "url": "https://huggingface.co/blog/allenai/specter3",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-08T20:06:21+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
         }
       }
     ],
@@ -172,21 +172,32 @@
     ],
     "harness": [
       {
-        "title": "I added skills to my local Ollama assistant, and made them work on a 4B model",
-        "url": "https://github.com/gonicolas12/My_AI/releases/tag/v9.4.0",
+        "title": "Gauge and per tensor error diagnostics for llama.cpp quants",
+        "url": "https://github.com/thisis-Blake/weight-quant-audit",
         "source": "hn",
         "score": 1,
-        "published": "2026-12-09T08:07:51Z",
+        "published": "2026-12-09T19:53:13Z",
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
       {
+        "title": "llama.cpp: b13132",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13132",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-09T22:11:35+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
         "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
         "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
         "source": "hn",
-        "score": 17,
+        "score": 18,
         "published": "2026-12-08T15:36:00Z",
         "truthiness": {
           "label": "yellow",
@@ -194,25 +205,25 @@
         }
       },
       {
-        "title": "llama.cpp: b13098",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13098",
+        "title": "llama.cpp: b13129",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13129",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-09T07:36:57+00:00",
+        "published": "2026-12-09T21:54:35+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13119: openvino: CI fixes, NPU embeddings, GPU GDN and gemma-3 fixes (#34158)",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13119",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-09T02:32:28+00:00",
+        "title": "Show HN: Rigtune – Measure your GPU instead of guessing vLLM/SGLang flags",
+        "url": "https://github.com/Aagam-Bothara/rigtune",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-09T14:49:07Z",
         "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
       {
@@ -227,6 +238,28 @@
         }
       },
       {
+        "title": "I added skills to my local Ollama assistant, and made them work on a 4B model",
+        "url": "https://github.com/gonicolas12/My_AI/releases/tag/v9.4.0",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-09T08:07:51Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13133: jinja : parse int filter strings like jinja2 (#33880)",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13133",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-09T10:43:40+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
         "title": "ollama: v0.40.22",
         "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
         "source": "rss",
@@ -238,14 +271,14 @@
         }
       },
       {
-        "title": "llama.cpp: b13099",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13099",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-08T13:24:54+00:00",
+        "title": "Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)",
+        "url": "https://github.com/veniallc/cell-llm",
+        "source": "hn",
+        "score": 10,
+        "published": "2026-12-03T20:25:15Z",
         "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 10 points)"
         }
       },
       {
@@ -268,39 +301,6 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
-        "title": "Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)",
-        "url": "https://github.com/veniallc/cell-llm",
-        "source": "hn",
-        "score": 10,
-        "published": "2026-12-03T20:25:15Z",
-        "truthiness": {
-          "label": "yellow",
-          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 10 points)"
-        }
-      },
-      {
-        "title": "koboldcpp: koboldcpp-1.126.2",
-        "url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-07T03:01:08+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "vLLM: v0.35.0rc2: [XPU][CI]Fix (BMG) Qwen3-30B + V1 KV Connector path issue (#71451)",
-        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0rc2",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-06T19:43:58+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
         }
       }
     ]
