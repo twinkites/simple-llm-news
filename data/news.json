@@ -1,12 +1,34 @@
 {
-  "generated_at": "2026-12-10T03:18:30.478010+00:00",
+  "generated_at": "2026-12-10T23:02:00.232522+00:00",
   "sections": {
     "model": [
+      {
+        "title": "Grafana introduces open-weight models for Observability",
+        "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+        "source": "hn",
+        "score": 107,
+        "published": "2026-12-10T19:37:37Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 107 points)"
+        }
+      },
+      {
+        "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+        "source": "hn",
+        "score": 504,
+        "published": "2026-12-08T19:57:30Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 504 points)"
+        }
+      },
       {
         "title": "Local LLM development is here?",
         "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
         "source": "hn",
-        "score": 497,
+        "score": 509,
         "published": "2026-12-08T11:43:29Z",
         "truthiness": {
           "label": "green",
@@ -17,7 +39,7 @@
         "title": "LLM UI smells and how to avoid them",
         "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
         "source": "hn",
-        "score": 1148,
+        "score": 1154,
         "published": "2026-12-06T13:36:11Z",
         "truthiness": {
           "label": "green",
@@ -36,17 +58,6 @@
         }
       },
       {
-        "title": "Vercel: Open-weight models went from 7% to 62% of AI Gateway tokens in 2026",
-        "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
-        "source": "hn",
-        "score": 3,
-        "published": "2026-12-09T22:16:17Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
-        }
-      },
-      {
         "title": "How far behind are open-weight models?",
         "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
         "source": "hn",
@@ -58,84 +69,84 @@
         }
       },
       {
-        "title": "Trace Act Brings KYC Requirements for Open-Weight Models",
-        "url": "https://www.unite.ai/microsoft-asks-congress-to-pass-comprehensive-ai-safety-legislation/",
+        "title": "Bipartisan bill would require KYC checks for users of open-weight AI models",
+        "url": "https://cryptobriefing.com/bipartisan-bill-kyc-open-weight-ai-models/",
         "source": "hn",
-        "score": 1,
-        "published": "2026-12-09T23:40:15Z",
+        "score": 4,
+        "published": "2026-12-10T12:58:31Z",
         "truthiness": {
           "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
         }
       },
       {
-        "title": "I built an LLM where Gemini 4 wrote the initial weights as code",
-        "url": "https://weights-as-code.pages.dev/",
+        "title": "Ideogram – First open-weight image model for precise edits",
+        "url": "https://ideogram.ai/models/4.6-dev/",
         "source": "hn",
-        "score": 536,
-        "published": "2026-11-30T13:00:19Z",
+        "score": 5,
+        "published": "2026-12-10T11:12:37Z",
         "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 536 points)"
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 5 points)"
         }
       },
       {
-        "title": "Ask HN: Where will open weight AI vs. Big-AI be in 3 years?",
-        "url": "https://news.ycombinator.com/item?id=50825177",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-09T16:57:41Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
-        "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-        "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+        "title": "The Open Data Behind Nemotron Models",
+        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-09T19:14:53+00:00",
+        "published": "2026-12-10T19:15:09+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "Show HN: Trained a 2B LLM for multilingual grammar checking",
-        "url": "https://github.com/arnaudsm/Relecture",
-        "source": "hn",
-        "score": 10,
-        "published": "2026-12-08T13:09:46Z",
-        "truthiness": {
-          "label": "yellow",
-          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 6 points)"
-        }
-      },
-      {
-        "title": "GreenCube Local AI Index – LLM speeds across 185 GPUs and 10 home PCs",
-        "url": "https://greencube.app/local-ai-index",
+        "title": "Show HN: Alesia – Local Rust AI firewall for coding agents and LLM traffic",
+        "url": "https://getalesia.com/en",
         "source": "hn",
         "score": 2,
-        "published": "2026-12-09T09:06:39Z",
+        "published": "2026-12-10T13:34:51Z",
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
-        "title": "Amazon releases its first open-weight model, Ergo",
-        "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+        "title": "Phantom Injection: hidden prompts programmed inside model weights",
+        "url": "https://www.cyera.com/research/phantom-injection-hidden-prompts-inside-model-weights",
         "source": "hn",
-        "score": 177,
-        "published": "2026-12-01T17:52:57Z",
+        "score": 1,
+        "published": "2026-12-10T14:43:47Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Training the next Olmo with Google Cloud TPUs",
+        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-10T15:05:52+00:00",
         "truthiness": {
           "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 174 points)"
+          "reason": "Sober framing, official release feed (an official release feed)"
         }
       }
     ],
     "security": [
+      {
+        "title": "GitLab pushes a prompt injection to every instance",
+        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+        "source": "hn",
+        "score": 276,
+        "published": "2026-12-10T20:13:06Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 276 points)"
+        }
+      },
       {
         "title": "4B Prompt Injection Classifier beats Opus 5.5 on Browsersafe++",
         "url": "https://browsesafe.perplexity.ai/leaderboard/",
@@ -172,28 +183,6 @@
     ],
     "harness": [
       {
-        "title": "Gauge and per tensor error diagnostics for llama.cpp quants",
-        "url": "https://github.com/thisis-Blake/weight-quant-audit",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-09T19:53:13Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13132",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13132",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-09T22:11:35+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
         "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
         "source": "hn",
@@ -205,25 +194,14 @@
         }
       },
       {
-        "title": "llama.cpp: b13129",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13129",
+        "title": "llama.cpp: b13156: qwen4exp : attend to the QSA selection through K/V row lists (#33007)",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13156",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-09T21:54:35+00:00",
+        "published": "2026-12-10T09:02:47+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "Show HN: Rigtune – Measure your GPU instead of guessing vLLM/SGLang flags",
-        "url": "https://github.com/Aagam-Bothara/rigtune",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-09T14:49:07Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
       {
@@ -238,6 +216,50 @@
         }
       },
       {
+        "title": "llama.cpp: b13154",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13154",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-10T07:39:12+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13152: qwen4exp: use ggml_conv_2d_dw_direct for the PLE conv (#34164)",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13152",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-10T05:41:40+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "Gauge and per tensor error diagnostics for llama.cpp quants",
+        "url": "https://github.com/thisis-Blake/weight-quant-audit",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-09T19:53:13Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Show HN: Rigtune – Measure your GPU instead of guessing vLLM/SGLang flags",
+        "url": "https://github.com/Aagam-Bothara/rigtune",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-09T14:49:07Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
         "title": "I added skills to my local Ollama assistant, and made them work on a 4B model",
         "url": "https://github.com/gonicolas12/My_AI/releases/tag/v9.4.0",
         "source": "hn",
@@ -246,28 +268,6 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13133: jinja : parse int filter strings like jinja2 (#33880)",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13133",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-09T10:43:40+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "ollama: v0.40.22",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-08T18:24:16+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
@@ -282,11 +282,11 @@
         }
       },
       {
-        "title": "vLLM: v0.35.0",
-        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+        "title": "ollama: v0.40.22",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc1",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-08T11:07:57+00:00",
+        "published": "2026-12-08T18:24:16+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -301,6 +301,17 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "vLLM: v0.35.0",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-08T11:07:57+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
         }
       }
     ]
