@@ -4,13 +4,21 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Fri, 11 Dec 2026 15:21:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:46:06 +0000</lastBuildDate>
     <item>
       <title>US govt and frontier AI labs plotting to kill off open-weight AI models?</title>
       <link>https://twitter.com/franzbruckhoff/status/2130839147124519241</link>
       <guid isPermaLink="false">https://twitter.com/franzbruckhoff/status/2130839147124519241</guid>
       <category>model</category>
       <pubDate>Fri, 11 Dec 2026 02:39:54 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning</title>
+      <link>https://arxiv.org/abs/2509.24372</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2509.24372</guid>
+      <category>model</category>
+      <pubDate>Fri, 11 Dec 2026 17:12:56 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -30,11 +38,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Bipartisan bill for putting KYC for open-weights models</title>
-      <link>https://twitter.com/Conner_Brown/status/2130777672460505514</link>
-      <guid isPermaLink="false">https://twitter.com/Conner_Brown/status/2130777672460505514</guid>
+      <title>LLM UI smells and how to avoid them</title>
+      <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
+      <guid isPermaLink="false">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</guid>
       <category>model</category>
-      <pubDate>Fri, 11 Dec 2026 13:02:17 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 13:36:11 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -46,19 +54,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>LLM UI smells and how to avoid them</title>
-      <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
-      <guid isPermaLink="false">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</guid>
+      <title>Open-weight models are now dominating OpenRouter</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656</link>
+      <guid isPermaLink="false">https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656</guid>
       <category>model</category>
-      <pubDate>Sun, 06 Dec 2026 13:36:11 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Amazon Ergo: A fast, cost-effective open-weights model</title>
-      <link>https://www.aboutamazon.com/amazon-ergo</link>
-      <guid isPermaLink="false">https://www.aboutamazon.com/amazon-ergo</guid>
-      <category>model</category>
-      <pubDate>Tue, 01 Dec 2026 17:52:30 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 03:04:31 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -70,11 +70,27 @@
       <source>hn</source>
     </item>
     <item>
-      <title>C64 3D first person game written in assembly by an LLM</title>
-      <link>https://github.com/needlestack/lest-c64</link>
-      <guid isPermaLink="false">https://github.com/needlestack/lest-c64</guid>
+      <title>Open-weight models that run on a gaming GPU, can outperform PhD virologists</title>
+      <link>https://securebio.substack.com/p/open-weight-bio-capabilities</link>
+      <guid isPermaLink="false">https://securebio.substack.com/p/open-weight-bio-capabilities</guid>
       <category>model</category>
-      <pubDate>Fri, 04 Dec 2026 19:33:25 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 23:18:06 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Bipartisan bill for putting KYC for open-weights models</title>
+      <link>https://twitter.com/Conner_Brown/status/2130777672460505514</link>
+      <guid isPermaLink="false">https://twitter.com/Conner_Brown/status/2130777672460505514</guid>
+      <category>model</category>
+      <pubDate>Fri, 11 Dec 2026 13:02:17 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Show HN: Trained a 2B LLM for multilingual grammar checking</title>
+      <link>https://github.com/arnaudsm/Relecture</link>
+      <guid isPermaLink="false">https://github.com/arnaudsm/Relecture</guid>
+      <category>model</category>
+      <pubDate>Tue, 08 Dec 2026 13:09:46 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -83,22 +99,6 @@
       <guid isPermaLink="false">https://ideogram.ai/models/4.6-dev/</guid>
       <category>model</category>
       <pubDate>Thu, 10 Dec 2026 11:12:37 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Bipartisan bill would require KYC checks for users of open-weight AI models</title>
-      <link>https://cryptobriefing.com/bipartisan-bill-kyc-open-weight-ai-models/</link>
-      <guid isPermaLink="false">https://cryptobriefing.com/bipartisan-bill-kyc-open-weight-ai-models/</guid>
-      <category>model</category>
-      <pubDate>Thu, 10 Dec 2026 12:58:31 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Amazon releases its first open-weight model, Ergo</title>
-      <link>https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/</link>
-      <guid isPermaLink="false">https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/</guid>
-      <category>model</category>
-      <pubDate>Tue, 01 Dec 2026 17:52:57 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -126,12 +126,12 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Shopify sites&#x27; robots.txt files are doing (mild) prompt injection</title>
-      <link>https://scalperless.com/posts/shopify-robots-txt-ai-agents</link>
-      <guid isPermaLink="false">https://scalperless.com/posts/shopify-robots-txt-ai-agents</guid>
-      <category>security</category>
-      <pubDate>Tue, 01 Dec 2026 22:21:18 +0000</pubDate>
-      <source>hn</source>
+      <title>llama.cpp: b13209</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13209</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13209</guid>
+      <category>harness</category>
+      <pubDate>Sat, 12 Dec 2026 03:57:21 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>Show HN: Vk-evolve – Vulkan shader tuning for llama.cpp on AMD/Intel GPUs</title>
@@ -142,20 +142,12 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13190: release : remove macos-cpu x64 job (#34402)</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13190</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13190</guid>
+      <title>OnYma 001 – Lightweight offline Ollama model for ecological stewardship</title>
+      <link>https://github.com/onyma9-boop/romeo</link>
+      <guid isPermaLink="false">https://github.com/onyma9-boop/romeo</guid>
       <category>harness</category>
-      <pubDate>Fri, 11 Dec 2026 11:33:09 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>ollama: v0.40.22</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.22</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.22</guid>
-      <category>harness</category>
-      <pubDate>Fri, 11 Dec 2026 05:31:13 +0000</pubDate>
-      <source>rss</source>
+      <pubDate>Fri, 11 Dec 2026 15:42:16 +0000</pubDate>
+      <source>hn</source>
     </item>
     <item>
       <title>vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB</title>
@@ -164,6 +156,30 @@
       <category>harness</category>
       <pubDate>Tue, 08 Dec 2026 15:36:00 +0000</pubDate>
       <source>hn</source>
+    </item>
+    <item>
+      <title>ollama: v0.40.22</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.22</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.22</guid>
+      <category>harness</category>
+      <pubDate>Fri, 11 Dec 2026 15:53:01 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp</title>
+      <link>https://github.com/haschka/qe</link>
+      <guid isPermaLink="false">https://github.com/haschka/qe</guid>
+      <category>harness</category>
+      <pubDate>Sat, 05 Dec 2026 14:41:55 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13190: release : remove macos-cpu x64 job (#34402)</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13190</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13190</guid>
+      <category>harness</category>
+      <pubDate>Fri, 11 Dec 2026 11:33:09 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>llama.cpp: b13186</title>
@@ -179,22 +195,6 @@
       <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2</guid>
       <category>harness</category>
       <pubDate>Thu, 10 Dec 2026 23:47:56 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp</title>
-      <link>https://github.com/haschka/qe</link>
-      <guid isPermaLink="false">https://github.com/haschka/qe</guid>
-      <category>harness</category>
-      <pubDate>Sat, 05 Dec 2026 14:41:55 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13178: model: add Dspark Spark2.5 support (#34316)</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13178</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13178</guid>
-      <category>harness</category>
-      <pubDate>Thu, 10 Dec 2026 17:23:13 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -214,19 +214,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>I added skills to my local Ollama assistant, and made them work on a 4B model</title>
-      <link>https://github.com/gonicolas12/My_AI/releases/tag/v9.4.0</link>
-      <guid isPermaLink="false">https://github.com/gonicolas12/My_AI/releases/tag/v9.4.0</guid>
+      <title>Show HN: Production Grammar-Guided Decoding in vLLM with Xgrammar Benchmarks</title>
+      <link>https://github.com/grfdsasdvef/vllm-constrained-decoding-cookbook</link>
+      <guid isPermaLink="false">https://github.com/grfdsasdvef/vllm-constrained-decoding-cookbook</guid>
       <category>harness</category>
-      <pubDate>Wed, 09 Dec 2026 08:07:51 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)</title>
-      <link>https://github.com/veniallc/cell-llm</link>
-      <guid isPermaLink="false">https://github.com/veniallc/cell-llm</guid>
-      <category>harness</category>
-      <pubDate>Thu, 03 Dec 2026 20:25:15 +0000</pubDate>
+      <pubDate>Wed, 09 Dec 2026 08:16:32 +0000</pubDate>
       <source>hn</source>
     </item>
   </channel>

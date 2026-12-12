@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T15:21:19.119429+00:00",
+  "generated_at": "2026-12-12T09:46:06.830191+00:00",
   "sections": {
     "model": [
       {
         "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
         "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
         "source": "hn",
-        "score": 814,
+        "score": 949,
         "published": "2026-12-11T02:39:54Z",
         "truthiness": {
           "label": "green",
@@ -14,10 +14,21 @@
         }
       },
       {
+        "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+        "url": "https://arxiv.org/abs/2509.24372",
+        "source": "hn",
+        "score": 206,
+        "published": "2026-12-11T17:12:56Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 206 points)"
+        }
+      },
+      {
         "title": "Grafana introduces open-weight models for Observability",
         "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
         "source": "hn",
-        "score": 331,
+        "score": 350,
         "published": "2026-12-10T19:37:37Z",
         "truthiness": {
           "label": "green",
@@ -36,32 +47,10 @@
         }
       },
       {
-        "title": "Bipartisan bill for putting KYC for open-weights models",
-        "url": "https://twitter.com/Conner_Brown/status/2130777672460505514",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-11T13:02:17Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
-        "title": "Local LLM development is here?",
-        "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-        "source": "hn",
-        "score": 509,
-        "published": "2026-12-08T11:43:29Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 89 points)"
-        }
-      },
-      {
         "title": "LLM UI smells and how to avoid them",
         "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
         "source": "hn",
-        "score": 1158,
+        "score": 1159,
         "published": "2026-12-06T13:36:11Z",
         "truthiness": {
           "label": "green",
@@ -69,14 +58,25 @@
         }
       },
       {
-        "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-        "url": "https://www.aboutamazon.com/amazon-ergo",
+        "title": "Local LLM development is here?",
+        "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
         "source": "hn",
-        "score": 1839,
-        "published": "2026-12-01T17:52:30Z",
+        "score": 511,
+        "published": "2026-12-08T11:43:29Z",
         "truthiness": {
           "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 1045 points)"
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 89 points)"
+        }
+      },
+      {
+        "title": "Open-weight models are now dominating OpenRouter",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656",
+        "source": "hn",
+        "score": 4,
+        "published": "2026-12-12T03:04:31Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
         }
       },
       {
@@ -91,14 +91,36 @@
         }
       },
       {
-        "title": "C64 3D first person game written in assembly by an LLM",
-        "url": "https://github.com/needlestack/lest-c64",
+        "title": "Open-weight models that run on a gaming GPU, can outperform PhD virologists",
+        "url": "https://securebio.substack.com/p/open-weight-bio-capabilities",
         "source": "hn",
-        "score": 130,
-        "published": "2026-12-04T19:33:25Z",
+        "score": 2,
+        "published": "2026-12-11T23:18:06Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "Bipartisan bill for putting KYC for open-weights models",
+        "url": "https://twitter.com/Conner_Brown/status/2130777672460505514",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-11T13:02:17Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "Show HN: Trained a 2B LLM for multilingual grammar checking",
+        "url": "https://github.com/arnaudsm/Relecture",
+        "source": "hn",
+        "score": 22,
+        "published": "2026-12-08T13:09:46Z",
         "truthiness": {
           "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 130 points)"
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 22 points)"
         }
       },
       {
@@ -111,28 +133,6 @@
           "label": "yellow",
           "reason": "Sober framing, moderate corroboration (a Hacker News submission, 5 points)"
         }
-      },
-      {
-        "title": "Bipartisan bill would require KYC checks for users of open-weight AI models",
-        "url": "https://cryptobriefing.com/bipartisan-bill-kyc-open-weight-ai-models/",
-        "source": "hn",
-        "score": 4,
-        "published": "2026-12-10T12:58:31Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
-        }
-      },
-      {
-        "title": "Amazon releases its first open-weight model, Ergo",
-        "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
-        "source": "hn",
-        "score": 177,
-        "published": "2026-12-01T17:52:57Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 177 points)"
-        }
       }
     ],
     "security": [
@@ -140,7 +140,7 @@
         "title": "GitLab pushes a prompt injection to every instance",
         "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
         "source": "hn",
-        "score": 716,
+        "score": 774,
         "published": "2026-12-10T20:13:06Z",
         "truthiness": {
           "label": "green",
@@ -168,29 +168,73 @@
           "label": "yellow",
           "reason": "Sober framing, moderate corroboration (a Hacker News submission, 5 points)"
         }
-      },
-      {
-        "title": "Shopify sites' robots.txt files are doing (mild) prompt injection",
-        "url": "https://scalperless.com/posts/shopify-robots-txt-ai-agents",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-01T22:21:18Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
       }
     ],
     "harness": [
       {
+        "title": "llama.cpp: b13209",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13209",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-12T03:57:21+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
         "title": "Show HN: Vk-evolve – Vulkan shader tuning for llama.cpp on AMD/Intel GPUs",
         "url": "https://accursedgalaxy.github.io/vk-evolve/",
         "source": "hn",
-        "score": 4,
+        "score": 6,
         "published": "2026-12-11T10:02:27Z",
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
+        }
+      },
+      {
+        "title": "OnYma 001 – Lightweight offline Ollama model for ecological stewardship",
+        "url": "https://github.com/onyma9-boop/romeo",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-11T15:42:16Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
+        "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+        "source": "hn",
+        "score": 26,
+        "published": "2026-12-08T15:36:00Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 6 points)"
+        }
+      },
+      {
+        "title": "ollama: v0.40.22",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-11T15:53:01+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
+        "url": "https://github.com/haschka/qe",
+        "source": "hn",
+        "score": 41,
+        "published": "2026-12-05T14:41:55Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 16 points)"
         }
       },
       {
@@ -202,28 +246,6 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "ollama: v0.40.22",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-11T05:31:13+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB",
-        "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
-        "source": "hn",
-        "score": 18,
-        "published": "2026-12-08T15:36:00Z",
-        "truthiness": {
-          "label": "yellow",
-          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 6 points)"
         }
       },
       {
@@ -243,28 +265,6 @@
         "source": "rss",
         "score": 0,
         "published": "2026-12-10T23:47:56+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
-        "url": "https://github.com/haschka/qe",
-        "source": "hn",
-        "score": 41,
-        "published": "2026-12-05T14:41:55Z",
-        "truthiness": {
-          "label": "yellow",
-          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 16 points)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13178: model: add Dspark Spark2.5 support (#34316)",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13178",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-10T17:23:13+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -293,25 +293,14 @@
         }
       },
       {
-        "title": "I added skills to my local Ollama assistant, and made them work on a 4B model",
-        "url": "https://github.com/gonicolas12/My_AI/releases/tag/v9.4.0",
+        "title": "Show HN: Production Grammar-Guided Decoding in vLLM with Xgrammar Benchmarks",
+        "url": "https://github.com/grfdsasdvef/vllm-constrained-decoding-cookbook",
         "source": "hn",
         "score": 1,
-        "published": "2026-12-09T08:07:51Z",
+        "published": "2026-12-09T08:16:32Z",
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
-        "title": "Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)",
-        "url": "https://github.com/veniallc/cell-llm",
-        "source": "hn",
-        "score": 10,
-        "published": "2026-12-03T20:25:15Z",
-        "truthiness": {
-          "label": "yellow",
-          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 10 points)"
         }
       }
     ]
