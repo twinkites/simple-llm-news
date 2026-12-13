@@ -4,7 +4,15 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Sun, 13 Dec 2026 04:39:40 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:52:41 +0000</lastBuildDate>
+    <item>
+      <title>Deterministic BitTorrent Infohashes for Open-Weight Models</title>
+      <link>https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</link>
+      <guid isPermaLink="false">https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</guid>
+      <category>model</category>
+      <pubDate>Sun, 13 Dec 2026 14:26:20 +0000</pubDate>
+      <source>hn</source>
+    </item>
     <item>
       <title>US govt and frontier AI labs plotting to kill off open-weight AI models?</title>
       <link>https://twitter.com/franzbruckhoff/status/2130839147124519241</link>
@@ -54,19 +62,19 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Quixotic – Local LLM&#x27;s in Java</title>
+      <link>https://github.com/qxoticai/qxotic</link>
+      <guid isPermaLink="false">https://github.com/qxoticai/qxotic</guid>
+      <category>model</category>
+      <pubDate>Sun, 13 Dec 2026 17:14:38 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>How small can the LLM be to triage Kubernetes incidents?</title>
       <link>https://opsllama.ai/news/local-models-down-to-8gb-gpus-and-grafana-o11y-1-flash/</link>
       <guid isPermaLink="false">https://opsllama.ai/news/local-models-down-to-8gb-gpus-and-grafana-o11y-1-flash/</guid>
       <category>model</category>
       <pubDate>Sat, 12 Dec 2026 23:22:39 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>How far behind are open-weight models?</title>
-      <link>https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</link>
-      <guid isPermaLink="false">https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html</guid>
-      <category>model</category>
-      <pubDate>Thu, 03 Dec 2026 16:22:57 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -78,19 +86,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: Private email drafting aid that runs a language model in your browser</title>
-      <link>https://www.noneuclidianspace.com/posts/introducing-draftflow/</link>
-      <guid isPermaLink="false">https://www.noneuclidianspace.com/posts/introducing-draftflow/</guid>
+      <title>C64 3D first person game written in assembly by an LLM</title>
+      <link>https://github.com/needlestack/lest-c64</link>
+      <guid isPermaLink="false">https://github.com/needlestack/lest-c64</guid>
       <category>model</category>
-      <pubDate>Sat, 12 Dec 2026 15:38:51 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: Quiet Vault for local encrypted LLM assisted therapy and journaling</title>
-      <link>https://github.com/arisAlexis/quiet-vault</link>
-      <guid isPermaLink="false">https://github.com/arisAlexis/quiet-vault</guid>
-      <category>model</category>
-      <pubDate>Sat, 12 Dec 2026 12:36:51 +0000</pubDate>
+      <pubDate>Fri, 04 Dec 2026 19:33:25 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -110,19 +110,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Custom-trained Adversarial Images against Qwen4-35B-A3B</title>
-      <link>https://www.reddit.com/r/LocalLLM/comments/1yj4vzx/i_trained_3_raw_448x448_pngs_that_steer_a_100/</link>
-      <guid isPermaLink="false">https://www.reddit.com/r/LocalLLM/comments/1yj4vzx/i_trained_3_raw_448x448_pngs_that_steer_a_100/</guid>
-      <category>security</category>
-      <pubDate>Sat, 12 Dec 2026 22:33:52 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Competition Finding Universal Jailbreak Backdoors in Aligned LLMs</title>
       <link>https://arxiv.org/abs/2404.14461</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2404.14461</guid>
       <category>security</category>
       <pubDate>Sat, 12 Dec 2026 17:50:36 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Custom-trained Adversarial Images against Qwen4-35B-A3B</title>
+      <link>https://www.reddit.com/r/LocalLLM/comments/1yj4vzx/i_trained_3_raw_448x448_pngs_that_steer_a_100/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/LocalLLM/comments/1yj4vzx/i_trained_3_raw_448x448_pngs_that_steer_a_100/</guid>
+      <category>security</category>
+      <pubDate>Sat, 12 Dec 2026 22:33:52 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -142,20 +142,20 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13235</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13235</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13235</guid>
+      <title>Running Qwen 3.5 4B locally with Ollama and OpenCode</title>
+      <link>https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html</link>
+      <guid isPermaLink="false">https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html</guid>
       <category>harness</category>
-      <pubDate>Sun, 13 Dec 2026 02:39:20 +0000</pubDate>
-      <source>rss</source>
+      <pubDate>Sun, 13 Dec 2026 14:15:04 +0000</pubDate>
+      <source>hn</source>
     </item>
     <item>
-      <title>Show HN: Vk-evolve – Vulkan shader tuning for llama.cpp on AMD/Intel GPUs</title>
-      <link>https://accursedgalaxy.github.io/vk-evolve/</link>
-      <guid isPermaLink="false">https://accursedgalaxy.github.io/vk-evolve/</guid>
+      <title>llama.cpp: b13250: CUDA: FA mask scan reads a mask shared by every sequence (#34597)</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13250</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13250</guid>
       <category>harness</category>
-      <pubDate>Fri, 11 Dec 2026 10:02:27 +0000</pubDate>
-      <source>hn</source>
+      <pubDate>Sun, 13 Dec 2026 19:17:19 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB</title>
@@ -166,12 +166,20 @@
       <source>hn</source>
     </item>
     <item>
-      <title>OnYma 001 – Lightweight offline Ollama model for ecological stewardship</title>
-      <link>https://github.com/onyma9-boop/romeo</link>
-      <guid isPermaLink="false">https://github.com/onyma9-boop/romeo</guid>
+      <title>Show HN: Vk-evolve – Vulkan shader tuning for llama.cpp on AMD/Intel GPUs</title>
+      <link>https://accursedgalaxy.github.io/vk-evolve/</link>
+      <guid isPermaLink="false">https://accursedgalaxy.github.io/vk-evolve/</guid>
       <category>harness</category>
-      <pubDate>Fri, 11 Dec 2026 15:42:16 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 10:02:27 +0000</pubDate>
       <source>hn</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13235</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13235</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13235</guid>
+      <category>harness</category>
+      <pubDate>Sun, 13 Dec 2026 02:39:20 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp</title>
@@ -179,6 +187,14 @@
       <guid isPermaLink="false">https://github.com/haschka/qe</guid>
       <category>harness</category>
       <pubDate>Sat, 05 Dec 2026 14:41:55 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>OnYma 001 – Lightweight offline Ollama model for ecological stewardship</title>
+      <link>https://github.com/onyma9-boop/romeo</link>
+      <guid isPermaLink="false">https://github.com/onyma9-boop/romeo</guid>
+      <category>harness</category>
+      <pubDate>Fri, 11 Dec 2026 15:42:16 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -198,35 +214,11 @@
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13190: release : remove macos-cpu x64 job (#34402)</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13190</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13190</guid>
-      <category>harness</category>
-      <pubDate>Fri, 11 Dec 2026 11:33:09 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>ollama: v0.40.22-rc2: mlx: expire unused disk caches and clarify disk limits (#20323)</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2</guid>
-      <category>harness</category>
-      <pubDate>Thu, 10 Dec 2026 23:47:56 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
       <title>Gauge and per tensor error diagnostics for llama.cpp quants</title>
       <link>https://github.com/thisis-Blake/weight-quant-audit</link>
       <guid isPermaLink="false">https://github.com/thisis-Blake/weight-quant-audit</guid>
       <category>harness</category>
       <pubDate>Wed, 09 Dec 2026 19:53:13 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)</title>
-      <link>https://github.com/veniallc/cell-llm</link>
-      <guid isPermaLink="false">https://github.com/veniallc/cell-llm</guid>
-      <category>harness</category>
-      <pubDate>Thu, 03 Dec 2026 20:25:15 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -236,6 +228,14 @@
       <category>harness</category>
       <pubDate>Wed, 09 Dec 2026 14:49:07 +0000</pubDate>
       <source>hn</source>
+    </item>
+    <item>
+      <title>ollama: v0.40.22-rc2: mlx: expire unused disk caches and clarify disk limits (#20323)</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2</guid>
+      <category>harness</category>
+      <pubDate>Thu, 10 Dec 2026 23:47:56 +0000</pubDate>
+      <source>rss</source>
     </item>
   </channel>
 </rss>
