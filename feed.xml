@@ -4,7 +4,7 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Sat, 12 Dec 2026 09:46:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 04:39:40 +0000</lastBuildDate>
     <item>
       <title>US govt and frontier AI labs plotting to kill off open-weight AI models?</title>
       <link>https://twitter.com/franzbruckhoff/status/2130839147124519241</link>
@@ -30,19 +30,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</title>
-      <link>https://web.eecs.umich.edu/~paulgrub/essay.html</link>
-      <guid isPermaLink="false">https://web.eecs.umich.edu/~paulgrub/essay.html</guid>
-      <category>model</category>
-      <pubDate>Tue, 08 Dec 2026 19:57:30 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>LLM UI smells and how to avoid them</title>
       <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
       <guid isPermaLink="false">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</guid>
       <category>model</category>
       <pubDate>Sun, 06 Dec 2026 13:36:11 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</title>
+      <link>https://web.eecs.umich.edu/~paulgrub/essay.html</link>
+      <guid isPermaLink="false">https://web.eecs.umich.edu/~paulgrub/essay.html</guid>
+      <category>model</category>
+      <pubDate>Tue, 08 Dec 2026 19:57:30 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -54,11 +54,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Open-weight models are now dominating OpenRouter</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656</link>
-      <guid isPermaLink="false">https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656</guid>
+      <title>How small can the LLM be to triage Kubernetes incidents?</title>
+      <link>https://opsllama.ai/news/local-models-down-to-8gb-gpus-and-grafana-o11y-1-flash/</link>
+      <guid isPermaLink="false">https://opsllama.ai/news/local-models-down-to-8gb-gpus-and-grafana-o11y-1-flash/</guid>
       <category>model</category>
-      <pubDate>Sat, 12 Dec 2026 03:04:31 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 23:22:39 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -70,35 +70,35 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Open-weight models that run on a gaming GPU, can outperform PhD virologists</title>
-      <link>https://securebio.substack.com/p/open-weight-bio-capabilities</link>
-      <guid isPermaLink="false">https://securebio.substack.com/p/open-weight-bio-capabilities</guid>
+      <title>Show HN: Turbo.cpp – LLM inference in C++20 with hand-written AVX2 kernels</title>
+      <link>https://github.com/rithvik-708/turbo.cpp</link>
+      <guid isPermaLink="false">https://github.com/rithvik-708/turbo.cpp</guid>
       <category>model</category>
-      <pubDate>Fri, 11 Dec 2026 23:18:06 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 16:12:51 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
-      <title>Bipartisan bill for putting KYC for open-weights models</title>
-      <link>https://twitter.com/Conner_Brown/status/2130777672460505514</link>
-      <guid isPermaLink="false">https://twitter.com/Conner_Brown/status/2130777672460505514</guid>
+      <title>Show HN: Private email drafting aid that runs a language model in your browser</title>
+      <link>https://www.noneuclidianspace.com/posts/introducing-draftflow/</link>
+      <guid isPermaLink="false">https://www.noneuclidianspace.com/posts/introducing-draftflow/</guid>
       <category>model</category>
-      <pubDate>Fri, 11 Dec 2026 13:02:17 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 15:38:51 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: Trained a 2B LLM for multilingual grammar checking</title>
-      <link>https://github.com/arnaudsm/Relecture</link>
-      <guid isPermaLink="false">https://github.com/arnaudsm/Relecture</guid>
+      <title>Show HN: Quiet Vault for local encrypted LLM assisted therapy and journaling</title>
+      <link>https://github.com/arisAlexis/quiet-vault</link>
+      <guid isPermaLink="false">https://github.com/arisAlexis/quiet-vault</guid>
       <category>model</category>
-      <pubDate>Tue, 08 Dec 2026 13:09:46 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 12:36:51 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
-      <title>Ideogram – First open-weight image model for precise edits</title>
-      <link>https://ideogram.ai/models/4.6-dev/</link>
-      <guid isPermaLink="false">https://ideogram.ai/models/4.6-dev/</guid>
+      <title>Open-weight models are now dominating OpenRouter</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656</link>
+      <guid isPermaLink="false">https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656</guid>
       <category>model</category>
-      <pubDate>Thu, 10 Dec 2026 11:12:37 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 03:04:31 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -107,6 +107,22 @@
       <guid isPermaLink="false">https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</guid>
       <category>security</category>
       <pubDate>Thu, 10 Dec 2026 20:13:06 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Custom-trained Adversarial Images against Qwen4-35B-A3B</title>
+      <link>https://www.reddit.com/r/LocalLLM/comments/1yj4vzx/i_trained_3_raw_448x448_pngs_that_steer_a_100/</link>
+      <guid isPermaLink="false">https://www.reddit.com/r/LocalLLM/comments/1yj4vzx/i_trained_3_raw_448x448_pngs_that_steer_a_100/</guid>
+      <category>security</category>
+      <pubDate>Sat, 12 Dec 2026 22:33:52 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Competition Finding Universal Jailbreak Backdoors in Aligned LLMs</title>
+      <link>https://arxiv.org/abs/2404.14461</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2404.14461</guid>
+      <category>security</category>
+      <pubDate>Sat, 12 Dec 2026 17:50:36 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -126,11 +142,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13209</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13209</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13209</guid>
+      <title>llama.cpp: b13235</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13235</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13235</guid>
       <category>harness</category>
-      <pubDate>Sat, 12 Dec 2026 03:57:21 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 02:39:20 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -142,14 +158,6 @@
       <source>hn</source>
     </item>
     <item>
-      <title>OnYma 001 – Lightweight offline Ollama model for ecological stewardship</title>
-      <link>https://github.com/onyma9-boop/romeo</link>
-      <guid isPermaLink="false">https://github.com/onyma9-boop/romeo</guid>
-      <category>harness</category>
-      <pubDate>Fri, 11 Dec 2026 15:42:16 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB</title>
       <link>https://vllm.ai/blog/2026-12-07-sleep-whole-gpu</link>
       <guid isPermaLink="false">https://vllm.ai/blog/2026-12-07-sleep-whole-gpu</guid>
@@ -158,12 +166,12 @@
       <source>hn</source>
     </item>
     <item>
-      <title>ollama: v0.40.22</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.22</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.22</guid>
+      <title>OnYma 001 – Lightweight offline Ollama model for ecological stewardship</title>
+      <link>https://github.com/onyma9-boop/romeo</link>
+      <guid isPermaLink="false">https://github.com/onyma9-boop/romeo</guid>
       <category>harness</category>
-      <pubDate>Fri, 11 Dec 2026 15:53:01 +0000</pubDate>
-      <source>rss</source>
+      <pubDate>Fri, 11 Dec 2026 15:42:16 +0000</pubDate>
+      <source>hn</source>
     </item>
     <item>
       <title>Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp</title>
@@ -174,19 +182,27 @@
       <source>hn</source>
     </item>
     <item>
+      <title>llama.cpp: b13209</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13209</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13209</guid>
+      <category>harness</category>
+      <pubDate>Sat, 12 Dec 2026 03:57:21 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>ollama: v0.40.22</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.22</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.22</guid>
+      <category>harness</category>
+      <pubDate>Fri, 11 Dec 2026 15:53:01 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
       <title>llama.cpp: b13190: release : remove macos-cpu x64 job (#34402)</title>
       <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13190</link>
       <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13190</guid>
       <category>harness</category>
       <pubDate>Fri, 11 Dec 2026 11:33:09 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13186</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13186</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13186</guid>
-      <category>harness</category>
-      <pubDate>Fri, 11 Dec 2026 00:51:42 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -206,19 +222,19 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Bare-metal C LLM engine for a 2006 PS3 (150.7 tok/s, 137x llama.cpp)</title>
+      <link>https://github.com/veniallc/cell-llm</link>
+      <guid isPermaLink="false">https://github.com/veniallc/cell-llm</guid>
+      <category>harness</category>
+      <pubDate>Thu, 03 Dec 2026 20:25:15 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>Show HN: Rigtune – Measure your GPU instead of guessing vLLM/SGLang flags</title>
       <link>https://github.com/Aagam-Bothara/rigtune</link>
       <guid isPermaLink="false">https://github.com/Aagam-Bothara/rigtune</guid>
       <category>harness</category>
       <pubDate>Wed, 09 Dec 2026 14:49:07 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: Production Grammar-Guided Decoding in vLLM with Xgrammar Benchmarks</title>
-      <link>https://github.com/grfdsasdvef/vllm-constrained-decoding-cookbook</link>
-      <guid isPermaLink="false">https://github.com/grfdsasdvef/vllm-constrained-decoding-cookbook</guid>
-      <category>harness</category>
-      <pubDate>Wed, 09 Dec 2026 08:16:32 +0000</pubDate>
       <source>hn</source>
     </item>
   </channel>
