@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-13T21:52:41.815188+00:00",
+  "generated_at": "2026-12-14T14:25:04.014772+00:00",
   "sections": {
     "model": [
       {
         "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
         "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
         "source": "hn",
-        "score": 205,
+        "score": 316,
         "published": "2026-12-13T14:26:20Z",
         "truthiness": {
           "label": "green",
@@ -14,10 +14,21 @@
         }
       },
       {
+        "title": "Vibe-training a small open-weight model to write regular expressions",
+        "url": "https://medium.com/ekino-france/vibe-training-a-small-open-weight-model-to-write-regular-expressions-c7224472d685",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-14T13:04:14Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
         "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
         "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
         "source": "hn",
-        "score": 979,
+        "score": 982,
         "published": "2026-12-11T02:39:54Z",
         "truthiness": {
           "label": "green",
@@ -25,10 +36,21 @@
         }
       },
       {
+        "title": "Show HN: Compile a local AI model into one native executable",
+        "url": "https://github.com/p10node/aot-llm",
+        "source": "hn",
+        "score": 7,
+        "published": "2026-12-14T06:53:46Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 7 points)"
+        }
+      },
+      {
         "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
         "url": "https://arxiv.org/abs/2509.24372",
         "source": "hn",
-        "score": 224,
+        "score": 228,
         "published": "2026-12-11T17:12:56Z",
         "truthiness": {
           "label": "green",
@@ -39,7 +61,7 @@
         "title": "Grafana introduces open-weight models for Observability",
         "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
         "source": "hn",
-        "score": 353,
+        "score": 354,
         "published": "2026-12-10T19:37:37Z",
         "truthiness": {
           "label": "green",
@@ -50,7 +72,7 @@
         "title": "LLM UI smells and how to avoid them",
         "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
         "source": "hn",
-        "score": 1163,
+        "score": 1164,
         "published": "2026-12-06T13:36:11Z",
         "truthiness": {
           "label": "green",
@@ -80,6 +102,17 @@
         }
       },
       {
+        "title": "Nvidia open-sources SoloSpec weights on HF for faster local LLM inference",
+        "url": "https://huggingface.co/collections/nvidia/solospec",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-14T05:14:32Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
         "title": "Quixotic – Local LLM's in Java",
         "url": "https://github.com/qxoticai/qxotic",
         "source": "hn",
@@ -88,28 +121,6 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
-        "title": "How small can the LLM be to triage Kubernetes incidents?",
-        "url": "https://opsllama.ai/news/local-models-down-to-8gb-gpus-and-grafana-o11y-1-flash/",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-12T23:22:39Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
-        "title": "Show HN: Turbo.cpp – LLM inference in C++20 with hand-written AVX2 kernels",
-        "url": "https://github.com/rithvik-708/turbo.cpp",
-        "source": "hn",
-        "score": 3,
-        "published": "2026-12-12T16:12:51Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
         }
       },
       {
@@ -122,17 +133,6 @@
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 130 points)"
         }
-      },
-      {
-        "title": "Open-weight models are now dominating OpenRouter",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656",
-        "source": "hn",
-        "score": 5,
-        "published": "2026-12-12T03:04:31Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
-        }
       }
     ],
     "security": [
@@ -140,7 +140,7 @@
         "title": "GitLab pushes a prompt injection to every instance",
         "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
         "source": "hn",
-        "score": 779,
+        "score": 780,
         "published": "2026-12-10T20:13:06Z",
         "truthiness": {
           "label": "green",
@@ -151,7 +151,7 @@
         "title": "Competition Finding Universal Jailbreak Backdoors in Aligned LLMs",
         "url": "https://arxiv.org/abs/2404.14461",
         "source": "hn",
-        "score": 2,
+        "score": 3,
         "published": "2026-12-12T17:50:36Z",
         "truthiness": {
           "label": "red",
@@ -194,10 +194,32 @@
     ],
     "harness": [
       {
+        "title": "llama.cpp: b13265",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13265",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-14T13:13:16+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13264",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13264",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-14T12:53:14+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
         "title": "Running Qwen 3.5 4B locally with Ollama and OpenCode",
         "url": "https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html",
         "source": "hn",
-        "score": 14,
+        "score": 15,
         "published": "2026-12-13T14:15:04Z",
         "truthiness": {
           "label": "yellow",
@@ -205,11 +227,11 @@
         }
       },
       {
-        "title": "llama.cpp: b13250: CUDA: FA mask scan reads a mask shared by every sequence (#34597)",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13250",
+        "title": "llama.cpp: b13267: CUDA: use q4_0 and q8_0 K/V in the tile kernel (#31234)",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13267",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-13T19:17:19+00:00",
+        "published": "2026-12-14T07:44:01+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -238,17 +260,6 @@
         }
       },
       {
-        "title": "llama.cpp: b13235",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13235",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-13T02:39:20+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
         "url": "https://github.com/haschka/qe",
         "source": "hn",
@@ -268,17 +279,6 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13209",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13209",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-12T03:57:21+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
@@ -315,14 +315,14 @@
         }
       },
       {
-        "title": "ollama: v0.40.22-rc2: mlx: expire unused disk caches and clarify disk limits (#20323)",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-10T23:47:56+00:00",
+        "title": "Show HN: Production Grammar-Guided Decoding in vLLM with Xgrammar Benchmarks",
+        "url": "https://github.com/grfdsasdvef/vllm-constrained-decoding-cookbook",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-09T08:16:32Z",
         "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       }
     ]

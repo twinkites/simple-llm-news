@@ -4,7 +4,7 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Sun, 13 Dec 2026 21:52:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 14:25:04 +0000</lastBuildDate>
     <item>
       <title>Deterministic BitTorrent Infohashes for Open-Weight Models</title>
       <link>https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</link>
@@ -14,11 +14,27 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Vibe-training a small open-weight model to write regular expressions</title>
+      <link>https://medium.com/ekino-france/vibe-training-a-small-open-weight-model-to-write-regular-expressions-c7224472d685</link>
+      <guid isPermaLink="false">https://medium.com/ekino-france/vibe-training-a-small-open-weight-model-to-write-regular-expressions-c7224472d685</guid>
+      <category>model</category>
+      <pubDate>Mon, 14 Dec 2026 13:04:14 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>US govt and frontier AI labs plotting to kill off open-weight AI models?</title>
       <link>https://twitter.com/franzbruckhoff/status/2130839147124519241</link>
       <guid isPermaLink="false">https://twitter.com/franzbruckhoff/status/2130839147124519241</guid>
       <category>model</category>
       <pubDate>Fri, 11 Dec 2026 02:39:54 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Show HN: Compile a local AI model into one native executable</title>
+      <link>https://github.com/p10node/aot-llm</link>
+      <guid isPermaLink="false">https://github.com/p10node/aot-llm</guid>
+      <category>model</category>
+      <pubDate>Mon, 14 Dec 2026 06:53:46 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -62,6 +78,14 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Nvidia open-sources SoloSpec weights on HF for faster local LLM inference</title>
+      <link>https://huggingface.co/collections/nvidia/solospec</link>
+      <guid isPermaLink="false">https://huggingface.co/collections/nvidia/solospec</guid>
+      <category>model</category>
+      <pubDate>Mon, 14 Dec 2026 05:14:32 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>Quixotic – Local LLM&#x27;s in Java</title>
       <link>https://github.com/qxoticai/qxotic</link>
       <guid isPermaLink="false">https://github.com/qxoticai/qxotic</guid>
@@ -70,35 +94,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>How small can the LLM be to triage Kubernetes incidents?</title>
-      <link>https://opsllama.ai/news/local-models-down-to-8gb-gpus-and-grafana-o11y-1-flash/</link>
-      <guid isPermaLink="false">https://opsllama.ai/news/local-models-down-to-8gb-gpus-and-grafana-o11y-1-flash/</guid>
-      <category>model</category>
-      <pubDate>Sat, 12 Dec 2026 23:22:39 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: Turbo.cpp – LLM inference in C++20 with hand-written AVX2 kernels</title>
-      <link>https://github.com/rithvik-708/turbo.cpp</link>
-      <guid isPermaLink="false">https://github.com/rithvik-708/turbo.cpp</guid>
-      <category>model</category>
-      <pubDate>Sat, 12 Dec 2026 16:12:51 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>C64 3D first person game written in assembly by an LLM</title>
       <link>https://github.com/needlestack/lest-c64</link>
       <guid isPermaLink="false">https://github.com/needlestack/lest-c64</guid>
       <category>model</category>
       <pubDate>Fri, 04 Dec 2026 19:33:25 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Open-weight models are now dominating OpenRouter</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656</link>
-      <guid isPermaLink="false">https://www.theregister.com/ai-and-ml/2026/12/09/open-weight-models-are-now-dominating-openrouter/5315656</guid>
-      <category>model</category>
-      <pubDate>Sat, 12 Dec 2026 03:04:31 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -142,6 +142,22 @@
       <source>hn</source>
     </item>
     <item>
+      <title>llama.cpp: b13265</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13265</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13265</guid>
+      <category>harness</category>
+      <pubDate>Mon, 14 Dec 2026 13:13:16 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13264</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13264</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13264</guid>
+      <category>harness</category>
+      <pubDate>Mon, 14 Dec 2026 12:53:14 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
       <title>Running Qwen 3.5 4B locally with Ollama and OpenCode</title>
       <link>https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html</link>
       <guid isPermaLink="false">https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html</guid>
@@ -150,11 +166,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13250: CUDA: FA mask scan reads a mask shared by every sequence (#34597)</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13250</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13250</guid>
+      <title>llama.cpp: b13267: CUDA: use q4_0 and q8_0 K/V in the tile kernel (#31234)</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13267</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13267</guid>
       <category>harness</category>
-      <pubDate>Sun, 13 Dec 2026 19:17:19 +0000</pubDate>
+      <pubDate>Mon, 14 Dec 2026 07:44:01 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -174,14 +190,6 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13235</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13235</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13235</guid>
-      <category>harness</category>
-      <pubDate>Sun, 13 Dec 2026 02:39:20 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
       <title>Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp</title>
       <link>https://github.com/haschka/qe</link>
       <guid isPermaLink="false">https://github.com/haschka/qe</guid>
@@ -196,14 +204,6 @@
       <category>harness</category>
       <pubDate>Fri, 11 Dec 2026 15:42:16 +0000</pubDate>
       <source>hn</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13209</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13209</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13209</guid>
-      <category>harness</category>
-      <pubDate>Sat, 12 Dec 2026 03:57:21 +0000</pubDate>
-      <source>rss</source>
     </item>
     <item>
       <title>ollama: v0.40.22</title>
@@ -230,12 +230,12 @@
       <source>hn</source>
     </item>
     <item>
-      <title>ollama: v0.40.22-rc2: mlx: expire unused disk caches and clarify disk limits (#20323)</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.22-rc2</guid>
+      <title>Show HN: Production Grammar-Guided Decoding in vLLM with Xgrammar Benchmarks</title>
+      <link>https://github.com/grfdsasdvef/vllm-constrained-decoding-cookbook</link>
+      <guid isPermaLink="false">https://github.com/grfdsasdvef/vllm-constrained-decoding-cookbook</guid>
       <category>harness</category>
-      <pubDate>Thu, 10 Dec 2026 23:47:56 +0000</pubDate>
-      <source>rss</source>
+      <pubDate>Wed, 09 Dec 2026 08:16:32 +0000</pubDate>
+      <source>hn</source>
     </item>
   </channel>
 </rss>
