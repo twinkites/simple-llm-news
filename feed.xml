@@ -4,21 +4,13 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 08:42:32 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 21:13:01 +0000</lastBuildDate>
     <item>
       <title>Go Contributions in the LLM Era</title>
       <link>https://go.dev/blog/llm-era</link>
       <guid isPermaLink="false">https://go.dev/blog/llm-era</guid>
       <category>model</category>
       <pubDate>Tue, 15 Dec 2026 14:53:47 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Deterministic BitTorrent Infohashes for Open-Weight Models</title>
-      <link>https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</link>
-      <guid isPermaLink="false">https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</guid>
-      <category>model</category>
-      <pubDate>Sun, 13 Dec 2026 14:26:20 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -30,27 +22,19 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Deterministic BitTorrent Infohashes for Open-Weight Models</title>
+      <link>https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</link>
+      <guid isPermaLink="false">https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</guid>
+      <category>model</category>
+      <pubDate>Sun, 13 Dec 2026 14:26:20 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>3M open-weight models, and what&#x27;s inside one</title>
       <link>https://ngrok.com/blog/open-weight-models</link>
       <guid isPermaLink="false">https://ngrok.com/blog/open-weight-models</guid>
       <category>model</category>
       <pubDate>Mon, 14 Dec 2026 17:23:32 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>LLM UI smells and how to avoid them</title>
-      <link>https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</link>
-      <guid isPermaLink="false">https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb</guid>
-      <category>model</category>
-      <pubDate>Sun, 06 Dec 2026 13:36:11 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Open-weight models are a powerful check on market leaders</title>
-      <link>https://www.washingtonpost.com/opinions/2026/12/14/open-weight-ai-models-are-essential-competition-innovation/</link>
-      <guid isPermaLink="false">https://www.washingtonpost.com/opinions/2026/12/14/open-weight-ai-models-are-essential-competition-innovation/</guid>
-      <category>model</category>
-      <pubDate>Tue, 15 Dec 2026 09:00:11 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -86,19 +70,35 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Found out regex rules caught 2% of prompt injections but small model caught 40%</title>
+      <link>https://aiadvances.org/regex-rules-caught-2-of-prompt-injections-a-small-model-caught-40-f1be24473fc1</link>
+      <guid isPermaLink="false">https://aiadvances.org/regex-rules-caught-2-of-prompt-injections-a-small-model-caught-40-f1be24473fc1</guid>
+      <category>model</category>
+      <pubDate>Wed, 16 Dec 2026 12:46:49 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Open-weight models are a powerful check on market leaders</title>
+      <link>https://www.washingtonpost.com/opinions/2026/12/14/open-weight-ai-models-are-essential-competition-innovation/</link>
+      <guid isPermaLink="false">https://www.washingtonpost.com/opinions/2026/12/14/open-weight-ai-models-are-essential-competition-innovation/</guid>
+      <category>model</category>
+      <pubDate>Tue, 15 Dec 2026 09:00:11 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Hugging Face Memo Series</title>
+      <link>https://huggingface.co/blog/huggingface/hugging-face-memo-series-security</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/huggingface/hugging-face-memo-series-security</guid>
+      <category>model</category>
+      <pubDate>Wed, 16 Dec 2026 12:20:44 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
       <title>Trained continual learning model on laptop and approached GPT-2 Large on enwik-9</title>
       <link>https://news.ycombinator.com/item?id=50906813</link>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=50906813</guid>
       <category>model</category>
       <pubDate>Tue, 15 Dec 2026 16:21:31 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: Compile a local AI model into one native executable</title>
-      <link>https://github.com/p10node/aot-llm</link>
-      <guid isPermaLink="false">https://github.com/p10node/aot-llm</guid>
-      <category>model</category>
-      <pubDate>Mon, 14 Dec 2026 06:53:46 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -142,12 +142,52 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Ask HN: Any Prompt Injection?</title>
-      <link>https://news.ycombinator.com/item?id=50787779</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50787779</guid>
-      <category>security</category>
-      <pubDate>Sun, 06 Dec 2026 21:10:09 +0000</pubDate>
+      <title>ollama: v0.40.23</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3</guid>
+      <category>harness</category>
+      <pubDate>Wed, 16 Dec 2026 20:50:00 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>ollama: v0.40.23-rc4: mlxrunner: bypass the file cache for near-capacity Metal loads (#20593)</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4</guid>
+      <category>harness</category>
+      <pubDate>Wed, 16 Dec 2026 20:31:46 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13390: vulkan: use the idle thread groups for small-K K-quant mat-vec (#34261)</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13390</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13390</guid>
+      <category>harness</category>
+      <pubDate>Wed, 16 Dec 2026 19:41:52 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13389</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13389</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13389</guid>
+      <category>harness</category>
+      <pubDate>Wed, 16 Dec 2026 19:40:53 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>Nativ, Local AI on your Apple device from the team behind mlx-VLM</title>
+      <link>https://runnativ.ai</link>
+      <guid isPermaLink="false">https://runnativ.ai</guid>
+      <category>harness</category>
+      <pubDate>Wed, 16 Dec 2026 16:27:04 +0000</pubDate>
       <source>hn</source>
+    </item>
+    <item>
+      <title>llama.cpp: v1.2.0</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0</guid>
+      <category>harness</category>
+      <pubDate>Wed, 16 Dec 2026 10:53:20 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>vLLM: proto-v0.7.0: vllm-proto 0.7.0</title>
@@ -155,46 +195,6 @@
       <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0</guid>
       <category>harness</category>
       <pubDate>Wed, 16 Dec 2026 07:44:31 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>ollama: v0.40.23</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2</guid>
-      <category>harness</category>
-      <pubDate>Wed, 16 Dec 2026 06:47:07 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13361</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13361</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13361</guid>
-      <category>harness</category>
-      <pubDate>Wed, 16 Dec 2026 06:05:21 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13362</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13362</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13362</guid>
-      <category>harness</category>
-      <pubDate>Wed, 16 Dec 2026 05:17:11 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13360</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13360</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13360</guid>
-      <category>harness</category>
-      <pubDate>Wed, 16 Dec 2026 04:39:39 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>ollama: v0.40.23-rc1: mlx: add Nemotron 3.5 Decision 8B support (#20553)</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.23-rc1</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.23-rc1</guid>
-      <category>harness</category>
-      <pubDate>Wed, 16 Dec 2026 04:13:44 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -214,12 +214,12 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Llama.cpp vs. Ollama: measured on the same 8 GB AMD GPU</title>
-      <link>https://kextcache.com/llama-cpp-vs-ollama/</link>
-      <guid isPermaLink="false">https://kextcache.com/llama-cpp-vs-ollama/</guid>
+      <title>ollama: v0.40.23-rc2: ci: install Windows dependencies from the runner temp dir (#20565)</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2</guid>
       <category>harness</category>
-      <pubDate>Tue, 15 Dec 2026 04:14:43 +0000</pubDate>
-      <source>hn</source>
+      <pubDate>Wed, 16 Dec 2026 06:11:28 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>Running Qwen 3.5 4B locally with Ollama and OpenCode</title>
@@ -230,20 +230,12 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Ccode (Open Source):A Lightweight AI Coding Workspace with Ollama,Claude,Codex</title>
-      <link>https://github.com/zhuzhuc/ccode</link>
-      <guid isPermaLink="false">https://github.com/zhuzhuc/ccode</guid>
+      <title>Llama.cpp vs. Ollama: measured on the same 8 GB AMD GPU</title>
+      <link>https://kextcache.com/llama-cpp-vs-ollama/</link>
+      <guid isPermaLink="false">https://kextcache.com/llama-cpp-vs-ollama/</guid>
       <category>harness</category>
-      <pubDate>Tue, 15 Dec 2026 02:49:46 +0000</pubDate>
+      <pubDate>Tue, 15 Dec 2026 04:14:43 +0000</pubDate>
       <source>hn</source>
-    </item>
-    <item>
-      <title>vLLM: v0.36.0rc0</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc0</link>
-      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc0</guid>
-      <category>harness</category>
-      <pubDate>Tue, 15 Dec 2026 07:03:10 +0000</pubDate>
-      <source>rss</source>
     </item>
   </channel>
 </rss>
