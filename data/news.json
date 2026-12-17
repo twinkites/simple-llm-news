@@ -1,23 +1,12 @@
 {
-  "generated_at": "2026-12-17T06:04:05.572985+00:00",
+  "generated_at": "2026-12-17T13:22:20.783564+00:00",
   "sections": {
     "model": [
-      {
-        "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
-        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-        "source": "hn",
-        "score": 25,
-        "published": "2026-12-17T02:59:38Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 25 points)"
-        }
-      },
       {
         "title": "Go Contributions in the LLM Era",
         "url": "https://go.dev/blog/llm-era",
         "source": "hn",
-        "score": 521,
+        "score": 523,
         "published": "2026-12-15T14:53:47Z",
         "truthiness": {
           "label": "green",
@@ -25,14 +14,36 @@
         }
       },
       {
-        "title": "Show HN: I abliterated a 35B model in 69 minutes for $7.38, Here's the Story",
-        "url": "https://huggingface.co/Oathbreaker-AI/oathbreaker-qwen4-35b-a3b-abliterated-GGUF",
+        "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
+        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
         "source": "hn",
-        "score": 1,
-        "published": "2026-12-17T04:12:30Z",
+        "score": 39,
+        "published": "2026-12-17T02:59:38Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 25 points)"
+        }
+      },
+      {
+        "title": "Show HN: CouncilAI – an LLM council desktop app for Windows, with local models",
+        "url": "https://councilai.ca/",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-17T11:45:10Z",
         "truthiness": {
           "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "Show HN: EvalDiff – 100% local LLM eval JSONL diff and CI gate (no uploads)",
+        "url": "https://evaldiff.miaodui.workers.dev/try",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-17T11:43:35Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -47,17 +58,6 @@
         }
       },
       {
-        "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
-        "url": "https://nostrface.co/",
-        "source": "hn",
-        "score": 6,
-        "published": "2026-12-16T22:14:00Z",
-        "truthiness": {
-          "label": "yellow",
-          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 6 points)"
-        }
-      },
-      {
         "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
         "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
         "source": "hn",
@@ -69,6 +69,28 @@
         }
       },
       {
+        "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
+        "url": "https://nostrface.co/",
+        "source": "hn",
+        "score": 11,
+        "published": "2026-12-16T22:14:00Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 6 points)"
+        }
+      },
+      {
+        "title": "Matilda Quokka 1. An Australian 40B open-weights reasoning model",
+        "url": "https://maincode.com/research/matilda-quokka",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-17T08:45:18Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
         "title": "3M open-weight models, and what's inside one",
         "url": "https://ngrok.com/blog/open-weight-models",
         "source": "hn",
@@ -77,6 +99,17 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 79 points)"
+        }
+      },
+      {
+        "title": "Show HN: I abliterated a 35B model in 69 minutes for $7.38, Here's the Story",
+        "url": "https://huggingface.co/Oathbreaker-AI/oathbreaker-qwen4-35b-a3b-abliterated-GGUF",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-17T04:12:30Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
       {
@@ -99,39 +132,6 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 504 points)"
-        }
-      },
-      {
-        "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-        "url": "https://arxiv.org/abs/2509.24372",
-        "source": "hn",
-        "score": 232,
-        "published": "2026-12-11T17:12:56Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 206 points)"
-        }
-      },
-      {
-        "title": "Local LLM development is here?",
-        "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
-        "source": "hn",
-        "score": 514,
-        "published": "2026-12-08T11:43:29Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 89 points)"
-        }
-      },
-      {
-        "title": "Show HN: Local LLM Lab – Tracking My Progress on My Local AI Journey",
-        "url": "http://104.207.89.106:8110/",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-16T22:19:47Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       }
     ],
@@ -170,17 +170,6 @@
         }
       },
       {
-        "title": "Custom-trained Adversarial Images against Qwen4-35B-A3B",
-        "url": "https://www.reddit.com/r/LocalLLM/comments/1yj4vzx/i_trained_3_raw_448x448_pngs_that_steer_a_100/",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-12T22:33:52Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
         "title": "4B Prompt Injection Classifier beats Opus 5.5 on Browsersafe++",
         "url": "https://browsesafe.perplexity.ai/leaderboard/",
         "source": "hn",
@@ -190,26 +179,48 @@
           "label": "yellow",
           "reason": "Sober framing, moderate corroboration (a Hacker News submission, 6 points)"
         }
+      },
+      {
+        "title": "Custom-trained Adversarial Images against Qwen4-35B-A3B",
+        "url": "https://www.reddit.com/r/LocalLLM/comments/1yj4vzx/i_trained_3_raw_448x448_pngs_that_steer_a_100/",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-12T22:33:52Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
       }
     ],
     "harness": [
       {
-        "title": "llama.cpp: b13409",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13409",
+        "title": "llama.cpp: b13417",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13417",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-17T05:28:33+00:00",
+        "published": "2026-12-17T12:58:23+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13408",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13408",
+        "title": "llama.cpp: b13415",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13415",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-17T04:52:14+00:00",
+        "published": "2026-12-17T12:17:49+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13418: CUDA: avoid J=32 MMQ register spills on RDNA3 (#31751)",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13418",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-17T10:32:46+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -221,17 +232,6 @@
         "source": "rss",
         "score": 0,
         "published": "2026-12-17T04:25:36+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13407",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13407",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-17T03:59:34+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
