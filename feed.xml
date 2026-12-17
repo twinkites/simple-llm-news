@@ -4,7 +4,15 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 21:13:01 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:04:05 +0000</lastBuildDate>
+    <item>
+      <title>Safe AI bill would make frontier open weight models infeasible [pdf]</title>
+      <link>https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</link>
+      <guid isPermaLink="false">https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</guid>
+      <category>model</category>
+      <pubDate>Thu, 17 Dec 2026 02:59:38 +0000</pubDate>
+      <source>hn</source>
+    </item>
     <item>
       <title>Go Contributions in the LLM Era</title>
       <link>https://go.dev/blog/llm-era</link>
@@ -14,11 +22,27 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Show HN: I abliterated a 35B model in 69 minutes for $7.38, Here&#x27;s the Story</title>
+      <link>https://huggingface.co/Oathbreaker-AI/oathbreaker-qwen4-35b-a3b-abliterated-GGUF</link>
+      <guid isPermaLink="false">https://huggingface.co/Oathbreaker-AI/oathbreaker-qwen4-35b-a3b-abliterated-GGUF</guid>
+      <category>model</category>
+      <pubDate>Thu, 17 Dec 2026 04:12:30 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>US govt and frontier AI labs plotting to kill off open-weight AI models?</title>
       <link>https://twitter.com/franzbruckhoff/status/2130839147124519241</link>
       <guid isPermaLink="false">https://twitter.com/franzbruckhoff/status/2130839147124519241</guid>
       <category>model</category>
       <pubDate>Fri, 11 Dec 2026 02:39:54 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>NostrFace – Uncensorable open-weight AI models and datasets on Nostr</title>
+      <link>https://nostrface.co/</link>
+      <guid isPermaLink="false">https://nostrface.co/</guid>
+      <category>model</category>
+      <pubDate>Wed, 16 Dec 2026 22:14:00 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -46,19 +70,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning</title>
-      <link>https://arxiv.org/abs/2509.24372</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2509.24372</guid>
-      <category>model</category>
-      <pubDate>Fri, 11 Dec 2026 17:12:56 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</title>
       <link>https://web.eecs.umich.edu/~paulgrub/essay.html</link>
       <guid isPermaLink="false">https://web.eecs.umich.edu/~paulgrub/essay.html</guid>
       <category>model</category>
       <pubDate>Tue, 08 Dec 2026 19:57:30 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning</title>
+      <link>https://arxiv.org/abs/2509.24372</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2509.24372</guid>
+      <category>model</category>
+      <pubDate>Fri, 11 Dec 2026 17:12:56 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -70,35 +94,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Found out regex rules caught 2% of prompt injections but small model caught 40%</title>
-      <link>https://aiadvances.org/regex-rules-caught-2-of-prompt-injections-a-small-model-caught-40-f1be24473fc1</link>
-      <guid isPermaLink="false">https://aiadvances.org/regex-rules-caught-2-of-prompt-injections-a-small-model-caught-40-f1be24473fc1</guid>
+      <title>Show HN: Local LLM Lab – Tracking My Progress on My Local AI Journey</title>
+      <link>http://104.207.89.106:8110/</link>
+      <guid isPermaLink="false">http://104.207.89.106:8110/</guid>
       <category>model</category>
-      <pubDate>Wed, 16 Dec 2026 12:46:49 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Open-weight models are a powerful check on market leaders</title>
-      <link>https://www.washingtonpost.com/opinions/2026/12/14/open-weight-ai-models-are-essential-competition-innovation/</link>
-      <guid isPermaLink="false">https://www.washingtonpost.com/opinions/2026/12/14/open-weight-ai-models-are-essential-competition-innovation/</guid>
-      <category>model</category>
-      <pubDate>Tue, 15 Dec 2026 09:00:11 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Hugging Face Memo Series</title>
-      <link>https://huggingface.co/blog/huggingface/hugging-face-memo-series-security</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/huggingface/hugging-face-memo-series-security</guid>
-      <category>model</category>
-      <pubDate>Wed, 16 Dec 2026 12:20:44 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>Trained continual learning model on laptop and approached GPT-2 Large on enwik-9</title>
-      <link>https://news.ycombinator.com/item?id=50906813</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50906813</guid>
-      <category>model</category>
-      <pubDate>Tue, 15 Dec 2026 16:21:31 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 22:19:47 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -142,35 +142,35 @@
       <source>hn</source>
     </item>
     <item>
+      <title>llama.cpp: b13409</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13409</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13409</guid>
+      <category>harness</category>
+      <pubDate>Thu, 17 Dec 2026 05:28:33 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13408</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13408</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13408</guid>
+      <category>harness</category>
+      <pubDate>Thu, 17 Dec 2026 04:52:14 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
       <title>ollama: v0.40.23</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3</guid>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.23</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.23</guid>
       <category>harness</category>
-      <pubDate>Wed, 16 Dec 2026 20:50:00 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 04:25:36 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>ollama: v0.40.23-rc4: mlxrunner: bypass the file cache for near-capacity Metal loads (#20593)</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4</guid>
+      <title>llama.cpp: b13407</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13407</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13407</guid>
       <category>harness</category>
-      <pubDate>Wed, 16 Dec 2026 20:31:46 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13390: vulkan: use the idle thread groups for small-K K-quant mat-vec (#34261)</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13390</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13390</guid>
-      <category>harness</category>
-      <pubDate>Wed, 16 Dec 2026 19:41:52 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13389</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13389</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13389</guid>
-      <category>harness</category>
-      <pubDate>Wed, 16 Dec 2026 19:40:53 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 03:59:34 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -182,43 +182,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: v1.2.0</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/v1.2.0</guid>
+      <title>ollama: v0.40.23-rc4: mlxrunner: bypass the file cache for near-capacity Metal loads (#20593)</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4</guid>
       <category>harness</category>
-      <pubDate>Wed, 16 Dec 2026 10:53:20 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 20:31:46 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>vLLM: proto-v0.7.0: vllm-proto 0.7.0</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0</link>
-      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0</guid>
+      <title>ollama: v0.40.23-rc3: mlx: add GLM 5.3 and 5.3 Flash support (#20439)</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.23-rc3</guid>
       <category>harness</category>
-      <pubDate>Wed, 16 Dec 2026 07:44:31 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>Show HN: RS HashGentic-CLI Coding Agent, Built by Rust, Compatible with Ollama</title>
-      <link>https://github.com/Hash-7777/HashGentic-CLI</link>
-      <guid isPermaLink="false">https://github.com/Hash-7777/HashGentic-CLI</guid>
-      <category>harness</category>
-      <pubDate>Tue, 15 Dec 2026 23:53:58 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: SphereLUT – Zero-multiply LLM runtime, 3x faster JSON than llama.cpp</title>
-      <link>https://github.com/inSeas0n/SphereLUT</link>
-      <guid isPermaLink="false">https://github.com/inSeas0n/SphereLUT</guid>
-      <category>harness</category>
-      <pubDate>Tue, 15 Dec 2026 16:23:29 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>ollama: v0.40.23-rc2: ci: install Windows dependencies from the runner temp dir (#20565)</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.23-rc2</guid>
-      <category>harness</category>
-      <pubDate>Wed, 16 Dec 2026 06:11:28 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 19:56:31 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -230,11 +206,35 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Show HN: SphereLUT – Zero-multiply LLM runtime, 3x faster JSON than llama.cpp</title>
+      <link>https://github.com/inSeas0n/SphereLUT</link>
+      <guid isPermaLink="false">https://github.com/inSeas0n/SphereLUT</guid>
+      <category>harness</category>
+      <pubDate>Tue, 15 Dec 2026 16:23:29 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>Llama.cpp vs. Ollama: measured on the same 8 GB AMD GPU</title>
       <link>https://kextcache.com/llama-cpp-vs-ollama/</link>
       <guid isPermaLink="false">https://kextcache.com/llama-cpp-vs-ollama/</guid>
       <category>harness</category>
       <pubDate>Tue, 15 Dec 2026 04:14:43 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>vLLM: proto-v0.7.0: vllm-proto 0.7.0</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0</link>
+      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/proto-v0.7.0</guid>
+      <category>harness</category>
+      <pubDate>Wed, 16 Dec 2026 07:44:31 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>Ccode (Open Source):A Lightweight AI Coding Workspace with Ollama,Claude,Codex</title>
+      <link>https://github.com/zhuzhuc/ccode</link>
+      <guid isPermaLink="false">https://github.com/zhuzhuc/ccode</guid>
+      <category>harness</category>
+      <pubDate>Tue, 15 Dec 2026 02:49:46 +0000</pubDate>
       <source>hn</source>
     </item>
   </channel>
