@@ -4,7 +4,7 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Fri, 18 Dec 2026 05:34:22 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:59:54 +0000</lastBuildDate>
     <item>
       <title>Go Contributions in the LLM Era</title>
       <link>https://go.dev/blog/llm-era</link>
@@ -14,12 +14,12 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
-      <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
+      <title>US govt and frontier AI labs plotting to kill off open-weight AI models?</title>
+      <link>https://twitter.com/franzbruckhoff/status/2130839147124519241</link>
+      <guid isPermaLink="false">https://twitter.com/franzbruckhoff/status/2130839147124519241</guid>
       <category>model</category>
-      <pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
-      <source>rss</source>
+      <pubDate>Fri, 11 Dec 2026 02:39:54 +0000</pubDate>
+      <source>hn</source>
     </item>
     <item>
       <title>Safe AI bill would make frontier open weight models infeasible [pdf]</title>
@@ -27,14 +27,6 @@
       <guid isPermaLink="false">https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</guid>
       <category>model</category>
       <pubDate>Thu, 17 Dec 2026 02:59:38 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>US govt and frontier AI labs plotting to kill off open-weight AI models?</title>
-      <link>https://twitter.com/franzbruckhoff/status/2130839147124519241</link>
-      <guid isPermaLink="false">https://twitter.com/franzbruckhoff/status/2130839147124519241</guid>
-      <category>model</category>
-      <pubDate>Fri, 11 Dec 2026 02:39:54 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -54,14 +46,6 @@
       <source>hn</source>
     </item>
     <item>
-      <title>3M open-weight models, and what&#x27;s inside one</title>
-      <link>https://ngrok.com/blog/open-weight-models</link>
-      <guid isPermaLink="false">https://ngrok.com/blog/open-weight-models</guid>
-      <category>model</category>
-      <pubDate>Mon, 14 Dec 2026 17:23:32 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Grafana introduces open-weight models for Observability</title>
       <link>https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/</link>
       <guid isPermaLink="false">https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/</guid>
@@ -70,11 +54,35 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Local LLM development is here?</title>
-      <link>https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/</link>
-      <guid isPermaLink="false">https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/</guid>
+      <title>Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad</title>
+      <link>https://web.eecs.umich.edu/~paulgrub/essay.html</link>
+      <guid isPermaLink="false">https://web.eecs.umich.edu/~paulgrub/essay.html</guid>
       <category>model</category>
-      <pubDate>Tue, 08 Dec 2026 11:43:29 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 19:57:30 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>3M open-weight models, and what&#x27;s inside one</title>
+      <link>https://ngrok.com/blog/open-weight-models</link>
+      <guid isPermaLink="false">https://ngrok.com/blog/open-weight-models</guid>
+      <category>model</category>
+      <pubDate>Mon, 14 Dec 2026 17:23:32 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
+      <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
+      <category>model</category>
+      <pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>How well can AI label robot video? 7 VLMs on a robotics benchmark</title>
+      <link>https://meg.camp/writing/robot-video-labeling</link>
+      <guid isPermaLink="false">https://meg.camp/writing/robot-video-labeling</guid>
+      <category>model</category>
+      <pubDate>Thu, 17 Dec 2026 16:38:27 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -83,14 +91,6 @@
       <guid isPermaLink="false">https://github.com/bhanuprassad/lifefetch</guid>
       <category>model</category>
       <pubDate>Thu, 17 Dec 2026 20:43:28 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>How well can AI label robot video? 7 VLMs on a robotics benchmark</title>
-      <link>https://meg.camp/writing/robot-video-labeling</link>
-      <guid isPermaLink="false">https://meg.camp/writing/robot-video-labeling</guid>
-      <category>model</category>
-      <pubDate>Thu, 17 Dec 2026 16:38:27 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -142,14 +142,6 @@
       <source>hn</source>
     </item>
     <item>
-      <title>4B Prompt Injection Classifier beats Opus 5.5 on Browsersafe++</title>
-      <link>https://browsesafe.perplexity.ai/leaderboard/</link>
-      <guid isPermaLink="false">https://browsesafe.perplexity.ai/leaderboard/</guid>
-      <category>security</category>
-      <pubDate>Tue, 08 Dec 2026 07:55:47 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Custom-trained Adversarial Images against Qwen4-35B-A3B</title>
       <link>https://www.reddit.com/r/LocalLLM/comments/1yj4vzx/i_trained_3_raw_448x448_pngs_that_steer_a_100/</link>
       <guid isPermaLink="false">https://www.reddit.com/r/LocalLLM/comments/1yj4vzx/i_trained_3_raw_448x448_pngs_that_steer_a_100/</guid>
@@ -158,11 +150,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13450</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13450</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13450</guid>
+      <title>llama.cpp: b13465: ggml-hip : compress the embedded device code by default (#35094)</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13465</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13465</guid>
       <category>harness</category>
-      <pubDate>Fri, 18 Dec 2026 05:16:32 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 12:33:01 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13464</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13464</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13464</guid>
+      <category>harness</category>
+      <pubDate>Fri, 18 Dec 2026 11:25:20 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -174,25 +174,25 @@
       <source>hn</source>
     </item>
     <item>
-      <title>ollama: v0.40.24</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2</guid>
+      <title>llama.cpp: b13458: ggml-hrx: statically link runtime and Loom compiler from source (#34843)</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13458</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13458</guid>
       <category>harness</category>
-      <pubDate>Fri, 18 Dec 2026 02:19:08 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13449: sycl: Delay recording graph until it is likely to pay off (#34145)</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13449</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13449</guid>
-      <category>harness</category>
-      <pubDate>Fri, 18 Dec 2026 02:12:44 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 08:30:41 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
       <title>ollama: v0.40.24</title>
       <link>https://github.com/ollama/ollama/releases/tag/v0.40.24</link>
       <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.24</guid>
+      <category>harness</category>
+      <pubDate>Fri, 18 Dec 2026 06:35:52 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>ollama: v0.40.24-rc2</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2</guid>
       <category>harness</category>
       <pubDate>Fri, 18 Dec 2026 01:35:11 +0000</pubDate>
       <source>rss</source>
@@ -203,14 +203,6 @@
       <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1</guid>
       <category>harness</category>
       <pubDate>Fri, 18 Dec 2026 00:39:27 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13448</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13448</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13448</guid>
-      <category>harness</category>
-      <pubDate>Fri, 18 Dec 2026 00:21:20 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -246,11 +238,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: SphereLUT – Zero-multiply LLM runtime, 3x faster JSON than llama.cpp</title>
-      <link>https://github.com/inSeas0n/SphereLUT</link>
-      <guid isPermaLink="false">https://github.com/inSeas0n/SphereLUT</guid>
+      <title>Llama.cpp vs. Ollama: measured on the same 8 GB AMD GPU</title>
+      <link>https://kextcache.com/llama-cpp-vs-ollama/</link>
+      <guid isPermaLink="false">https://kextcache.com/llama-cpp-vs-ollama/</guid>
       <category>harness</category>
-      <pubDate>Tue, 15 Dec 2026 16:23:29 +0000</pubDate>
+      <pubDate>Tue, 15 Dec 2026 04:14:43 +0000</pubDate>
       <source>hn</source>
     </item>
   </channel>
