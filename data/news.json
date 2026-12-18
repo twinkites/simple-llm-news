@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T22:14:34.079099+00:00",
+  "generated_at": "2026-12-18T05:34:22.578928+00:00",
   "sections": {
     "model": [
       {
         "title": "Go Contributions in the LLM Era",
         "url": "https://go.dev/blog/llm-era",
         "source": "hn",
-        "score": 526,
+        "score": 527,
         "published": "2026-12-15T14:53:47Z",
         "truthiness": {
           "label": "green",
@@ -14,21 +14,21 @@
         }
       },
       {
-        "title": "Show HN: Lifefetch, a Rust fetch CLI for hardware era and local LLM fit",
-        "url": "https://github.com/bhanuprassad/lifefetch",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-17T20:43:28Z",
+        "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-18T05:00:13+00:00",
         "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
         "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
         "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
         "source": "hn",
-        "score": 41,
+        "score": 42,
         "published": "2026-12-17T02:59:38Z",
         "truthiness": {
           "label": "green",
@@ -47,17 +47,6 @@
         }
       },
       {
-        "title": "How well can AI label robot video? 7 VLMs on a robotics benchmark",
-        "url": "https://meg.camp/writing/robot-video-labeling",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-17T16:38:27Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
         "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
         "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
         "source": "hn",
@@ -69,21 +58,10 @@
         }
       },
       {
-        "title": "Best Open Weight AI Models",
-        "url": "https://vercel.com/i/open-weight-ai-models",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-17T14:15:36Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
         "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
         "url": "https://nostrface.co/",
         "source": "hn",
-        "score": 12,
+        "score": 31,
         "published": "2026-12-16T22:14:00Z",
         "truthiness": {
           "label": "yellow",
@@ -102,17 +80,6 @@
         }
       },
       {
-        "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
-        "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-17T17:52:43+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "Grafana introduces open-weight models for Observability",
         "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
         "source": "hn",
@@ -124,11 +91,44 @@
         }
       },
       {
-        "title": "Show HN: EvalDiff – 100% local LLM eval JSONL diff and CI gate (no uploads)",
-        "url": "https://evaldiff.miaodui.workers.dev/try",
+        "title": "Local LLM development is here?",
+        "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/",
+        "source": "hn",
+        "score": 515,
+        "published": "2026-12-08T11:43:29Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 515 points)"
+        }
+      },
+      {
+        "title": "Show HN: Lifefetch, a Rust fetch CLI for hardware era and local LLM fit",
+        "url": "https://github.com/bhanuprassad/lifefetch",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-17T20:43:28Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "How well can AI label robot video? 7 VLMs on a robotics benchmark",
+        "url": "https://meg.camp/writing/robot-video-labeling",
         "source": "hn",
         "score": 2,
-        "published": "2026-12-17T11:43:35Z",
+        "published": "2026-12-17T16:38:27Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "Best Open Weight AI Models",
+        "url": "https://vercel.com/i/open-weight-ai-models",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-17T14:15:36Z",
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
@@ -137,14 +137,14 @@
     ],
     "security": [
       {
-        "title": "Prompt Injection as a Distribution Channel",
-        "url": "https://kosem.ai/blog/prompt-injection-as-a-distribution-channel",
+        "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
+        "url": "https://github.com/12123124/0prompt",
         "source": "hn",
-        "score": 1,
-        "published": "2026-12-17T18:07:36Z",
+        "score": 7,
+        "published": "2026-12-18T00:26:19Z",
         "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 7 points)"
         }
       },
       {
@@ -156,6 +156,17 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 276 points)"
+        }
+      },
+      {
+        "title": "Prompt Injection as a Distribution Channel",
+        "url": "https://kosem.ai/blog/prompt-injection-as-a-distribution-channel",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-17T18:07:36Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
       {
@@ -205,44 +216,77 @@
     ],
     "harness": [
       {
+        "title": "llama.cpp: b13450",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13450",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-18T05:16:32+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama",
+        "url": "https://github.com/SikamikanikoBG/patzer",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-18T03:59:41Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
         "title": "ollama: v0.40.24",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-17T22:05:01+00:00",
+        "published": "2026-12-18T02:19:08+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13442: mtmd : use BF16 accumulation in the pixtral graph (#34436)",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13442",
+        "title": "llama.cpp: b13449: sycl: Delay recording graph until it is likely to pay off (#34145)",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13449",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-17T20:29:46+00:00",
+        "published": "2026-12-18T02:12:44+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13441: chat : respect string tool arguments in the autoparser analysis (#34927)",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13441",
+        "title": "ollama: v0.40.24",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-17T19:55:35+00:00",
+        "published": "2026-12-18T01:35:11+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-        "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+        "title": "ollama: v0.40.24-rc1: server: abort interrupted cloud responses after gin recovery (#20566)",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-17T19:24:18+00:00",
+        "published": "2026-12-18T00:39:27+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13448",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13448",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-18T00:21:20+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -260,11 +304,11 @@
         }
       },
       {
-        "title": "llama.cpp: b13438",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13438",
+        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+        "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-17T16:16:24+00:00",
+        "published": "2026-12-17T19:24:18+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -282,17 +326,6 @@
         }
       },
       {
-        "title": "ollama: v0.40.23",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-17T04:25:36+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "Running Qwen 3.5 4B locally with Ollama and OpenCode",
         "url": "https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html",
         "source": "hn",
@@ -304,17 +337,6 @@
         }
       },
       {
-        "title": "ollama: v0.40.23-rc4: mlxrunner: bypass the file cache for near-capacity Metal loads (#20593)",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-16T20:31:46+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "Show HN: SphereLUT – Zero-multiply LLM runtime, 3x faster JSON than llama.cpp",
         "url": "https://github.com/inSeas0n/SphereLUT",
         "source": "hn",
@@ -323,17 +345,6 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
-        "title": "Llama.cpp vs. Ollama: measured on the same 8 GB AMD GPU",
-        "url": "https://kextcache.com/llama-cpp-vs-ollama/",
-        "source": "hn",
-        "score": 3,
-        "published": "2026-12-15T04:14:43Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
         }
       }
     ]

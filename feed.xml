@@ -4,7 +4,7 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Thu, 17 Dec 2026 22:14:34 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 05:34:22 +0000</lastBuildDate>
     <item>
       <title>Go Contributions in the LLM Era</title>
       <link>https://go.dev/blog/llm-era</link>
@@ -14,12 +14,12 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: Lifefetch, a Rust fetch CLI for hardware era and local LLM fit</title>
-      <link>https://github.com/bhanuprassad/lifefetch</link>
-      <guid isPermaLink="false">https://github.com/bhanuprassad/lifefetch</guid>
+      <title>Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters</title>
+      <link>https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts</guid>
       <category>model</category>
-      <pubDate>Thu, 17 Dec 2026 20:43:28 +0000</pubDate>
-      <source>hn</source>
+      <pubDate>Fri, 18 Dec 2026 05:00:13 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>Safe AI bill would make frontier open weight models infeasible [pdf]</title>
@@ -38,27 +38,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>How well can AI label robot video? 7 VLMs on a robotics benchmark</title>
-      <link>https://meg.camp/writing/robot-video-labeling</link>
-      <guid isPermaLink="false">https://meg.camp/writing/robot-video-labeling</guid>
-      <category>model</category>
-      <pubDate>Thu, 17 Dec 2026 16:38:27 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Deterministic BitTorrent Infohashes for Open-Weight Models</title>
       <link>https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</link>
       <guid isPermaLink="false">https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</guid>
       <category>model</category>
       <pubDate>Sun, 13 Dec 2026 14:26:20 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Best Open Weight AI Models</title>
-      <link>https://vercel.com/i/open-weight-ai-models</link>
-      <guid isPermaLink="false">https://vercel.com/i/open-weight-ai-models</guid>
-      <category>model</category>
-      <pubDate>Thu, 17 Dec 2026 14:15:36 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -78,14 +62,6 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch</title>
-      <link>https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2</guid>
-      <category>model</category>
-      <pubDate>Thu, 17 Dec 2026 17:52:43 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
       <title>Grafana introduces open-weight models for Observability</title>
       <link>https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/</link>
       <guid isPermaLink="false">https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/</guid>
@@ -94,19 +70,43 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: EvalDiff – 100% local LLM eval JSONL diff and CI gate (no uploads)</title>
-      <link>https://evaldiff.miaodui.workers.dev/try</link>
-      <guid isPermaLink="false">https://evaldiff.miaodui.workers.dev/try</guid>
+      <title>Local LLM development is here?</title>
+      <link>https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/</link>
+      <guid isPermaLink="false">https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/</guid>
       <category>model</category>
-      <pubDate>Thu, 17 Dec 2026 11:43:35 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 11:43:29 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
-      <title>Prompt Injection as a Distribution Channel</title>
-      <link>https://kosem.ai/blog/prompt-injection-as-a-distribution-channel</link>
-      <guid isPermaLink="false">https://kosem.ai/blog/prompt-injection-as-a-distribution-channel</guid>
+      <title>Show HN: Lifefetch, a Rust fetch CLI for hardware era and local LLM fit</title>
+      <link>https://github.com/bhanuprassad/lifefetch</link>
+      <guid isPermaLink="false">https://github.com/bhanuprassad/lifefetch</guid>
+      <category>model</category>
+      <pubDate>Thu, 17 Dec 2026 20:43:28 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>How well can AI label robot video? 7 VLMs on a robotics benchmark</title>
+      <link>https://meg.camp/writing/robot-video-labeling</link>
+      <guid isPermaLink="false">https://meg.camp/writing/robot-video-labeling</guid>
+      <category>model</category>
+      <pubDate>Thu, 17 Dec 2026 16:38:27 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Best Open Weight AI Models</title>
+      <link>https://vercel.com/i/open-weight-ai-models</link>
+      <guid isPermaLink="false">https://vercel.com/i/open-weight-ai-models</guid>
+      <category>model</category>
+      <pubDate>Thu, 17 Dec 2026 14:15:36 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>0prompt – Automated red-teaming, prompt injection, for LLM endpoints</title>
+      <link>https://github.com/12123124/0prompt</link>
+      <guid isPermaLink="false">https://github.com/12123124/0prompt</guid>
       <category>security</category>
-      <pubDate>Thu, 17 Dec 2026 18:07:36 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 00:26:19 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -115,6 +115,14 @@
       <guid isPermaLink="false">https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</guid>
       <category>security</category>
       <pubDate>Thu, 10 Dec 2026 20:13:06 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Prompt Injection as a Distribution Channel</title>
+      <link>https://kosem.ai/blog/prompt-injection-as-a-distribution-channel</link>
+      <guid isPermaLink="false">https://kosem.ai/blog/prompt-injection-as-a-distribution-channel</guid>
+      <category>security</category>
+      <pubDate>Thu, 17 Dec 2026 18:07:36 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -150,35 +158,59 @@
       <source>hn</source>
     </item>
     <item>
+      <title>llama.cpp: b13450</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13450</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13450</guid>
+      <category>harness</category>
+      <pubDate>Fri, 18 Dec 2026 05:16:32 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama</title>
+      <link>https://github.com/SikamikanikoBG/patzer</link>
+      <guid isPermaLink="false">https://github.com/SikamikanikoBG/patzer</guid>
+      <category>harness</category>
+      <pubDate>Fri, 18 Dec 2026 03:59:41 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>ollama: v0.40.24</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.24-rc0</guid>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2</guid>
       <category>harness</category>
-      <pubDate>Thu, 17 Dec 2026 22:05:01 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 02:19:08 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13442: mtmd : use BF16 accumulation in the pixtral graph (#34436)</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13442</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13442</guid>
+      <title>llama.cpp: b13449: sycl: Delay recording graph until it is likely to pay off (#34145)</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13449</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13449</guid>
       <category>harness</category>
-      <pubDate>Thu, 17 Dec 2026 20:29:46 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 02:12:44 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13441: chat : respect string tool arguments in the autoparser analysis (#34927)</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13441</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13441</guid>
+      <title>ollama: v0.40.24</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.24</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.24</guid>
       <category>harness</category>
-      <pubDate>Thu, 17 Dec 2026 19:55:35 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 01:35:11 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
-      <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
+      <title>ollama: v0.40.24-rc1: server: abort interrupted cloud responses after gin recovery (#20566)</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1</guid>
       <category>harness</category>
-      <pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 00:39:27 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13448</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13448</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13448</guid>
+      <category>harness</category>
+      <pubDate>Fri, 18 Dec 2026 00:21:20 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -190,11 +222,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13438</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13438</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13438</guid>
+      <title>Adding segmentation and text-free pointing to vLLM for Molmo 3</title>
+      <link>https://huggingface.co/blog/allenai/molmo3-vllm</link>
+      <guid isPermaLink="false">https://huggingface.co/blog/allenai/molmo3-vllm</guid>
       <category>harness</category>
-      <pubDate>Thu, 17 Dec 2026 16:16:24 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 19:24:18 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -206,14 +238,6 @@
       <source>hn</source>
     </item>
     <item>
-      <title>ollama: v0.40.23</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.23</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.23</guid>
-      <category>harness</category>
-      <pubDate>Thu, 17 Dec 2026 04:25:36 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
       <title>Running Qwen 3.5 4B locally with Ollama and OpenCode</title>
       <link>https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html</link>
       <guid isPermaLink="false">https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html</guid>
@@ -222,27 +246,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>ollama: v0.40.23-rc4: mlxrunner: bypass the file cache for near-capacity Metal loads (#20593)</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.23-rc4</guid>
-      <category>harness</category>
-      <pubDate>Wed, 16 Dec 2026 20:31:46 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
       <title>Show HN: SphereLUT – Zero-multiply LLM runtime, 3x faster JSON than llama.cpp</title>
       <link>https://github.com/inSeas0n/SphereLUT</link>
       <guid isPermaLink="false">https://github.com/inSeas0n/SphereLUT</guid>
       <category>harness</category>
       <pubDate>Tue, 15 Dec 2026 16:23:29 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Llama.cpp vs. Ollama: measured on the same 8 GB AMD GPU</title>
-      <link>https://kextcache.com/llama-cpp-vs-ollama/</link>
-      <guid isPermaLink="false">https://kextcache.com/llama-cpp-vs-ollama/</guid>
-      <category>harness</category>
-      <pubDate>Tue, 15 Dec 2026 04:14:43 +0000</pubDate>
       <source>hn</source>
     </item>
   </channel>
