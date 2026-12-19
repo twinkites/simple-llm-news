@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:10:33.412529+00:00",
+  "generated_at": "2026-12-19T05:26:17.880101+00:00",
   "sections": {
     "model": [
       {
@@ -11,6 +11,17 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 419 points)"
+        }
+      },
+      {
+        "title": "FerrisLM – Run a local LLM in the browser (open source)",
+        "url": "https://dmnk.co/ferrislm/app/",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-19T01:57:31Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -47,17 +58,6 @@
         }
       },
       {
-        "title": "Show HN: The Industrial Council, a game that utilizes a local LLM",
-        "url": "https://store.steampowered.com/app/4181990/The_Industrial_Council/",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-18T13:04:01Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
         "title": "LLM Memory Calculator",
         "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
         "source": "hn",
@@ -66,17 +66,6 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 162 points)"
-        }
-      },
-      {
-        "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
-        "url": "https://nostrface.co/",
-        "source": "hn",
-        "score": 33,
-        "published": "2026-12-16T22:14:00Z",
-        "truthiness": {
-          "label": "yellow",
-          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 6 points)"
         }
       },
       {
@@ -91,6 +80,17 @@
         }
       },
       {
+        "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
+        "url": "https://nostrface.co/",
+        "source": "hn",
+        "score": 33,
+        "published": "2026-12-16T22:14:00Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 6 points)"
+        }
+      },
+      {
         "title": "3M open-weight models, and what's inside one",
         "url": "https://ngrok.com/blog/open-weight-models",
         "source": "hn",
@@ -102,14 +102,25 @@
         }
       },
       {
-        "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-        "url": "https://arxiv.org/abs/2509.24372",
+        "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+        "url": "https://arxiv.org/abs/2612.19018",
         "source": "hn",
-        "score": 232,
-        "published": "2026-12-11T17:12:56Z",
+        "score": 57,
+        "published": "2026-12-15T15:44:26Z",
         "truthiness": {
           "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 232 points)"
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 57 points)"
+        }
+      },
+      {
+        "title": "Show HN: The Industrial Council, a game that utilizes a local LLM",
+        "url": "https://store.steampowered.com/app/4181990/The_Industrial_Council/",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-18T13:04:01Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -121,17 +132,6 @@
         "truthiness": {
           "label": "yellow",
           "reason": "Sober framing, moderate corroboration (a Hacker News submission, 19 points)"
-        }
-      },
-      {
-        "title": "How well can AI label robot video? 7 VLMs on a robotics benchmark",
-        "url": "https://meg.camp/writing/robot-video-labeling",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-17T16:38:27Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       }
     ],
@@ -205,43 +205,32 @@
     ],
     "harness": [
       {
-        "title": "llama.cpp: b13468",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13468",
+        "title": "llama.cpp: b13499",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13499",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-18T22:04:39+00:00",
+        "published": "2026-12-19T02:58:51+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13487: release : disable Ubuntu ROCm and revert HIP compression (#35140)",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13487",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-18T20:21:40+00:00",
+        "title": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
+        "url": "https://github.com/Dmytroportianka/local-ai-toolkit",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-18T23:04:12Z",
         "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13467",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13467",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-18T19:01:24+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
       {
         "title": "Show HN: Sniperp – 7venue perp microstructure terminal and MCP server",
         "url": "https://sniperp.com/",
         "source": "hn",
-        "score": 1,
+        "score": 3,
         "published": "2026-12-18T16:34:53Z",
         "truthiness": {
           "label": "red",
@@ -249,11 +238,33 @@
         }
       },
       {
-        "title": "vLLM: v0.36.0rc1",
-        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1",
+        "title": "sglang: v1.0.1",
+        "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-18T13:18:22+00:00",
+        "published": "2026-12-19T00:26:50+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13496: mtmd : write the video buffer to ffmpeg in chunks (#34199)",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13496",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-18T22:46:02+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13495",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13495",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-18T22:27:55+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -268,6 +279,17 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "vLLM: v0.36.0rc1",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-18T13:18:22+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
@@ -293,28 +315,6 @@
         }
       },
       {
-        "title": "ollama: v0.40.24-rc2",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-18T01:35:11+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "ollama: v0.40.24-rc1: server: abort interrupted cloud responses after gin recovery (#20566)",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc1",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-18T00:39:27+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "Running Qwen 3.5 4B locally with Ollama and OpenCode",
         "url": "https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html",
         "source": "hn",
@@ -326,11 +326,11 @@
         }
       },
       {
-        "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-        "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+        "title": "ollama: v0.40.24-rc2",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-17T19:24:18+00:00",
+        "published": "2026-12-18T01:35:11+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
