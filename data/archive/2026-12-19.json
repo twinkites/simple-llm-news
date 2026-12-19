@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:26:49.890890+00:00",
+  "generated_at": "2026-12-19T21:28:26.076113+00:00",
   "sections": {
     "model": [
       {
@@ -17,22 +17,11 @@
         "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
         "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
         "source": "hn",
-        "score": 987,
+        "score": 989,
         "published": "2026-12-11T02:39:54Z",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 814 points)"
-        }
-      },
-      {
-        "title": "FerrisLM – Run a local LLM in the browser (open source)",
-        "url": "https://dmnk.co/ferrislm/app/",
-        "source": "hn",
-        "score": 3,
-        "published": "2026-12-19T01:57:31Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -80,17 +69,6 @@
         }
       },
       {
-        "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
-        "url": "https://nostrface.co/",
-        "source": "hn",
-        "score": 33,
-        "published": "2026-12-16T22:14:00Z",
-        "truthiness": {
-          "label": "yellow",
-          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 6 points)"
-        }
-      },
-      {
         "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
         "url": "https://arxiv.org/abs/2509.24372",
         "source": "hn",
@@ -99,6 +77,17 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 232 points)"
+        }
+      },
+      {
+        "title": "FerrisLM – Run a local LLM in the browser (open source)",
+        "url": "https://dmnk.co/ferrislm/app/",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-12-19T01:57:31Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -113,6 +102,17 @@
         }
       },
       {
+        "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
+        "url": "https://nostrface.co/",
+        "source": "hn",
+        "score": 33,
+        "published": "2026-12-16T22:14:00Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 6 points)"
+        }
+      },
+      {
         "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
         "url": "https://arxiv.org/abs/2612.19018",
         "source": "hn",
@@ -124,14 +124,14 @@
         }
       },
       {
-        "title": "Show HN: The Industrial Council, a game that utilizes a local LLM",
-        "url": "https://store.steampowered.com/app/4181990/The_Industrial_Council/",
+        "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+        "url": "https://github.com/yazinsai/localgpt",
         "source": "hn",
-        "score": 2,
-        "published": "2026-12-18T13:04:01Z",
+        "score": 42,
+        "published": "2026-12-16T04:35:52Z",
         "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 42 points)"
         }
       }
     ],
@@ -205,22 +205,44 @@
     ],
     "harness": [
       {
-        "title": "llama.cpp: b13508",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13508",
+        "title": "ollama: v0.40.25",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-19T12:26:24+00:00",
+        "published": "2026-12-19T21:04:12+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13507",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13507",
+        "title": "llama.cpp: b13525",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13525",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-19T12:07:58+00:00",
+        "published": "2026-12-19T19:37:59+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13524",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13524",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-19T19:18:02+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13526",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13526",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-19T17:14:41+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -235,28 +257,6 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13509",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13509",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-19T10:08:05+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "ollama: v0.40.25",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-19T09:09:59+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
@@ -282,6 +282,17 @@
         }
       },
       {
+        "title": "ollama: v0.40.25-rc0: Add muse-glimmer-1.5 (#20680)",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-19T07:55:59+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
         "title": "sglang: v1.0.1",
         "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
         "source": "rss",
@@ -304,17 +315,6 @@
         }
       },
       {
-        "title": "vLLM: v0.36.0rc1",
-        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-18T13:18:22+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "Running Qwen 3.5 4B locally with Ollama and OpenCode",
         "url": "https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html",
         "source": "hn",
@@ -326,11 +326,11 @@
         }
       },
       {
-        "title": "ollama: v0.40.24",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+        "title": "vLLM: v0.36.0rc1",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-18T06:35:52+00:00",
+        "published": "2026-12-18T13:18:22+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"

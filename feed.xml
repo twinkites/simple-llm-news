@@ -4,7 +4,7 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 12:26:49 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 21:28:26 +0000</lastBuildDate>
     <item>
       <title>Go Contributions in the LLM Era</title>
       <link>https://go.dev/blog/llm-era</link>
@@ -19,14 +19,6 @@
       <guid isPermaLink="false">https://twitter.com/franzbruckhoff/status/2130839147124519241</guid>
       <category>model</category>
       <pubDate>Fri, 11 Dec 2026 02:39:54 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>FerrisLM – Run a local LLM in the browser (open source)</title>
-      <link>https://dmnk.co/ferrislm/app/</link>
-      <guid isPermaLink="false">https://dmnk.co/ferrislm/app/</guid>
-      <category>model</category>
-      <pubDate>Sat, 19 Dec 2026 01:57:31 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -62,19 +54,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>NostrFace – Uncensorable open-weight AI models and datasets on Nostr</title>
-      <link>https://nostrface.co/</link>
-      <guid isPermaLink="false">https://nostrface.co/</guid>
-      <category>model</category>
-      <pubDate>Wed, 16 Dec 2026 22:14:00 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning</title>
       <link>https://arxiv.org/abs/2509.24372</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2509.24372</guid>
       <category>model</category>
       <pubDate>Fri, 11 Dec 2026 17:12:56 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>FerrisLM – Run a local LLM in the browser (open source)</title>
+      <link>https://dmnk.co/ferrislm/app/</link>
+      <guid isPermaLink="false">https://dmnk.co/ferrislm/app/</guid>
+      <category>model</category>
+      <pubDate>Sat, 19 Dec 2026 01:57:31 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -86,6 +78,14 @@
       <source>hn</source>
     </item>
     <item>
+      <title>NostrFace – Uncensorable open-weight AI models and datasets on Nostr</title>
+      <link>https://nostrface.co/</link>
+      <guid isPermaLink="false">https://nostrface.co/</guid>
+      <category>model</category>
+      <pubDate>Wed, 16 Dec 2026 22:14:00 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering</title>
       <link>https://arxiv.org/abs/2612.19018</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.19018</guid>
@@ -94,11 +94,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: The Industrial Council, a game that utilizes a local LLM</title>
-      <link>https://store.steampowered.com/app/4181990/The_Industrial_Council/</link>
-      <guid isPermaLink="false">https://store.steampowered.com/app/4181990/The_Industrial_Council/</guid>
+      <title>Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server</title>
+      <link>https://github.com/yazinsai/localgpt</link>
+      <guid isPermaLink="false">https://github.com/yazinsai/localgpt</guid>
       <category>model</category>
-      <pubDate>Fri, 18 Dec 2026 13:04:01 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 04:35:52 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -150,19 +150,35 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13508</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13508</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13508</guid>
+      <title>ollama: v0.40.25</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.25</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.25</guid>
       <category>harness</category>
-      <pubDate>Sat, 19 Dec 2026 12:26:24 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 21:04:12 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13507</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13507</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13507</guid>
+      <title>llama.cpp: b13525</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13525</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13525</guid>
       <category>harness</category>
-      <pubDate>Sat, 19 Dec 2026 12:07:58 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 19:37:59 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13524</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13524</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13524</guid>
+      <category>harness</category>
+      <pubDate>Sat, 19 Dec 2026 19:18:02 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13526</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13526</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13526</guid>
+      <category>harness</category>
+      <pubDate>Sat, 19 Dec 2026 17:14:41 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -172,22 +188,6 @@
       <category>harness</category>
       <pubDate>Sat, 19 Dec 2026 06:57:03 +0000</pubDate>
       <source>hn</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13509</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13509</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13509</guid>
-      <category>harness</category>
-      <pubDate>Sat, 19 Dec 2026 10:08:05 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>ollama: v0.40.25</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0</guid>
-      <category>harness</category>
-      <pubDate>Sat, 19 Dec 2026 09:09:59 +0000</pubDate>
-      <source>rss</source>
     </item>
     <item>
       <title>Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge</title>
@@ -206,6 +206,14 @@
       <source>hn</source>
     </item>
     <item>
+      <title>ollama: v0.40.25-rc0: Add muse-glimmer-1.5 (#20680)</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0</guid>
+      <category>harness</category>
+      <pubDate>Sat, 19 Dec 2026 07:55:59 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
       <title>sglang: v1.0.1</title>
       <link>https://github.com/sgl-project/sglang/releases/tag/v1.0.1</link>
       <guid isPermaLink="false">https://github.com/sgl-project/sglang/releases/tag/v1.0.1</guid>
@@ -222,14 +230,6 @@
       <source>hn</source>
     </item>
     <item>
-      <title>vLLM: v0.36.0rc1</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1</link>
-      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1</guid>
-      <category>harness</category>
-      <pubDate>Fri, 18 Dec 2026 13:18:22 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
       <title>Running Qwen 3.5 4B locally with Ollama and OpenCode</title>
       <link>https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html</link>
       <guid isPermaLink="false">https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html</guid>
@@ -238,11 +238,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>ollama: v0.40.24</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.24</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.24</guid>
+      <title>vLLM: v0.36.0rc1</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1</link>
+      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1</guid>
       <category>harness</category>
-      <pubDate>Fri, 18 Dec 2026 06:35:52 +0000</pubDate>
+      <pubDate>Fri, 18 Dec 2026 13:18:22 +0000</pubDate>
       <source>rss</source>
     </item>
   </channel>
