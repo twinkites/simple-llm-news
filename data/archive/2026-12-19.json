@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:26:17.880101+00:00",
+  "generated_at": "2026-12-19T12:26:49.890890+00:00",
   "sections": {
     "model": [
       {
@@ -14,17 +14,6 @@
         }
       },
       {
-        "title": "FerrisLM – Run a local LLM in the browser (open source)",
-        "url": "https://dmnk.co/ferrislm/app/",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-19T01:57:31Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
         "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
         "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
         "source": "hn",
@@ -33,6 +22,17 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 814 points)"
+        }
+      },
+      {
+        "title": "FerrisLM – Run a local LLM in the browser (open source)",
+        "url": "https://dmnk.co/ferrislm/app/",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-12-19T01:57:31Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -47,17 +47,6 @@
         }
       },
       {
-        "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
-        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-        "source": "hn",
-        "score": 43,
-        "published": "2026-12-17T02:59:38Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 25 points)"
-        }
-      },
-      {
         "title": "LLM Memory Calculator",
         "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
         "source": "hn",
@@ -66,6 +55,17 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 162 points)"
+        }
+      },
+      {
+        "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
+        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+        "source": "hn",
+        "score": 43,
+        "published": "2026-12-17T02:59:38Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 25 points)"
         }
       },
       {
@@ -91,6 +91,17 @@
         }
       },
       {
+        "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+        "url": "https://arxiv.org/abs/2509.24372",
+        "source": "hn",
+        "score": 232,
+        "published": "2026-12-11T17:12:56Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 232 points)"
+        }
+      },
+      {
         "title": "3M open-weight models, and what's inside one",
         "url": "https://ngrok.com/blog/open-weight-models",
         "source": "hn",
@@ -105,7 +116,7 @@
         "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
         "url": "https://arxiv.org/abs/2612.19018",
         "source": "hn",
-        "score": 57,
+        "score": 58,
         "published": "2026-12-15T15:44:26Z",
         "truthiness": {
           "label": "green",
@@ -121,17 +132,6 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
-        "title": "Open-weight models are a powerful check on market leaders",
-        "url": "https://www.washingtonpost.com/opinions/2026/12/14/open-weight-ai-models-are-essential-competition-innovation/",
-        "source": "hn",
-        "score": 19,
-        "published": "2026-12-15T09:00:11Z",
-        "truthiness": {
-          "label": "yellow",
-          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 19 points)"
         }
       }
     ],
@@ -205,11 +205,55 @@
     ],
     "harness": [
       {
-        "title": "llama.cpp: b13499",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13499",
+        "title": "llama.cpp: b13508",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13508",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-19T02:58:51+00:00",
+        "published": "2026-12-19T12:26:24+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13507",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13507",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-19T12:07:58+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "Show HN: CDX Fold – Cut Apple Silicon MLX peak memory up to 44% on local LLMs",
+        "url": "https://cdxengine.com/fold_en",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-19T06:57:03Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13509",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13509",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-19T10:08:05+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "ollama: v0.40.25",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-19T09:09:59+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -219,7 +263,7 @@
         "title": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
         "url": "https://github.com/Dmytroportianka/local-ai-toolkit",
         "source": "hn",
-        "score": 1,
+        "score": 2,
         "published": "2026-12-18T23:04:12Z",
         "truthiness": {
           "label": "red",
@@ -249,28 +293,6 @@
         }
       },
       {
-        "title": "llama.cpp: b13496: mtmd : write the video buffer to ffmpeg in chunks (#34199)",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13496",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-18T22:46:02+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13495",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13495",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-18T22:27:55+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama",
         "url": "https://github.com/SikamikanikoBG/patzer",
         "source": "hn",
@@ -293,28 +315,6 @@
         }
       },
       {
-        "title": "ollama: v0.40.24",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-18T06:35:52+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "Kestrel on Nvidia B200: 4.3x faster longcontext serving on vLLM and SGLang",
-        "url": "https://llocus.cc/news/kestrel-blackwell-december-2026",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-17T15:07:07Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
         "title": "Running Qwen 3.5 4B locally with Ollama and OpenCode",
         "url": "https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html",
         "source": "hn",
@@ -326,11 +326,11 @@
         }
       },
       {
-        "title": "ollama: v0.40.24-rc2",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24-rc2",
+        "title": "ollama: v0.40.24",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-18T01:35:11+00:00",
+        "published": "2026-12-18T06:35:52+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
