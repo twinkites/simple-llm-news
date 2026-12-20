@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-19T21:28:26.076113+00:00",
+  "generated_at": "2026-12-20T05:15:26.316564+00:00",
   "sections": {
     "model": [
+      {
+        "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-12-20T02:34:15Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+        }
+      },
       {
         "title": "Go Contributions in the LLM Era",
         "url": "https://go.dev/blog/llm-era",
@@ -47,17 +58,6 @@
         }
       },
       {
-        "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
-        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-        "source": "hn",
-        "score": 43,
-        "published": "2026-12-17T02:59:38Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 25 points)"
-        }
-      },
-      {
         "title": "Grafana introduces open-weight models for Observability",
         "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
         "source": "hn",
@@ -69,6 +69,17 @@
         }
       },
       {
+        "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
+        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+        "source": "hn",
+        "score": 43,
+        "published": "2026-12-17T02:59:38Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 25 points)"
+        }
+      },
+      {
         "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
         "url": "https://arxiv.org/abs/2509.24372",
         "source": "hn",
@@ -77,17 +88,6 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 232 points)"
-        }
-      },
-      {
-        "title": "FerrisLM – Run a local LLM in the browser (open source)",
-        "url": "https://dmnk.co/ferrislm/app/",
-        "source": "hn",
-        "score": 3,
-        "published": "2026-12-19T01:57:31Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -205,33 +205,11 @@
     ],
     "harness": [
       {
-        "title": "ollama: v0.40.25",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+        "title": "llama.cpp: b13537",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13537",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-19T21:04:12+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13525",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13525",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-19T19:37:59+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13524",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13524",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-19T19:18:02+00:00",
+        "published": "2026-12-20T01:31:52+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -242,7 +220,18 @@
         "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13526",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-19T17:14:41+00:00",
+        "published": "2026-12-19T22:45:35+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "ollama: v0.40.25",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-19T21:04:12+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -257,6 +246,17 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13527",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13527",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-19T17:16:01+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
@@ -293,17 +293,6 @@
         }
       },
       {
-        "title": "sglang: v1.0.1",
-        "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-19T00:26:50+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama",
         "url": "https://github.com/SikamikanikoBG/patzer",
         "source": "hn",
@@ -312,6 +301,17 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "sglang: v1.0.1",
+        "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-19T00:26:50+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {

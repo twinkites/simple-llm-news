@@ -4,7 +4,15 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Sat, 19 Dec 2026 21:28:26 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:15:26 +0000</lastBuildDate>
+    <item>
+      <title>Open-weight models as good as frontier LLMs for diagnosing outages</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</link>
+      <guid isPermaLink="false">https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</guid>
+      <category>model</category>
+      <pubDate>Sun, 20 Dec 2026 02:34:15 +0000</pubDate>
+      <source>hn</source>
+    </item>
     <item>
       <title>Go Contributions in the LLM Era</title>
       <link>https://go.dev/blog/llm-era</link>
@@ -38,14 +46,6 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Safe AI bill would make frontier open weight models infeasible [pdf]</title>
-      <link>https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</link>
-      <guid isPermaLink="false">https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</guid>
-      <category>model</category>
-      <pubDate>Thu, 17 Dec 2026 02:59:38 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Grafana introduces open-weight models for Observability</title>
       <link>https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/</link>
       <guid isPermaLink="false">https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/</guid>
@@ -54,19 +54,19 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Safe AI bill would make frontier open weight models infeasible [pdf]</title>
+      <link>https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</link>
+      <guid isPermaLink="false">https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</guid>
+      <category>model</category>
+      <pubDate>Thu, 17 Dec 2026 02:59:38 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning</title>
       <link>https://arxiv.org/abs/2509.24372</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2509.24372</guid>
       <category>model</category>
       <pubDate>Fri, 11 Dec 2026 17:12:56 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>FerrisLM – Run a local LLM in the browser (open source)</title>
-      <link>https://dmnk.co/ferrislm/app/</link>
-      <guid isPermaLink="false">https://dmnk.co/ferrislm/app/</guid>
-      <category>model</category>
-      <pubDate>Sat, 19 Dec 2026 01:57:31 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -150,27 +150,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>ollama: v0.40.25</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.25</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.25</guid>
+      <title>llama.cpp: b13537</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13537</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13537</guid>
       <category>harness</category>
-      <pubDate>Sat, 19 Dec 2026 21:04:12 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13525</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13525</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13525</guid>
-      <category>harness</category>
-      <pubDate>Sat, 19 Dec 2026 19:37:59 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13524</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13524</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13524</guid>
-      <category>harness</category>
-      <pubDate>Sat, 19 Dec 2026 19:18:02 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 01:31:52 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -178,7 +162,15 @@
       <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13526</link>
       <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13526</guid>
       <category>harness</category>
-      <pubDate>Sat, 19 Dec 2026 17:14:41 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 22:45:35 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>ollama: v0.40.25</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.25</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.25</guid>
+      <category>harness</category>
+      <pubDate>Sat, 19 Dec 2026 21:04:12 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -188,6 +180,14 @@
       <category>harness</category>
       <pubDate>Sat, 19 Dec 2026 06:57:03 +0000</pubDate>
       <source>hn</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13527</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13527</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13527</guid>
+      <category>harness</category>
+      <pubDate>Sat, 19 Dec 2026 17:16:01 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge</title>
@@ -214,20 +214,20 @@
       <source>rss</source>
     </item>
     <item>
-      <title>sglang: v1.0.1</title>
-      <link>https://github.com/sgl-project/sglang/releases/tag/v1.0.1</link>
-      <guid isPermaLink="false">https://github.com/sgl-project/sglang/releases/tag/v1.0.1</guid>
-      <category>harness</category>
-      <pubDate>Sat, 19 Dec 2026 00:26:50 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
       <title>Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama</title>
       <link>https://github.com/SikamikanikoBG/patzer</link>
       <guid isPermaLink="false">https://github.com/SikamikanikoBG/patzer</guid>
       <category>harness</category>
       <pubDate>Fri, 18 Dec 2026 03:59:41 +0000</pubDate>
       <source>hn</source>
+    </item>
+    <item>
+      <title>sglang: v1.0.1</title>
+      <link>https://github.com/sgl-project/sglang/releases/tag/v1.0.1</link>
+      <guid isPermaLink="false">https://github.com/sgl-project/sglang/releases/tag/v1.0.1</guid>
+      <category>harness</category>
+      <pubDate>Sat, 19 Dec 2026 00:26:50 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>Running Qwen 3.5 4B locally with Ollama and OpenCode</title>
