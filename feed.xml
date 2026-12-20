@@ -4,21 +4,21 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Sun, 20 Dec 2026 05:15:26 +0000</lastBuildDate>
-    <item>
-      <title>Open-weight models as good as frontier LLMs for diagnosing outages</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</link>
-      <guid isPermaLink="false">https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</guid>
-      <category>model</category>
-      <pubDate>Sun, 20 Dec 2026 02:34:15 +0000</pubDate>
-      <source>hn</source>
-    </item>
+    <lastBuildDate>Sun, 20 Dec 2026 12:33:40 +0000</lastBuildDate>
     <item>
       <title>Go Contributions in the LLM Era</title>
       <link>https://go.dev/blog/llm-era</link>
       <guid isPermaLink="false">https://go.dev/blog/llm-era</guid>
       <category>model</category>
       <pubDate>Tue, 15 Dec 2026 14:53:47 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Open-weight models as good as frontier LLMs for diagnosing outages</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</link>
+      <guid isPermaLink="false">https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</guid>
+      <category>model</category>
+      <pubDate>Sun, 20 Dec 2026 02:34:15 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -78,19 +78,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>NostrFace – Uncensorable open-weight AI models and datasets on Nostr</title>
-      <link>https://nostrface.co/</link>
-      <guid isPermaLink="false">https://nostrface.co/</guid>
-      <category>model</category>
-      <pubDate>Wed, 16 Dec 2026 22:14:00 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering</title>
       <link>https://arxiv.org/abs/2612.19018</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2612.19018</guid>
       <category>model</category>
       <pubDate>Tue, 15 Dec 2026 15:44:26 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>NostrFace – Uncensorable open-weight AI models and datasets on Nostr</title>
+      <link>https://nostrface.co/</link>
+      <guid isPermaLink="false">https://nostrface.co/</guid>
+      <category>model</category>
+      <pubDate>Wed, 16 Dec 2026 22:14:00 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -150,27 +150,27 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13537</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13537</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13537</guid>
+      <title>llama.cpp: b13545</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13545</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13545</guid>
       <category>harness</category>
-      <pubDate>Sun, 20 Dec 2026 01:31:52 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 12:28:21 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13526</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13526</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13526</guid>
+      <title>llama.cpp: b13544</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13544</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13544</guid>
       <category>harness</category>
-      <pubDate>Sat, 19 Dec 2026 22:45:35 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 12:14:32 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>ollama: v0.40.25</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.25</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.25</guid>
+      <title>llama.cpp: b13546: opencl: flash attention using on-chip global mem for Adreno (#34784)</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13546</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13546</guid>
       <category>harness</category>
-      <pubDate>Sat, 19 Dec 2026 21:04:12 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 07:01:27 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -182,20 +182,12 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13527</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13527</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13527</guid>
+      <title>ollama: v0.40.25</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.25</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.25</guid>
       <category>harness</category>
-      <pubDate>Sat, 19 Dec 2026 17:16:01 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 21:04:12 +0000</pubDate>
       <source>rss</source>
-    </item>
-    <item>
-      <title>Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge</title>
-      <link>https://github.com/Dmytroportianka/local-ai-toolkit</link>
-      <guid isPermaLink="false">https://github.com/Dmytroportianka/local-ai-toolkit</guid>
-      <category>harness</category>
-      <pubDate>Fri, 18 Dec 2026 23:04:12 +0000</pubDate>
-      <source>hn</source>
     </item>
     <item>
       <title>Show HN: Sniperp – 7venue perp microstructure terminal and MCP server</title>
@@ -203,6 +195,14 @@
       <guid isPermaLink="false">https://sniperp.com/</guid>
       <category>harness</category>
       <pubDate>Fri, 18 Dec 2026 16:34:53 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge</title>
+      <link>https://github.com/Dmytroportianka/local-ai-toolkit</link>
+      <guid isPermaLink="false">https://github.com/Dmytroportianka/local-ai-toolkit</guid>
+      <category>harness</category>
+      <pubDate>Fri, 18 Dec 2026 23:04:12 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -222,14 +222,6 @@
       <source>hn</source>
     </item>
     <item>
-      <title>sglang: v1.0.1</title>
-      <link>https://github.com/sgl-project/sglang/releases/tag/v1.0.1</link>
-      <guid isPermaLink="false">https://github.com/sgl-project/sglang/releases/tag/v1.0.1</guid>
-      <category>harness</category>
-      <pubDate>Sat, 19 Dec 2026 00:26:50 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
       <title>Running Qwen 3.5 4B locally with Ollama and OpenCode</title>
       <link>https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html</link>
       <guid isPermaLink="false">https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html</guid>
@@ -238,12 +230,20 @@
       <source>hn</source>
     </item>
     <item>
-      <title>vLLM: v0.36.0rc1</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1</link>
-      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1</guid>
+      <title>sglang: v1.0.1</title>
+      <link>https://github.com/sgl-project/sglang/releases/tag/v1.0.1</link>
+      <guid isPermaLink="false">https://github.com/sgl-project/sglang/releases/tag/v1.0.1</guid>
       <category>harness</category>
-      <pubDate>Fri, 18 Dec 2026 13:18:22 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 00:26:50 +0000</pubDate>
       <source>rss</source>
+    </item>
+    <item>
+      <title>Kestrel on Nvidia B200: 4.3x faster longcontext serving on vLLM and SGLang</title>
+      <link>https://llocus.cc/news/kestrel-blackwell-december-2026</link>
+      <guid isPermaLink="false">https://llocus.cc/news/kestrel-blackwell-december-2026</guid>
+      <category>harness</category>
+      <pubDate>Thu, 17 Dec 2026 15:07:07 +0000</pubDate>
+      <source>hn</source>
     </item>
   </channel>
 </rss>

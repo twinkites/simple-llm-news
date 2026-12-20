@@ -1,18 +1,7 @@
 {
-  "generated_at": "2026-12-20T05:15:26.316564+00:00",
+  "generated_at": "2026-12-20T12:33:40.276756+00:00",
   "sections": {
     "model": [
-      {
-        "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
-        "source": "hn",
-        "score": 3,
-        "published": "2026-12-20T02:34:15Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
-        }
-      },
       {
         "title": "Go Contributions in the LLM Era",
         "url": "https://go.dev/blog/llm-era",
@@ -22,6 +11,17 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 419 points)"
+        }
+      },
+      {
+        "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+        "source": "hn",
+        "score": 6,
+        "published": "2026-12-20T02:34:15Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
         }
       },
       {
@@ -102,17 +102,6 @@
         }
       },
       {
-        "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
-        "url": "https://nostrface.co/",
-        "source": "hn",
-        "score": 33,
-        "published": "2026-12-16T22:14:00Z",
-        "truthiness": {
-          "label": "yellow",
-          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 6 points)"
-        }
-      },
-      {
         "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
         "url": "https://arxiv.org/abs/2612.19018",
         "source": "hn",
@@ -121,6 +110,17 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 57 points)"
+        }
+      },
+      {
+        "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
+        "url": "https://nostrface.co/",
+        "source": "hn",
+        "score": 33,
+        "published": "2026-12-16T22:14:00Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 6 points)"
         }
       },
       {
@@ -205,33 +205,33 @@
     ],
     "harness": [
       {
-        "title": "llama.cpp: b13537",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13537",
+        "title": "llama.cpp: b13545",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13545",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-20T01:31:52+00:00",
+        "published": "2026-12-20T12:28:21+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13526",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13526",
+        "title": "llama.cpp: b13544",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13544",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-19T22:45:35+00:00",
+        "published": "2026-12-20T12:14:32+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "ollama: v0.40.25",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+        "title": "llama.cpp: b13546: opencl: flash attention using on-chip global mem for Adreno (#34784)",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13546",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-19T21:04:12+00:00",
+        "published": "2026-12-20T07:01:27+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -249,25 +249,14 @@
         }
       },
       {
-        "title": "llama.cpp: b13527",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13527",
+        "title": "ollama: v0.40.25",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-19T17:16:01+00:00",
+        "published": "2026-12-19T21:04:12+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
-        "url": "https://github.com/Dmytroportianka/local-ai-toolkit",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-18T23:04:12Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
       {
@@ -276,6 +265,17 @@
         "source": "hn",
         "score": 3,
         "published": "2026-12-18T16:34:53Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
+        "url": "https://github.com/Dmytroportianka/local-ai-toolkit",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-18T23:04:12Z",
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
@@ -304,17 +304,6 @@
         }
       },
       {
-        "title": "sglang: v1.0.1",
-        "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-19T00:26:50+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "Running Qwen 3.5 4B locally with Ollama and OpenCode",
         "url": "https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html",
         "source": "hn",
@@ -326,14 +315,25 @@
         }
       },
       {
-        "title": "vLLM: v0.36.0rc1",
-        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc1",
+        "title": "sglang: v1.0.1",
+        "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-18T13:18:22+00:00",
+        "published": "2026-12-19T00:26:50+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "Kestrel on Nvidia B200: 4.3x faster longcontext serving on vLLM and SGLang",
+        "url": "https://llocus.cc/news/kestrel-blackwell-december-2026",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-17T15:07:07Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       }
     ]
