@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-20T12:33:40.276756+00:00",
+  "generated_at": "2026-12-20T21:46:11.047009+00:00",
   "sections": {
     "model": [
+      {
+        "title": "We call upon Congress to protect open source and open-weight A.I.",
+        "url": "https://openintelligence.foundation/protect-open-models/",
+        "source": "hn",
+        "score": 1244,
+        "published": "2026-12-16T00:36:57Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 1244 points)"
+        }
+      },
       {
         "title": "Go Contributions in the LLM Era",
         "url": "https://go.dev/blog/llm-era",
@@ -14,21 +25,10 @@
         }
       },
       {
-        "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
-        "source": "hn",
-        "score": 6,
-        "published": "2026-12-20T02:34:15Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
-        }
-      },
-      {
         "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
         "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
         "source": "hn",
-        "score": 989,
+        "score": 990,
         "published": "2026-12-11T02:39:54Z",
         "truthiness": {
           "label": "green",
@@ -47,6 +47,17 @@
         }
       },
       {
+        "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+        "source": "hn",
+        "score": 6,
+        "published": "2026-12-20T02:34:15Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+        }
+      },
+      {
         "title": "LLM Memory Calculator",
         "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
         "source": "hn",
@@ -58,14 +69,14 @@
         }
       },
       {
-        "title": "Grafana introduces open-weight models for Observability",
-        "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/",
+        "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+        "url": "https://arxiv.org/abs/2509.24372",
         "source": "hn",
-        "score": 354,
-        "published": "2026-12-10T19:37:37Z",
+        "score": 232,
+        "published": "2026-12-11T17:12:56Z",
         "truthiness": {
           "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 107 points)"
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 232 points)"
         }
       },
       {
@@ -77,17 +88,6 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 25 points)"
-        }
-      },
-      {
-        "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-        "url": "https://arxiv.org/abs/2509.24372",
-        "source": "hn",
-        "score": 232,
-        "published": "2026-12-11T17:12:56Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 232 points)"
         }
       },
       {
@@ -136,17 +136,6 @@
       }
     ],
     "security": [
-      {
-        "title": "GitLab pushes a prompt injection to every instance",
-        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
-        "source": "hn",
-        "score": 784,
-        "published": "2026-12-10T20:13:06Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 276 points)"
-        }
-      },
       {
         "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
         "url": "https://github.com/12123124/0prompt",
@@ -205,33 +194,33 @@
     ],
     "harness": [
       {
-        "title": "llama.cpp: b13545",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13545",
+        "title": "llama.cpp: b13557",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13557",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-20T12:28:21+00:00",
+        "published": "2026-12-20T21:35:54+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13544",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13544",
+        "title": "llama.cpp: b13556",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13556",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-20T12:14:32+00:00",
+        "published": "2026-12-20T21:15:58+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13546: opencl: flash attention using on-chip global mem for Adreno (#34784)",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13546",
+        "title": "llama.cpp: b13558",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13558",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-20T07:01:27+00:00",
+        "published": "2026-12-20T21:04:04+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -246,17 +235,6 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
-        "title": "ollama: v0.40.25",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-19T21:04:12+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
@@ -282,11 +260,11 @@
         }
       },
       {
-        "title": "ollama: v0.40.25-rc0: Add muse-glimmer-1.5 (#20680)",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
+        "title": "ollama: v0.40.25",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-19T07:55:59+00:00",
+        "published": "2026-12-19T21:04:12+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -312,6 +290,17 @@
         "truthiness": {
           "label": "yellow",
           "reason": "Sober framing, moderate corroboration (a Hacker News submission, 14 points)"
+        }
+      },
+      {
+        "title": "ollama: v0.40.25-rc0: Add muse-glimmer-1.5 (#20680)",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-19T07:55:59+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {

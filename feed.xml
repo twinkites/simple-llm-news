@@ -4,21 +4,21 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Sun, 20 Dec 2026 12:33:40 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 21:46:11 +0000</lastBuildDate>
+    <item>
+      <title>We call upon Congress to protect open source and open-weight A.I.</title>
+      <link>https://openintelligence.foundation/protect-open-models/</link>
+      <guid isPermaLink="false">https://openintelligence.foundation/protect-open-models/</guid>
+      <category>model</category>
+      <pubDate>Wed, 16 Dec 2026 00:36:57 +0000</pubDate>
+      <source>hn</source>
+    </item>
     <item>
       <title>Go Contributions in the LLM Era</title>
       <link>https://go.dev/blog/llm-era</link>
       <guid isPermaLink="false">https://go.dev/blog/llm-era</guid>
       <category>model</category>
       <pubDate>Tue, 15 Dec 2026 14:53:47 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Open-weight models as good as frontier LLMs for diagnosing outages</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</link>
-      <guid isPermaLink="false">https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</guid>
-      <category>model</category>
-      <pubDate>Sun, 20 Dec 2026 02:34:15 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -38,6 +38,14 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Open-weight models as good as frontier LLMs for diagnosing outages</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</link>
+      <guid isPermaLink="false">https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</guid>
+      <category>model</category>
+      <pubDate>Sun, 20 Dec 2026 02:34:15 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>LLM Memory Calculator</title>
       <link>https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/</link>
       <guid isPermaLink="false">https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/</guid>
@@ -46,11 +54,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Grafana introduces open-weight models for Observability</title>
-      <link>https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/</link>
-      <guid isPermaLink="false">https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/</guid>
+      <title>Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning</title>
+      <link>https://arxiv.org/abs/2509.24372</link>
+      <guid isPermaLink="false">https://arxiv.org/abs/2509.24372</guid>
       <category>model</category>
-      <pubDate>Thu, 10 Dec 2026 19:37:37 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 17:12:56 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -59,14 +67,6 @@
       <guid isPermaLink="false">https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</guid>
       <category>model</category>
       <pubDate>Thu, 17 Dec 2026 02:59:38 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning</title>
-      <link>https://arxiv.org/abs/2509.24372</link>
-      <guid isPermaLink="false">https://arxiv.org/abs/2509.24372</guid>
-      <category>model</category>
-      <pubDate>Fri, 11 Dec 2026 17:12:56 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -99,14 +99,6 @@
       <guid isPermaLink="false">https://github.com/yazinsai/localgpt</guid>
       <category>model</category>
       <pubDate>Wed, 16 Dec 2026 04:35:52 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>GitLab pushes a prompt injection to every instance</title>
-      <link>https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</link>
-      <guid isPermaLink="false">https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/</guid>
-      <category>security</category>
-      <pubDate>Thu, 10 Dec 2026 20:13:06 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -150,27 +142,27 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13545</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13545</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13545</guid>
+      <title>llama.cpp: b13557</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13557</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13557</guid>
       <category>harness</category>
-      <pubDate>Sun, 20 Dec 2026 12:28:21 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 21:35:54 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13544</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13544</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13544</guid>
+      <title>llama.cpp: b13556</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13556</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13556</guid>
       <category>harness</category>
-      <pubDate>Sun, 20 Dec 2026 12:14:32 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 21:15:58 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13546: opencl: flash attention using on-chip global mem for Adreno (#34784)</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13546</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13546</guid>
+      <title>llama.cpp: b13558</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13558</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13558</guid>
       <category>harness</category>
-      <pubDate>Sun, 20 Dec 2026 07:01:27 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 21:04:04 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -180,14 +172,6 @@
       <category>harness</category>
       <pubDate>Sat, 19 Dec 2026 06:57:03 +0000</pubDate>
       <source>hn</source>
-    </item>
-    <item>
-      <title>ollama: v0.40.25</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.25</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.25</guid>
-      <category>harness</category>
-      <pubDate>Sat, 19 Dec 2026 21:04:12 +0000</pubDate>
-      <source>rss</source>
     </item>
     <item>
       <title>Show HN: Sniperp – 7venue perp microstructure terminal and MCP server</title>
@@ -206,11 +190,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>ollama: v0.40.25-rc0: Add muse-glimmer-1.5 (#20680)</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0</guid>
+      <title>ollama: v0.40.25</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.25</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.25</guid>
       <category>harness</category>
-      <pubDate>Sat, 19 Dec 2026 07:55:59 +0000</pubDate>
+      <pubDate>Sat, 19 Dec 2026 21:04:12 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -228,6 +212,14 @@
       <category>harness</category>
       <pubDate>Sun, 13 Dec 2026 14:15:04 +0000</pubDate>
       <source>hn</source>
+    </item>
+    <item>
+      <title>ollama: v0.40.25-rc0: Add muse-glimmer-1.5 (#20680)</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0</guid>
+      <category>harness</category>
+      <pubDate>Sat, 19 Dec 2026 07:55:59 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>sglang: v1.0.1</title>
