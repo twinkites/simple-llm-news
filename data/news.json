@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T21:46:11.047009+00:00",
+  "generated_at": "2026-12-21T05:52:44.259324+00:00",
   "sections": {
     "model": [
       {
         "title": "We call upon Congress to protect open source and open-weight A.I.",
         "url": "https://openintelligence.foundation/protect-open-models/",
         "source": "hn",
-        "score": 1244,
+        "score": 1245,
         "published": "2026-12-16T00:36:57Z",
         "truthiness": {
           "label": "green",
@@ -25,14 +25,14 @@
         }
       },
       {
-        "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
-        "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+        "title": "HybridInference: A Hybrid LLM Inference Gateway for Local GPUs and Cloud APIs",
+        "url": "https://www.hybridinference.org/",
         "source": "hn",
-        "score": 990,
-        "published": "2026-12-11T02:39:54Z",
+        "score": 2,
+        "published": "2026-12-20T21:47:19Z",
         "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 814 points)"
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -47,17 +47,6 @@
         }
       },
       {
-        "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
-        "source": "hn",
-        "score": 6,
-        "published": "2026-12-20T02:34:15Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
-        }
-      },
-      {
         "title": "LLM Memory Calculator",
         "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
         "source": "hn",
@@ -66,6 +55,17 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 162 points)"
+        }
+      },
+      {
+        "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+        "source": "hn",
+        "score": 6,
+        "published": "2026-12-20T02:34:15Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
         }
       },
       {
@@ -194,22 +194,22 @@
     ],
     "harness": [
       {
-        "title": "llama.cpp: b13557",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13557",
+        "title": "llama.cpp: b13560: opencl : use output offset for Q5 noshuffle GEMM for Adreno (#35278)",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13560",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-20T21:35:54+00:00",
+        "published": "2026-12-21T05:27:39+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13556",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13556",
+        "title": "llama.cpp: b13559",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13559",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-20T21:15:58+00:00",
+        "published": "2026-12-20T22:24:03+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -220,7 +220,7 @@
         "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13558",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-20T21:04:04+00:00",
+        "published": "2026-12-20T21:51:45+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -271,17 +271,6 @@
         }
       },
       {
-        "title": "Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama",
-        "url": "https://github.com/SikamikanikoBG/patzer",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-18T03:59:41Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
         "title": "Running Qwen 3.5 4B locally with Ollama and OpenCode",
         "url": "https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html",
         "source": "hn",
@@ -290,6 +279,17 @@
         "truthiness": {
           "label": "yellow",
           "reason": "Sober framing, moderate corroboration (a Hacker News submission, 14 points)"
+        }
+      },
+      {
+        "title": "Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama",
+        "url": "https://github.com/SikamikanikoBG/patzer",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-18T03:59:41Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
       {
