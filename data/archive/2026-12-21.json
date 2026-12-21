@@ -1,7 +1,18 @@
 {
-  "generated_at": "2026-12-21T05:52:44.259324+00:00",
+  "generated_at": "2026-12-21T15:41:57.218612+00:00",
   "sections": {
     "model": [
+      {
+        "title": "Why Vulcan Veil runs on Chinese open weight models",
+        "url": "https://vulcanveil.com/blog/open-weight-models",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-21T14:17:39Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
       {
         "title": "We call upon Congress to protect open source and open-weight A.I.",
         "url": "https://openintelligence.foundation/protect-open-models/",
@@ -17,22 +28,11 @@
         "title": "Go Contributions in the LLM Era",
         "url": "https://go.dev/blog/llm-era",
         "source": "hn",
-        "score": 533,
+        "score": 534,
         "published": "2026-12-15T14:53:47Z",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 419 points)"
-        }
-      },
-      {
-        "title": "HybridInference: A Hybrid LLM Inference Gateway for Local GPUs and Cloud APIs",
-        "url": "https://www.hybridinference.org/",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-20T21:47:19Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -58,14 +58,14 @@
         }
       },
       {
-        "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
+        "title": "HybridInference: A Hybrid LLM Inference Gateway for Local GPUs and Cloud APIs",
+        "url": "https://www.hybridinference.org/",
         "source": "hn",
-        "score": 6,
-        "published": "2026-12-20T02:34:15Z",
+        "score": 2,
+        "published": "2026-12-20T21:47:19Z",
         "truthiness": {
           "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -80,14 +80,14 @@
         }
       },
       {
-        "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
-        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+        "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
         "source": "hn",
-        "score": 43,
-        "published": "2026-12-17T02:59:38Z",
+        "score": 6,
+        "published": "2026-12-20T02:34:15Z",
         "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 25 points)"
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
         }
       },
       {
@@ -99,6 +99,17 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 79 points)"
+        }
+      },
+      {
+        "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
+        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+        "source": "hn",
+        "score": 43,
+        "published": "2026-12-17T02:59:38Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 25 points)"
         }
       },
       {
@@ -121,17 +132,6 @@
         "truthiness": {
           "label": "yellow",
           "reason": "Sober framing, moderate corroboration (a Hacker News submission, 6 points)"
-        }
-      },
-      {
-        "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
-        "url": "https://github.com/yazinsai/localgpt",
-        "source": "hn",
-        "score": 42,
-        "published": "2026-12-16T04:35:52Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 42 points)"
         }
       }
     ],
@@ -194,33 +194,44 @@
     ],
     "harness": [
       {
-        "title": "llama.cpp: b13560: opencl : use output offset for Q5 noshuffle GEMM for Adreno (#35278)",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13560",
+        "title": "llama.cpp: b13574",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13574",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-21T05:27:39+00:00",
+        "published": "2026-12-21T15:31:04+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13559",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13559",
+        "title": "llama.cpp: b13576",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13576",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-20T22:24:03+00:00",
+        "published": "2026-12-21T15:00:06+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13558",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13558",
+        "title": "llama.cpp: b13572",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13572",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-20T21:51:45+00:00",
+        "published": "2026-12-21T14:20:34+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "koboldcpp: koboldcpp-1.127",
+        "url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.127",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-21T09:56:52+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -260,17 +271,6 @@
         }
       },
       {
-        "title": "ollama: v0.40.25",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-19T21:04:12+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "Running Qwen 3.5 4B locally with Ollama and OpenCode",
         "url": "https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html",
         "source": "hn",
@@ -279,6 +279,17 @@
         "truthiness": {
           "label": "yellow",
           "reason": "Sober framing, moderate corroboration (a Hacker News submission, 14 points)"
+        }
+      },
+      {
+        "title": "ollama: v0.40.25",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-19T21:04:12+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
@@ -312,17 +323,6 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "Kestrel on Nvidia B200: 4.3x faster longcontext serving on vLLM and SGLang",
-        "url": "https://llocus.cc/news/kestrel-blackwell-december-2026",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-17T15:07:07Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       }
     ]

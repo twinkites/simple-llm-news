@@ -4,7 +4,15 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 05:52:44 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 15:41:57 +0000</lastBuildDate>
+    <item>
+      <title>Why Vulcan Veil runs on Chinese open weight models</title>
+      <link>https://vulcanveil.com/blog/open-weight-models</link>
+      <guid isPermaLink="false">https://vulcanveil.com/blog/open-weight-models</guid>
+      <category>model</category>
+      <pubDate>Mon, 21 Dec 2026 14:17:39 +0000</pubDate>
+      <source>hn</source>
+    </item>
     <item>
       <title>We call upon Congress to protect open source and open-weight A.I.</title>
       <link>https://openintelligence.foundation/protect-open-models/</link>
@@ -19,14 +27,6 @@
       <guid isPermaLink="false">https://go.dev/blog/llm-era</guid>
       <category>model</category>
       <pubDate>Tue, 15 Dec 2026 14:53:47 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>HybridInference: A Hybrid LLM Inference Gateway for Local GPUs and Cloud APIs</title>
-      <link>https://www.hybridinference.org/</link>
-      <guid isPermaLink="false">https://www.hybridinference.org/</guid>
-      <category>model</category>
-      <pubDate>Sun, 20 Dec 2026 21:47:19 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -46,11 +46,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Open-weight models as good as frontier LLMs for diagnosing outages</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</link>
-      <guid isPermaLink="false">https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</guid>
+      <title>HybridInference: A Hybrid LLM Inference Gateway for Local GPUs and Cloud APIs</title>
+      <link>https://www.hybridinference.org/</link>
+      <guid isPermaLink="false">https://www.hybridinference.org/</guid>
       <category>model</category>
-      <pubDate>Sun, 20 Dec 2026 02:34:15 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 21:47:19 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -62,11 +62,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Safe AI bill would make frontier open weight models infeasible [pdf]</title>
-      <link>https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</link>
-      <guid isPermaLink="false">https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</guid>
+      <title>Open-weight models as good as frontier LLMs for diagnosing outages</title>
+      <link>https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</link>
+      <guid isPermaLink="false">https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</guid>
       <category>model</category>
-      <pubDate>Thu, 17 Dec 2026 02:59:38 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 02:34:15 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -75,6 +75,14 @@
       <guid isPermaLink="false">https://ngrok.com/blog/open-weight-models</guid>
       <category>model</category>
       <pubDate>Mon, 14 Dec 2026 17:23:32 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Safe AI bill would make frontier open weight models infeasible [pdf]</title>
+      <link>https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</link>
+      <guid isPermaLink="false">https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</guid>
+      <category>model</category>
+      <pubDate>Thu, 17 Dec 2026 02:59:38 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -91,14 +99,6 @@
       <guid isPermaLink="false">https://nostrface.co/</guid>
       <category>model</category>
       <pubDate>Wed, 16 Dec 2026 22:14:00 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server</title>
-      <link>https://github.com/yazinsai/localgpt</link>
-      <guid isPermaLink="false">https://github.com/yazinsai/localgpt</guid>
-      <category>model</category>
-      <pubDate>Wed, 16 Dec 2026 04:35:52 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -142,27 +142,35 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13560: opencl : use output offset for Q5 noshuffle GEMM for Adreno (#35278)</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13560</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13560</guid>
+      <title>llama.cpp: b13574</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13574</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13574</guid>
       <category>harness</category>
-      <pubDate>Mon, 21 Dec 2026 05:27:39 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 15:31:04 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13559</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13559</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13559</guid>
+      <title>llama.cpp: b13576</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13576</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13576</guid>
       <category>harness</category>
-      <pubDate>Sun, 20 Dec 2026 22:24:03 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 15:00:06 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13558</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13558</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13558</guid>
+      <title>llama.cpp: b13572</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13572</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13572</guid>
       <category>harness</category>
-      <pubDate>Sun, 20 Dec 2026 21:51:45 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 14:20:34 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>koboldcpp: koboldcpp-1.127</title>
+      <link>https://github.com/LostRuins/koboldcpp/releases/tag/v1.127</link>
+      <guid isPermaLink="false">https://github.com/LostRuins/koboldcpp/releases/tag/v1.127</guid>
+      <category>harness</category>
+      <pubDate>Mon, 21 Dec 2026 09:56:52 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -190,20 +198,20 @@
       <source>hn</source>
     </item>
     <item>
-      <title>ollama: v0.40.25</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.25</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.25</guid>
-      <category>harness</category>
-      <pubDate>Sat, 19 Dec 2026 21:04:12 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
       <title>Running Qwen 3.5 4B locally with Ollama and OpenCode</title>
       <link>https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html</link>
       <guid isPermaLink="false">https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html</guid>
       <category>harness</category>
       <pubDate>Sun, 13 Dec 2026 14:15:04 +0000</pubDate>
       <source>hn</source>
+    </item>
+    <item>
+      <title>ollama: v0.40.25</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.25</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.25</guid>
+      <category>harness</category>
+      <pubDate>Sat, 19 Dec 2026 21:04:12 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama</title>
@@ -228,14 +236,6 @@
       <category>harness</category>
       <pubDate>Sat, 19 Dec 2026 00:26:50 +0000</pubDate>
       <source>rss</source>
-    </item>
-    <item>
-      <title>Kestrel on Nvidia B200: 4.3x faster longcontext serving on vLLM and SGLang</title>
-      <link>https://llocus.cc/news/kestrel-blackwell-december-2026</link>
-      <guid isPermaLink="false">https://llocus.cc/news/kestrel-blackwell-december-2026</guid>
-      <category>harness</category>
-      <pubDate>Thu, 17 Dec 2026 15:07:07 +0000</pubDate>
-      <source>hn</source>
     </item>
   </channel>
 </rss>
