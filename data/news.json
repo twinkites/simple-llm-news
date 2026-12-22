@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-21T15:41:57.218612+00:00",
+  "generated_at": "2026-12-22T00:48:15.389179+00:00",
   "sections": {
     "model": [
       {
-        "title": "Why Vulcan Veil runs on Chinese open weight models",
-        "url": "https://vulcanveil.com/blog/open-weight-models",
+        "title": "Upload your agent logs to accelerate open-source LLM research",
+        "url": "https://commontraces.org/",
         "source": "hn",
-        "score": 1,
-        "published": "2026-12-21T14:17:39Z",
+        "score": 362,
+        "published": "2026-12-21T19:52:37Z",
         "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 362 points)"
         }
       },
       {
         "title": "We call upon Congress to protect open source and open-weight A.I.",
         "url": "https://openintelligence.foundation/protect-open-models/",
         "source": "hn",
-        "score": 1245,
+        "score": 1246,
         "published": "2026-12-16T00:36:57Z",
         "truthiness": {
           "label": "green",
@@ -47,6 +47,39 @@
         }
       },
       {
+        "title": "Why Vulcan Veil runs on Chinese open weight models",
+        "url": "https://vulcanveil.com/blog/open-weight-models",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-21T14:17:39Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+        "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-21T18:12:39+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+        "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-21T17:08:49+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
         "title": "LLM Memory Calculator",
         "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
         "source": "hn",
@@ -55,39 +88,6 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 162 points)"
-        }
-      },
-      {
-        "title": "HybridInference: A Hybrid LLM Inference Gateway for Local GPUs and Cloud APIs",
-        "url": "https://www.hybridinference.org/",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-20T21:47:19Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
-        "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-        "url": "https://arxiv.org/abs/2509.24372",
-        "source": "hn",
-        "score": 232,
-        "published": "2026-12-11T17:12:56Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 232 points)"
-        }
-      },
-      {
-        "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
-        "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
-        "source": "hn",
-        "score": 6,
-        "published": "2026-12-20T02:34:15Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
         }
       },
       {
@@ -124,14 +124,14 @@
         }
       },
       {
-        "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
-        "url": "https://nostrface.co/",
+        "title": "Open-weight models as good as frontier LLMs for diagnosing outages",
+        "url": "https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820",
         "source": "hn",
-        "score": 33,
-        "published": "2026-12-16T22:14:00Z",
+        "score": 6,
+        "published": "2026-12-20T02:34:15Z",
         "truthiness": {
-          "label": "yellow",
-          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 6 points)"
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
         }
       }
     ],
@@ -194,33 +194,44 @@
     ],
     "harness": [
       {
-        "title": "llama.cpp: b13574",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13574",
+        "title": "llama.cpp: b13588",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13588",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-21T15:31:04+00:00",
+        "published": "2026-12-22T00:45:30+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13576",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13576",
+        "title": "llama.cpp: b13586",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13586",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-21T15:00:06+00:00",
+        "published": "2026-12-22T00:10:31+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13572",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13572",
+        "title": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
+        "url": "https://github.com/theogravity/white-whale",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-21T21:33:10Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13589: webgpu : expose all compatible adapters as separate devices (#34298)",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13589",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-21T14:20:34+00:00",
+        "published": "2026-12-21T23:56:14+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -282,17 +293,6 @@
         }
       },
       {
-        "title": "ollama: v0.40.25",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-19T21:04:12+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama",
         "url": "https://github.com/SikamikanikoBG/patzer",
         "source": "hn",
@@ -304,22 +304,22 @@
         }
       },
       {
-        "title": "ollama: v0.40.25-rc0: Add muse-glimmer-1.5 (#20680)",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
+        "title": "ollama: v0.40.25",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-19T07:55:59+00:00",
+        "published": "2026-12-19T21:04:12+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "sglang: v1.0.1",
-        "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.1",
+        "title": "ollama: v0.40.25-rc0: Add muse-glimmer-1.5 (#20680)",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-19T00:26:50+00:00",
+        "published": "2026-12-19T07:55:59+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
