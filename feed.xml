@@ -4,7 +4,7 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 00:48:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:17:03 +0000</lastBuildDate>
     <item>
       <title>Upload your agent logs to accelerate open-source LLM research</title>
       <link>https://commontraces.org/</link>
@@ -30,36 +30,28 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Open Weight Model Primer</title>
+      <link>https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0</link>
+      <guid isPermaLink="false">https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0</guid>
+      <category>model</category>
+      <pubDate>Tue, 22 Dec 2026 08:12:55 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>PRC introduces export controls for open-weight models</title>
+      <link>https://www.developersdigest.tech/blog/china-ai-export-controls-open-weight-models-developers-2026</link>
+      <guid isPermaLink="false">https://www.developersdigest.tech/blog/china-ai-export-controls-open-weight-models-developers-2026</guid>
+      <category>model</category>
+      <pubDate>Tue, 22 Dec 2026 06:36:52 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>Deterministic BitTorrent Infohashes for Open-Weight Models</title>
       <link>https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</link>
       <guid isPermaLink="false">https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</guid>
       <category>model</category>
       <pubDate>Sun, 13 Dec 2026 14:26:20 +0000</pubDate>
       <source>hn</source>
-    </item>
-    <item>
-      <title>Why Vulcan Veil runs on Chinese open weight models</title>
-      <link>https://vulcanveil.com/blog/open-weight-models</link>
-      <guid isPermaLink="false">https://vulcanveil.com/blog/open-weight-models</guid>
-      <category>model</category>
-      <pubDate>Mon, 21 Dec 2026 14:17:39 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters</title>
-      <link>https://huggingface.co/blog/LiquidAI/lfm3-dflash2</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/LiquidAI/lfm3-dflash2</guid>
-      <category>model</category>
-      <pubDate>Mon, 21 Dec 2026 18:12:39 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano</title>
-      <link>https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</link>
-      <guid isPermaLink="false">https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck</guid>
-      <category>model</category>
-      <pubDate>Mon, 21 Dec 2026 17:08:49 +0000</pubDate>
-      <source>rss</source>
     </item>
     <item>
       <title>LLM Memory Calculator</title>
@@ -94,11 +86,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Open-weight models as good as frontier LLMs for diagnosing outages</title>
-      <link>https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</link>
-      <guid isPermaLink="false">https://www.theregister.com/ai-and-ml/2026/12/18/open-weight-models-as-good-as-frontier-llms-for-diagnosing-outages/5317820</guid>
+      <title>Why Vulcan Veil runs on Chinese open weight models</title>
+      <link>https://vulcanveil.com/blog/open-weight-models</link>
+      <guid isPermaLink="false">https://vulcanveil.com/blog/open-weight-models</guid>
       <category>model</category>
-      <pubDate>Sun, 20 Dec 2026 02:34:15 +0000</pubDate>
+      <pubDate>Mon, 21 Dec 2026 14:17:39 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server</title>
+      <link>https://github.com/yazinsai/localgpt</link>
+      <guid isPermaLink="false">https://github.com/yazinsai/localgpt</guid>
+      <category>model</category>
+      <pubDate>Wed, 16 Dec 2026 04:35:52 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -118,19 +118,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: Copy-Paste Prompt Injection via ASCII Smuggler</title>
-      <link>https://news.ycombinator.com/item?id=50911150</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50911150</guid>
-      <category>security</category>
-      <pubDate>Tue, 15 Dec 2026 21:40:09 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Competition Finding Universal Jailbreak Backdoors in Aligned LLMs</title>
       <link>https://arxiv.org/abs/2404.14461</link>
       <guid isPermaLink="false">https://arxiv.org/abs/2404.14461</guid>
       <category>security</category>
       <pubDate>Sat, 12 Dec 2026 17:50:36 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Show HN: Copy-Paste Prompt Injection via ASCII Smuggler</title>
+      <link>https://news.ycombinator.com/item?id=50911150</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=50911150</guid>
+      <category>security</category>
+      <pubDate>Tue, 15 Dec 2026 21:40:09 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -142,19 +142,35 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13588</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13588</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13588</guid>
+      <title>llama.cpp: b13604</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13604</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13604</guid>
       <category>harness</category>
-      <pubDate>Tue, 22 Dec 2026 00:45:30 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 11:51:32 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13586</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13586</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13586</guid>
+      <title>llama.cpp: b13603</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13603</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13603</guid>
       <category>harness</category>
-      <pubDate>Tue, 22 Dec 2026 00:10:31 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 11:13:47 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13605: CUDA: use mma data layout for dp4a MMQ (#35431)</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13605</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13605</guid>
+      <category>harness</category>
+      <pubDate>Tue, 22 Dec 2026 09:13:33 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>sglang: v1.0.0</title>
+      <link>https://github.com/sgl-project/sglang/releases/tag/v1.0.0</link>
+      <guid isPermaLink="false">https://github.com/sgl-project/sglang/releases/tag/v1.0.0</guid>
+      <category>harness</category>
+      <pubDate>Tue, 22 Dec 2026 07:54:02 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -166,11 +182,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13589: webgpu : expose all compatible adapters as separate devices (#34298)</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13589</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13589</guid>
+      <title>sglang: v1.0.1</title>
+      <link>https://github.com/sgl-project/sglang/releases/tag/v1.0.1</link>
+      <guid isPermaLink="false">https://github.com/sgl-project/sglang/releases/tag/v1.0.1</guid>
       <category>harness</category>
-      <pubDate>Mon, 21 Dec 2026 23:56:14 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 05:08:06 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -198,19 +214,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge</title>
-      <link>https://github.com/Dmytroportianka/local-ai-toolkit</link>
-      <guid isPermaLink="false">https://github.com/Dmytroportianka/local-ai-toolkit</guid>
-      <category>harness</category>
-      <pubDate>Fri, 18 Dec 2026 23:04:12 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Running Qwen 3.5 4B locally with Ollama and OpenCode</title>
       <link>https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html</link>
       <guid isPermaLink="false">https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html</guid>
       <category>harness</category>
       <pubDate>Sun, 13 Dec 2026 14:15:04 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge</title>
+      <link>https://github.com/Dmytroportianka/local-ai-toolkit</link>
+      <guid isPermaLink="false">https://github.com/Dmytroportianka/local-ai-toolkit</guid>
+      <category>harness</category>
+      <pubDate>Fri, 18 Dec 2026 23:04:12 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -220,22 +236,6 @@
       <category>harness</category>
       <pubDate>Fri, 18 Dec 2026 03:59:41 +0000</pubDate>
       <source>hn</source>
-    </item>
-    <item>
-      <title>ollama: v0.40.25</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.25</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.25</guid>
-      <category>harness</category>
-      <pubDate>Sat, 19 Dec 2026 21:04:12 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>ollama: v0.40.25-rc0: Add muse-glimmer-1.5 (#20680)</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.25-rc0</guid>
-      <category>harness</category>
-      <pubDate>Sat, 19 Dec 2026 07:55:59 +0000</pubDate>
-      <source>rss</source>
     </item>
   </channel>
 </rss>
