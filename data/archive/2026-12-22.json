@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T14:17:03.447376+00:00",
+  "generated_at": "2026-12-22T23:17:26.722551+00:00",
   "sections": {
     "model": [
       {
         "title": "Upload your agent logs to accelerate open-source LLM research",
         "url": "https://commontraces.org/",
         "source": "hn",
-        "score": 847,
+        "score": 927,
         "published": "2026-12-21T19:52:37Z",
         "truthiness": {
           "label": "green",
@@ -14,14 +14,47 @@
         }
       },
       {
+        "title": "Hugging Face's Local LLM Leaderboard",
+        "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+        "source": "hn",
+        "score": 10,
+        "published": "2026-12-22T21:33:48Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 10 points)"
+        }
+      },
+      {
+        "title": "LLM & Quantization",
+        "url": "https://engineering.drawthings.ai/p/llm-and-quantization",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-22T22:47:08Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
         "title": "We call upon Congress to protect open source and open-weight A.I.",
         "url": "https://openintelligence.foundation/protect-open-models/",
         "source": "hn",
-        "score": 1246,
+        "score": 1247,
         "published": "2026-12-16T00:36:57Z",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 1244 points)"
+        }
+      },
+      {
+        "title": "Structure makes frontier models more expensive and open-weights models cheaper",
+        "url": "https://www.unsupervised.com/resources/what-agent-work-costs",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-22T17:23:59Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -36,22 +69,11 @@
         }
       },
       {
-        "title": "Open Weight Model Primer",
+        "title": "Quick-and-dirty primer on how to dive straight into open-weight models",
         "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
         "source": "hn",
         "score": 1,
-        "published": "2026-12-22T08:12:55Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
-        "title": "PRC introduces export controls for open-weight models",
-        "url": "https://www.developersdigest.tech/blog/china-ai-export-controls-open-weight-models-developers-2026",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-22T06:36:52Z",
+        "published": "2026-12-22T16:52:15Z",
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
@@ -66,6 +88,17 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 205 points)"
+        }
+      },
+      {
+        "title": "PRC introduces export controls for open-weight models",
+        "url": "https://www.developersdigest.tech/blog/china-ai-export-controls-open-weight-models-developers-2026",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-22T06:36:52Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
       {
@@ -100,39 +133,6 @@
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 25 points)"
         }
-      },
-      {
-        "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
-        "url": "https://arxiv.org/abs/2612.19018",
-        "source": "hn",
-        "score": 58,
-        "published": "2026-12-15T15:44:26Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 57 points)"
-        }
-      },
-      {
-        "title": "Why Vulcan Veil runs on Chinese open weight models",
-        "url": "https://vulcanveil.com/blog/open-weight-models",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-21T14:17:39Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
-        "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
-        "url": "https://github.com/yazinsai/localgpt",
-        "source": "hn",
-        "score": 42,
-        "published": "2026-12-16T04:35:52Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 42 points)"
-        }
       }
     ],
     "security": [
@@ -159,17 +159,6 @@
         }
       },
       {
-        "title": "Competition Finding Universal Jailbreak Backdoors in Aligned LLMs",
-        "url": "https://arxiv.org/abs/2404.14461",
-        "source": "hn",
-        "score": 3,
-        "published": "2026-12-12T17:50:36Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
         "title": "Show HN: Copy-Paste Prompt Injection via ASCII Smuggler",
         "url": "https://news.ycombinator.com/item?id=50911150",
         "source": "hn",
@@ -179,59 +168,48 @@
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
-      },
-      {
-        "title": "Custom-trained Adversarial Images against Qwen4-35B-A3B",
-        "url": "https://www.reddit.com/r/LocalLLM/comments/1yj4vzx/i_trained_3_raw_448x448_pngs_that_steer_a_100/",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-12T22:33:52Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
       }
     ],
     "harness": [
       {
-        "title": "llama.cpp: b13604",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13604",
+        "title": "llama.cpp: b13639: CUDA: optimize software UE4M3 and F8_E4M3 to fp32 decode on HIP (#33149)",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13639",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-22T11:51:32+00:00",
+        "published": "2026-12-22T22:36:01+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13603",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13603",
+        "title": "Llamad – Web control plane for distributed llama.cpp (RPC-server) GPU clusters",
+        "url": "https://liquidcomputing.io/products/llamad/",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-22T19:52:54Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13638",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13638",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-22T11:13:47+00:00",
+        "published": "2026-12-22T21:14:29+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13605: CUDA: use mma data layout for dp4a MMQ (#35431)",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13605",
+        "title": "llama.cpp: b13637",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13637",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-22T09:13:33+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "sglang: v1.0.0",
-        "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-22T07:54:02+00:00",
+        "published": "2026-12-22T20:57:51+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -246,6 +224,17 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "sglang: v1.0.0",
+        "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-22T07:54:02+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
@@ -271,17 +260,6 @@
         }
       },
       {
-        "title": "Show HN: CDX Fold – Cut Apple Silicon MLX peak memory up to 44% on local LLMs",
-        "url": "https://cdxengine.com/fold_en",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-19T06:57:03Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
         "title": "Show HN: Sniperp – 7venue perp microstructure terminal and MCP server",
         "url": "https://sniperp.com/",
         "source": "hn",
@@ -304,22 +282,22 @@
         }
       },
       {
+        "title": "Show HN: CDX Fold – Cut Apple Silicon MLX peak memory up to 44% on local LLMs",
+        "url": "https://cdxengine.com/fold_en",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-19T06:57:03Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
         "title": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
         "url": "https://github.com/Dmytroportianka/local-ai-toolkit",
         "source": "hn",
         "score": 2,
         "published": "2026-12-18T23:04:12Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
-        "title": "Show HN: Patzer – self-hosted Chess.com with an AI coach on your own Ollama",
-        "url": "https://github.com/SikamikanikoBG/patzer",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-18T03:59:41Z",
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
