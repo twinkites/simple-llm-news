@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T23:17:26.722551+00:00",
+  "generated_at": "2026-12-23T06:13:24.060018+00:00",
   "sections": {
     "model": [
       {
         "title": "Upload your agent logs to accelerate open-source LLM research",
         "url": "https://commontraces.org/",
         "source": "hn",
-        "score": 927,
+        "score": 932,
         "published": "2026-12-21T19:52:37Z",
         "truthiness": {
           "label": "green",
@@ -17,22 +17,11 @@
         "title": "Hugging Face's Local LLM Leaderboard",
         "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
         "source": "hn",
-        "score": 10,
+        "score": 17,
         "published": "2026-12-22T21:33:48Z",
         "truthiness": {
           "label": "yellow",
           "reason": "Sober framing, moderate corroboration (a Hacker News submission, 10 points)"
-        }
-      },
-      {
-        "title": "LLM & Quantization",
-        "url": "https://engineering.drawthings.ai/p/llm-and-quantization",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-22T22:47:08Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
       {
@@ -47,17 +36,6 @@
         }
       },
       {
-        "title": "Structure makes frontier models more expensive and open-weights models cheaper",
-        "url": "https://www.unsupervised.com/resources/what-agent-work-costs",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-22T17:23:59Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
         "title": "Go Contributions in the LLM Era",
         "url": "https://go.dev/blog/llm-era",
         "source": "hn",
@@ -69,14 +47,25 @@
         }
       },
       {
-        "title": "Quick-and-dirty primer on how to dive straight into open-weight models",
-        "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+        "title": "LLM & Quantization",
+        "url": "https://engineering.drawthings.ai/p/llm-and-quantization",
         "source": "hn",
         "score": 1,
-        "published": "2026-12-22T16:52:15Z",
+        "published": "2026-12-22T22:47:08Z",
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Structure makes frontier models more expensive and open-weights models cheaper",
+        "url": "https://www.unsupervised.com/resources/what-agent-work-costs",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-22T17:23:59Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -91,11 +80,11 @@
         }
       },
       {
-        "title": "PRC introduces export controls for open-weight models",
-        "url": "https://www.developersdigest.tech/blog/china-ai-export-controls-open-weight-models-developers-2026",
+        "title": "Quick-and-dirty primer on how to dive straight into open-weight models",
+        "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
         "source": "hn",
-        "score": 2,
-        "published": "2026-12-22T06:36:52Z",
+        "score": 1,
+        "published": "2026-12-22T16:52:15Z",
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
@@ -110,6 +99,17 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 162 points)"
+        }
+      },
+      {
+        "title": "PRC introduces export controls for open-weight models",
+        "url": "https://www.developersdigest.tech/blog/china-ai-export-controls-open-weight-models-developers-2026",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-22T06:36:52Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
       {
@@ -172,11 +172,33 @@
     ],
     "harness": [
       {
-        "title": "llama.cpp: b13639: CUDA: optimize software UE4M3 and F8_E4M3 to fp32 decode on HIP (#33149)",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13639",
+        "title": "llama.cpp: b13642",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13642",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-22T22:36:01+00:00",
+        "published": "2026-12-23T04:29:40+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13641",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13641",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-23T04:15:10+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13640",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13640",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-23T03:55:09+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -191,28 +213,6 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13638",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13638",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-22T21:14:29+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13637",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13637",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-22T20:57:51+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
@@ -260,17 +260,6 @@
         }
       },
       {
-        "title": "Show HN: Sniperp – 7venue perp microstructure terminal and MCP server",
-        "url": "https://sniperp.com/",
-        "source": "hn",
-        "score": 3,
-        "published": "2026-12-18T16:34:53Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
         "title": "Running Qwen 3.5 4B locally with Ollama and OpenCode",
         "url": "https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html",
         "source": "hn",
@@ -279,6 +268,17 @@
         "truthiness": {
           "label": "yellow",
           "reason": "Sober framing, moderate corroboration (a Hacker News submission, 14 points)"
+        }
+      },
+      {
+        "title": "Show HN: Sniperp – 7venue perp microstructure terminal and MCP server",
+        "url": "https://sniperp.com/",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-12-18T16:34:53Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
       {
