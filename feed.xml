@@ -4,13 +4,21 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 06:13:24 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:01:35 +0000</lastBuildDate>
     <item>
       <title>Upload your agent logs to accelerate open-source LLM research</title>
       <link>https://commontraces.org/</link>
       <guid isPermaLink="false">https://commontraces.org/</guid>
       <category>model</category>
       <pubDate>Mon, 21 Dec 2026 19:52:37 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Spontaneous Misalignment in Open-Weight Models</title>
+      <link>https://research.snyk.io/blog/spontaneous-misalignment-in-open-weight-models/</link>
+      <guid isPermaLink="false">https://research.snyk.io/blog/spontaneous-misalignment-in-open-weight-models/</guid>
+      <category>model</category>
+      <pubDate>Wed, 23 Dec 2026 13:52:26 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -22,19 +30,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>We call upon Congress to protect open source and open-weight A.I.</title>
-      <link>https://openintelligence.foundation/protect-open-models/</link>
-      <guid isPermaLink="false">https://openintelligence.foundation/protect-open-models/</guid>
-      <category>model</category>
-      <pubDate>Wed, 16 Dec 2026 00:36:57 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Go Contributions in the LLM Era</title>
       <link>https://go.dev/blog/llm-era</link>
       <guid isPermaLink="false">https://go.dev/blog/llm-era</guid>
       <category>model</category>
       <pubDate>Tue, 15 Dec 2026 14:53:47 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Deterministic BitTorrent Infohashes for Open-Weight Models</title>
+      <link>https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</link>
+      <guid isPermaLink="false">https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</guid>
+      <category>model</category>
+      <pubDate>Sun, 13 Dec 2026 14:26:20 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -54,11 +62,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Deterministic BitTorrent Infohashes for Open-Weight Models</title>
-      <link>https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</link>
-      <guid isPermaLink="false">https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md</guid>
+      <title>LLM Memory Calculator</title>
+      <link>https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/</link>
+      <guid isPermaLink="false">https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/</guid>
       <category>model</category>
-      <pubDate>Sun, 13 Dec 2026 14:26:20 +0000</pubDate>
+      <pubDate>Mon, 14 Dec 2026 16:01:18 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -70,11 +78,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>LLM Memory Calculator</title>
-      <link>https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/</link>
-      <guid isPermaLink="false">https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/</guid>
+      <title>3M open-weight models, and what&#x27;s inside one</title>
+      <link>https://ngrok.com/blog/open-weight-models</link>
+      <guid isPermaLink="false">https://ngrok.com/blog/open-weight-models</guid>
       <category>model</category>
-      <pubDate>Mon, 14 Dec 2026 16:01:18 +0000</pubDate>
+      <pubDate>Mon, 14 Dec 2026 17:23:32 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -83,14 +91,6 @@
       <guid isPermaLink="false">https://www.developersdigest.tech/blog/china-ai-export-controls-open-weight-models-developers-2026</guid>
       <category>model</category>
       <pubDate>Tue, 22 Dec 2026 06:36:52 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>3M open-weight models, and what&#x27;s inside one</title>
-      <link>https://ngrok.com/blog/open-weight-models</link>
-      <guid isPermaLink="false">https://ngrok.com/blog/open-weight-models</guid>
-      <category>model</category>
-      <pubDate>Mon, 14 Dec 2026 17:23:32 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -126,27 +126,35 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13642</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13642</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13642</guid>
+      <title>Show HN: ROCm and TheRock GFX Compatibility Tracker (PyTorch, vLLM, Ollama)</title>
+      <link>https://rocm-matrix.veribulletin.com/</link>
+      <guid isPermaLink="false">https://rocm-matrix.veribulletin.com/</guid>
       <category>harness</category>
-      <pubDate>Wed, 23 Dec 2026 04:29:40 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 13:51:31 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13656</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13656</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13656</guid>
+      <category>harness</category>
+      <pubDate>Wed, 23 Dec 2026 12:34:56 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13641</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13641</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13641</guid>
+      <title>llama.cpp: b13655</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13655</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13655</guid>
       <category>harness</category>
-      <pubDate>Wed, 23 Dec 2026 04:15:10 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 11:47:04 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13640</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13640</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13640</guid>
+      <title>llama.cpp: b13654</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13654</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13654</guid>
       <category>harness</category>
-      <pubDate>Wed, 23 Dec 2026 03:55:09 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 11:27:47 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -182,20 +190,20 @@
       <source>rss</source>
     </item>
     <item>
-      <title>koboldcpp: koboldcpp-1.127</title>
-      <link>https://github.com/LostRuins/koboldcpp/releases/tag/v1.127</link>
-      <guid isPermaLink="false">https://github.com/LostRuins/koboldcpp/releases/tag/v1.127</guid>
-      <category>harness</category>
-      <pubDate>Mon, 21 Dec 2026 09:56:52 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
       <title>Running Qwen 3.5 4B locally with Ollama and OpenCode</title>
       <link>https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html</link>
       <guid isPermaLink="false">https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html</guid>
       <category>harness</category>
       <pubDate>Sun, 13 Dec 2026 14:15:04 +0000</pubDate>
       <source>hn</source>
+    </item>
+    <item>
+      <title>koboldcpp: koboldcpp-1.127</title>
+      <link>https://github.com/LostRuins/koboldcpp/releases/tag/v1.127</link>
+      <guid isPermaLink="false">https://github.com/LostRuins/koboldcpp/releases/tag/v1.127</guid>
+      <category>harness</category>
+      <pubDate>Mon, 21 Dec 2026 09:56:52 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>Show HN: Sniperp – 7venue perp microstructure terminal and MCP server</title>
@@ -211,14 +219,6 @@
       <guid isPermaLink="false">https://cdxengine.com/fold_en</guid>
       <category>harness</category>
       <pubDate>Sat, 19 Dec 2026 06:57:03 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge</title>
-      <link>https://github.com/Dmytroportianka/local-ai-toolkit</link>
-      <guid isPermaLink="false">https://github.com/Dmytroportianka/local-ai-toolkit</guid>
-      <category>harness</category>
-      <pubDate>Fri, 18 Dec 2026 23:04:12 +0000</pubDate>
       <source>hn</source>
     </item>
   </channel>
