@@ -1,12 +1,23 @@
 {
-  "generated_at": "2026-12-23T14:01:35.265980+00:00",
+  "generated_at": "2026-12-23T23:12:09.848685+00:00",
   "sections": {
     "model": [
+      {
+        "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+        "url": "https://github.com/erfanzar/inferrex",
+        "source": "hn",
+        "score": 290,
+        "published": "2026-12-23T13:43:24Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 290 points)"
+        }
+      },
       {
         "title": "Upload your agent logs to accelerate open-source LLM research",
         "url": "https://commontraces.org/",
         "source": "hn",
-        "score": 936,
+        "score": 941,
         "published": "2026-12-21T19:52:37Z",
         "truthiness": {
           "label": "green",
@@ -14,14 +25,25 @@
         }
       },
       {
-        "title": "Spontaneous Misalignment in Open-Weight Models",
-        "url": "https://research.snyk.io/blog/spontaneous-misalignment-in-open-weight-models/",
+        "title": "Show HN: InfiniteGPU splits a single LLM across a local network of shared PCs",
+        "url": "https://github.com/Scalerize/InfiniteGpu",
         "source": "hn",
-        "score": 1,
-        "published": "2026-12-23T13:52:26Z",
+        "score": 2,
+        "published": "2026-12-23T22:03:31Z",
         "truthiness": {
           "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "We call upon Congress to protect open source and open-weight A.I.",
+        "url": "https://openintelligence.foundation/protect-open-models/",
+        "source": "hn",
+        "score": 1248,
+        "published": "2026-12-16T00:36:57Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 1248 points)"
         }
       },
       {
@@ -36,6 +58,17 @@
         }
       },
       {
+        "title": "Spontaneous Misalignment in Open-Weight Models",
+        "url": "https://research.snyk.io/blog/spontaneous-misalignment-in-open-weight-models/",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-23T13:52:26Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
         "title": "Go Contributions in the LLM Era",
         "url": "https://go.dev/blog/llm-era",
         "source": "hn",
@@ -44,28 +77,6 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 419 points)"
-        }
-      },
-      {
-        "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-        "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-        "source": "hn",
-        "score": 325,
-        "published": "2026-12-13T14:26:20Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 205 points)"
-        }
-      },
-      {
-        "title": "LLM & Quantization",
-        "url": "https://engineering.drawthings.ai/p/llm-and-quantization",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-22T22:47:08Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
       {
@@ -80,28 +91,6 @@
         }
       },
       {
-        "title": "LLM Memory Calculator",
-        "url": "https://sebastianraschka.com/llm-architecture-gallery/memory-calculator/",
-        "source": "hn",
-        "score": 162,
-        "published": "2026-12-14T16:01:18Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 162 points)"
-        }
-      },
-      {
-        "title": "Quick-and-dirty primer on how to dive straight into open-weight models",
-        "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-22T16:52:15Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
         "title": "3M open-weight models, and what's inside one",
         "url": "https://ngrok.com/blog/open-weight-models",
         "source": "hn",
@@ -113,11 +102,11 @@
         }
       },
       {
-        "title": "PRC introduces export controls for open-weight models",
-        "url": "https://www.developersdigest.tech/blog/china-ai-export-controls-open-weight-models-developers-2026",
+        "title": "LLM & Quantization",
+        "url": "https://engineering.drawthings.ai/p/llm-and-quantization",
         "source": "hn",
-        "score": 2,
-        "published": "2026-12-22T06:36:52Z",
+        "score": 1,
+        "published": "2026-12-22T22:47:08Z",
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
@@ -132,6 +121,17 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 25 points)"
+        }
+      },
+      {
+        "title": "Quick-and-dirty primer on how to dive straight into open-weight models",
+        "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-22T16:52:15Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       }
     ],
@@ -172,6 +172,39 @@
     ],
     "harness": [
       {
+        "title": "llama.cpp: b13676",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13676",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-23T23:11:59+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13675",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13675",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-23T22:55:33+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13677",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13677",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-23T22:08:04+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
         "title": "Show HN: ROCm and TheRock GFX Compatibility Tracker (PyTorch, vLLM, Ollama)",
         "url": "https://rocm-matrix.veribulletin.com/",
         "source": "hn",
@@ -183,33 +216,11 @@
         }
       },
       {
-        "title": "llama.cpp: b13656",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13656",
+        "title": "koboldcpp: koboldcpp-1.127.1",
+        "url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.127.1",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-23T12:34:56+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13655",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13655",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-23T11:47:04+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13654",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13654",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-23T11:27:47+00:00",
+        "published": "2026-12-23T15:34:19+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -260,28 +271,6 @@
         }
       },
       {
-        "title": "Running Qwen 3.5 4B locally with Ollama and OpenCode",
-        "url": "https://historiawelcomesyou.blogspot.com/2026/12/running-local-ai-on-laptop-what.html",
-        "source": "hn",
-        "score": 15,
-        "published": "2026-12-13T14:15:04Z",
-        "truthiness": {
-          "label": "yellow",
-          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 14 points)"
-        }
-      },
-      {
-        "title": "koboldcpp: koboldcpp-1.127",
-        "url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.127",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-21T09:56:52+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "Show HN: Sniperp – 7venue perp microstructure terminal and MCP server",
         "url": "https://sniperp.com/",
         "source": "hn",
@@ -298,6 +287,17 @@
         "source": "hn",
         "score": 2,
         "published": "2026-12-19T06:57:03Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
+        "url": "https://github.com/Dmytroportianka/local-ai-toolkit",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-18T23:04:12Z",
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
