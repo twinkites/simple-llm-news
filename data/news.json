@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T23:12:09.848685+00:00",
+  "generated_at": "2026-12-24T06:20:29.525247+00:00",
   "sections": {
     "model": [
       {
         "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
         "url": "https://github.com/erfanzar/inferrex",
         "source": "hn",
-        "score": 290,
+        "score": 316,
         "published": "2026-12-23T13:43:24Z",
         "truthiness": {
           "label": "green",
@@ -17,11 +17,33 @@
         "title": "Upload your agent logs to accelerate open-source LLM research",
         "url": "https://commontraces.org/",
         "source": "hn",
-        "score": 941,
+        "score": 943,
         "published": "2026-12-21T19:52:37Z",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 362 points)"
+        }
+      },
+      {
+        "title": "A lightweight LLM distilled from a local teacher model for constrained hardware",
+        "url": "https://github.com/MT25MB/Weightless",
+        "source": "hn",
+        "score": 4,
+        "published": "2026-12-24T02:11:56Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
+        }
+      },
+      {
+        "title": "We call upon Congress to protect open source and open-weight A.I.",
+        "url": "https://openintelligence.foundation/protect-open-models/",
+        "source": "hn",
+        "score": 1248,
+        "published": "2026-12-16T00:36:57Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 1248 points)"
         }
       },
       {
@@ -36,14 +58,14 @@
         }
       },
       {
-        "title": "We call upon Congress to protect open source and open-weight A.I.",
-        "url": "https://openintelligence.foundation/protect-open-models/",
+        "title": "Go Contributions in the LLM Era",
+        "url": "https://go.dev/blog/llm-era",
         "source": "hn",
-        "score": 1248,
-        "published": "2026-12-16T00:36:57Z",
+        "score": 534,
+        "published": "2026-12-15T14:53:47Z",
         "truthiness": {
           "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 1248 points)"
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 419 points)"
         }
       },
       {
@@ -69,14 +91,14 @@
         }
       },
       {
-        "title": "Go Contributions in the LLM Era",
-        "url": "https://go.dev/blog/llm-era",
+        "title": "3M open-weight models, and what's inside one",
+        "url": "https://ngrok.com/blog/open-weight-models",
         "source": "hn",
-        "score": 534,
-        "published": "2026-12-15T14:53:47Z",
+        "score": 94,
+        "published": "2026-12-14T17:23:32Z",
         "truthiness": {
           "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 419 points)"
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 79 points)"
         }
       },
       {
@@ -91,28 +113,6 @@
         }
       },
       {
-        "title": "3M open-weight models, and what's inside one",
-        "url": "https://ngrok.com/blog/open-weight-models",
-        "source": "hn",
-        "score": 94,
-        "published": "2026-12-14T17:23:32Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 79 points)"
-        }
-      },
-      {
-        "title": "LLM & Quantization",
-        "url": "https://engineering.drawthings.ai/p/llm-and-quantization",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-22T22:47:08Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
         "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
         "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
         "source": "hn",
@@ -124,11 +124,11 @@
         }
       },
       {
-        "title": "Quick-and-dirty primer on how to dive straight into open-weight models",
-        "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+        "title": "LLM & Quantization",
+        "url": "https://engineering.drawthings.ai/p/llm-and-quantization",
         "source": "hn",
         "score": 1,
-        "published": "2026-12-22T16:52:15Z",
+        "published": "2026-12-22T22:47:08Z",
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
@@ -172,33 +172,55 @@
     ],
     "harness": [
       {
-        "title": "llama.cpp: b13676",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13676",
+        "title": "llama.cpp: b13683",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13683",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-23T23:11:59+00:00",
+        "published": "2026-12-24T05:35:12+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13675",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13675",
+        "title": "ollama: v0.40.26",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-23T22:55:33+00:00",
+        "published": "2026-12-24T05:32:16+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13677",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13677",
+        "title": "llama.cpp: b13682",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13682",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-23T22:08:04+00:00",
+        "published": "2026-12-24T05:19:40+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13681",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13681",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-24T02:41:05+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "ollama: v0.40.26-rc0",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-24T01:23:21+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -279,28 +301,6 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
-        "title": "Show HN: CDX Fold – Cut Apple Silicon MLX peak memory up to 44% on local LLMs",
-        "url": "https://cdxengine.com/fold_en",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-19T06:57:03Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
-        "title": "Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge",
-        "url": "https://github.com/Dmytroportianka/local-ai-toolkit",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-18T23:04:12Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       }
     ]

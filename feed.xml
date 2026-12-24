@@ -4,7 +4,7 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 23:12:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 06:20:29 +0000</lastBuildDate>
     <item>
       <title>Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
       <link>https://github.com/erfanzar/inferrex</link>
@@ -22,11 +22,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: InfiniteGPU splits a single LLM across a local network of shared PCs</title>
-      <link>https://github.com/Scalerize/InfiniteGpu</link>
-      <guid isPermaLink="false">https://github.com/Scalerize/InfiniteGpu</guid>
+      <title>A lightweight LLM distilled from a local teacher model for constrained hardware</title>
+      <link>https://github.com/MT25MB/Weightless</link>
+      <guid isPermaLink="false">https://github.com/MT25MB/Weightless</guid>
       <category>model</category>
-      <pubDate>Wed, 23 Dec 2026 22:03:31 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 02:11:56 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -35,6 +35,22 @@
       <guid isPermaLink="false">https://openintelligence.foundation/protect-open-models/</guid>
       <category>model</category>
       <pubDate>Wed, 16 Dec 2026 00:36:57 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Show HN: InfiniteGPU splits a single LLM across a local network of shared PCs</title>
+      <link>https://github.com/Scalerize/InfiniteGpu</link>
+      <guid isPermaLink="false">https://github.com/Scalerize/InfiniteGpu</guid>
+      <category>model</category>
+      <pubDate>Wed, 23 Dec 2026 22:03:31 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Go Contributions in the LLM Era</title>
+      <link>https://go.dev/blog/llm-era</link>
+      <guid isPermaLink="false">https://go.dev/blog/llm-era</guid>
+      <category>model</category>
+      <pubDate>Tue, 15 Dec 2026 14:53:47 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -54,11 +70,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Go Contributions in the LLM Era</title>
-      <link>https://go.dev/blog/llm-era</link>
-      <guid isPermaLink="false">https://go.dev/blog/llm-era</guid>
+      <title>3M open-weight models, and what&#x27;s inside one</title>
+      <link>https://ngrok.com/blog/open-weight-models</link>
+      <guid isPermaLink="false">https://ngrok.com/blog/open-weight-models</guid>
       <category>model</category>
-      <pubDate>Tue, 15 Dec 2026 14:53:47 +0000</pubDate>
+      <pubDate>Mon, 14 Dec 2026 17:23:32 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -70,22 +86,6 @@
       <source>hn</source>
     </item>
     <item>
-      <title>3M open-weight models, and what&#x27;s inside one</title>
-      <link>https://ngrok.com/blog/open-weight-models</link>
-      <guid isPermaLink="false">https://ngrok.com/blog/open-weight-models</guid>
-      <category>model</category>
-      <pubDate>Mon, 14 Dec 2026 17:23:32 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>LLM &amp; Quantization</title>
-      <link>https://engineering.drawthings.ai/p/llm-and-quantization</link>
-      <guid isPermaLink="false">https://engineering.drawthings.ai/p/llm-and-quantization</guid>
-      <category>model</category>
-      <pubDate>Tue, 22 Dec 2026 22:47:08 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Safe AI bill would make frontier open weight models infeasible [pdf]</title>
       <link>https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</link>
       <guid isPermaLink="false">https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf</guid>
@@ -94,11 +94,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Quick-and-dirty primer on how to dive straight into open-weight models</title>
-      <link>https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0</link>
-      <guid isPermaLink="false">https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0</guid>
+      <title>LLM &amp; Quantization</title>
+      <link>https://engineering.drawthings.ai/p/llm-and-quantization</link>
+      <guid isPermaLink="false">https://engineering.drawthings.ai/p/llm-and-quantization</guid>
       <category>model</category>
-      <pubDate>Tue, 22 Dec 2026 16:52:15 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 22:47:08 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -126,27 +126,43 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13676</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13676</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13676</guid>
+      <title>llama.cpp: b13683</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13683</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13683</guid>
       <category>harness</category>
-      <pubDate>Wed, 23 Dec 2026 23:11:59 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:35:12 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13675</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13675</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13675</guid>
+      <title>ollama: v0.40.26</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1</guid>
       <category>harness</category>
-      <pubDate>Wed, 23 Dec 2026 22:55:33 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:32:16 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13677</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13677</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13677</guid>
+      <title>llama.cpp: b13682</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13682</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13682</guid>
       <category>harness</category>
-      <pubDate>Wed, 23 Dec 2026 22:08:04 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 05:19:40 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13681</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13681</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13681</guid>
+      <category>harness</category>
+      <pubDate>Thu, 24 Dec 2026 02:41:05 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>ollama: v0.40.26-rc0</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0</guid>
+      <category>harness</category>
+      <pubDate>Thu, 24 Dec 2026 01:23:21 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -203,22 +219,6 @@
       <guid isPermaLink="false">https://sniperp.com/</guid>
       <category>harness</category>
       <pubDate>Fri, 18 Dec 2026 16:34:53 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: CDX Fold – Cut Apple Silicon MLX peak memory up to 44% on local LLMs</title>
-      <link>https://cdxengine.com/fold_en</link>
-      <guid isPermaLink="false">https://cdxengine.com/fold_en</guid>
-      <category>harness</category>
-      <pubDate>Sat, 19 Dec 2026 06:57:03 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: Local AI terminal tools over llama.cpp and Markdown knowledge</title>
-      <link>https://github.com/Dmytroportianka/local-ai-toolkit</link>
-      <guid isPermaLink="false">https://github.com/Dmytroportianka/local-ai-toolkit</guid>
-      <category>harness</category>
-      <pubDate>Fri, 18 Dec 2026 23:04:12 +0000</pubDate>
       <source>hn</source>
     </item>
   </channel>
