@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T06:20:29.525247+00:00",
+  "generated_at": "2026-12-24T14:11:51.954936+00:00",
   "sections": {
     "model": [
       {
         "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
         "url": "https://github.com/erfanzar/inferrex",
         "source": "hn",
-        "score": 316,
+        "score": 324,
         "published": "2026-12-23T13:43:24Z",
         "truthiness": {
           "label": "green",
@@ -25,17 +25,6 @@
         }
       },
       {
-        "title": "A lightweight LLM distilled from a local teacher model for constrained hardware",
-        "url": "https://github.com/MT25MB/Weightless",
-        "source": "hn",
-        "score": 4,
-        "published": "2026-12-24T02:11:56Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
-        }
-      },
-      {
         "title": "We call upon Congress to protect open source and open-weight A.I.",
         "url": "https://openintelligence.foundation/protect-open-models/",
         "source": "hn",
@@ -47,14 +36,14 @@
         }
       },
       {
-        "title": "Show HN: InfiniteGPU splits a single LLM across a local network of shared PCs",
-        "url": "https://github.com/Scalerize/InfiniteGpu",
+        "title": "A lightweight LLM distilled from a local teacher model for constrained hardware",
+        "url": "https://github.com/MT25MB/Weightless",
         "source": "hn",
-        "score": 2,
-        "published": "2026-12-23T22:03:31Z",
+        "score": 4,
+        "published": "2026-12-24T02:11:56Z",
         "truthiness": {
           "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
         }
       },
       {
@@ -80,10 +69,21 @@
         }
       },
       {
+        "title": "Show HN: InfiniteGPU splits a single LLM across a local network of shared PCs",
+        "url": "https://github.com/Scalerize/InfiniteGpu",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-23T22:03:31Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
         "title": "Spontaneous Misalignment in Open-Weight Models",
         "url": "https://research.snyk.io/blog/spontaneous-misalignment-in-open-weight-models/",
         "source": "hn",
-        "score": 2,
+        "score": 3,
         "published": "2026-12-23T13:52:26Z",
         "truthiness": {
           "label": "red",
@@ -102,17 +102,6 @@
         }
       },
       {
-        "title": "Structure makes frontier models more expensive and open-weights models cheaper",
-        "url": "https://www.unsupervised.com/resources/what-agent-work-costs",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-22T17:23:59Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
         "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
         "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
         "source": "hn",
@@ -124,14 +113,25 @@
         }
       },
       {
-        "title": "LLM & Quantization",
-        "url": "https://engineering.drawthings.ai/p/llm-and-quantization",
+        "title": "Structure makes frontier models more expensive and open-weights models cheaper",
+        "url": "https://www.unsupervised.com/resources/what-agent-work-costs",
         "source": "hn",
-        "score": 1,
-        "published": "2026-12-22T22:47:08Z",
+        "score": 2,
+        "published": "2026-12-22T17:23:59Z",
         "truthiness": {
           "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
+        "url": "https://nostrface.co/",
+        "source": "hn",
+        "score": 33,
+        "published": "2026-12-16T22:14:00Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 33 points)"
         }
       }
     ],
@@ -172,11 +172,44 @@
     ],
     "harness": [
       {
-        "title": "llama.cpp: b13683",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13683",
+        "title": "llama.cpp: b13689",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13689",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-24T05:35:12+00:00",
+        "published": "2026-12-24T13:26:11+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13688",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13688",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-24T13:10:15+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13687",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13687",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-24T12:55:34+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "vLLM: v0.36.0rc2",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-24T09:14:36+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -188,28 +221,6 @@
         "source": "rss",
         "score": 0,
         "published": "2026-12-24T05:32:16+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13682",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13682",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-24T05:19:40+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13681",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13681",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-24T02:41:05+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -290,17 +301,6 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "Show HN: Sniperp – 7venue perp microstructure terminal and MCP server",
-        "url": "https://sniperp.com/",
-        "source": "hn",
-        "score": 3,
-        "published": "2026-12-18T16:34:53Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       }
     ]
