@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T23:05:22.725590+00:00",
+  "generated_at": "2026-12-25T06:20:45.324728+00:00",
   "sections": {
     "model": [
       {
         "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
         "url": "https://github.com/erfanzar/inferrex",
         "source": "hn",
-        "score": 331,
+        "score": 334,
         "published": "2026-12-23T13:43:24Z",
         "truthiness": {
           "label": "green",
@@ -17,7 +17,7 @@
         "title": "Upload your agent logs to accelerate open-source LLM research",
         "url": "https://commontraces.org/",
         "source": "hn",
-        "score": 943,
+        "score": 944,
         "published": "2026-12-21T19:52:37Z",
         "truthiness": {
           "label": "green",
@@ -47,17 +47,6 @@
         }
       },
       {
-        "title": "A lightweight LLM distilled from a local teacher model for constrained hardware",
-        "url": "https://github.com/MT25MB/Weightless",
-        "source": "hn",
-        "score": 4,
-        "published": "2026-12-24T02:11:56Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
-        }
-      },
-      {
         "title": "Hugging Face's Local LLM Leaderboard",
         "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
         "source": "hn",
@@ -66,6 +55,17 @@
         "truthiness": {
           "label": "yellow",
           "reason": "Sober framing, moderate corroboration (a Hacker News submission, 10 points)"
+        }
+      },
+      {
+        "title": "A lightweight LLM distilled from a local teacher model for constrained hardware",
+        "url": "https://github.com/MT25MB/Weightless",
+        "source": "hn",
+        "score": 4,
+        "published": "2026-12-24T02:11:56Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
         }
       },
       {
@@ -140,7 +140,7 @@
         "title": "Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms",
         "url": "https://github.com/anthod0/fast-prompt-guard",
         "source": "hn",
-        "score": 11,
+        "score": 14,
         "published": "2026-12-24T16:04:57Z",
         "truthiness": {
           "label": "yellow",
@@ -183,22 +183,44 @@
     ],
     "harness": [
       {
-        "title": "llama.cpp: b13707: server : read videos with vllm-d3 in /v1/systemone (#35240)",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13707",
+        "title": "llama.cpp: b13710",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13710",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-24T22:58:11+00:00",
+        "published": "2026-12-25T05:53:15+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13706",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13706",
+        "title": "llama.cpp: b13709",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13709",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-24T22:41:12+00:00",
+        "published": "2026-12-25T04:25:29+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13708",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13708",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-25T00:54:35+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "ollama: v0.40.26",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-25T00:38:52+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -210,28 +232,6 @@
         "source": "rss",
         "score": 0,
         "published": "2026-12-24T22:26:14+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "ollama: v0.40.26",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-24T22:08:46+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13705",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13705",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-24T21:09:31+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -271,17 +271,6 @@
         }
       },
       {
-        "title": "ollama: v0.40.26-rc0",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-24T01:23:21+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "Show HN: ROCm and TheRock GFX Compatibility Tracker (PyTorch, vLLM, Ollama)",
         "url": "https://rocm-matrix.veribulletin.com/",
         "source": "hn",
@@ -290,6 +279,17 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "ollama: v0.40.26-rc0",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-24T01:23:21+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {

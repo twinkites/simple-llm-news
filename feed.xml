@@ -4,7 +4,7 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 23:05:22 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:20:45 +0000</lastBuildDate>
     <item>
       <title>Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
       <link>https://github.com/erfanzar/inferrex</link>
@@ -38,19 +38,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>A lightweight LLM distilled from a local teacher model for constrained hardware</title>
-      <link>https://github.com/MT25MB/Weightless</link>
-      <guid isPermaLink="false">https://github.com/MT25MB/Weightless</guid>
-      <category>model</category>
-      <pubDate>Thu, 24 Dec 2026 02:11:56 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Hugging Face&#x27;s Local LLM Leaderboard</title>
       <link>https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard</link>
       <guid isPermaLink="false">https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard</guid>
       <category>model</category>
       <pubDate>Tue, 22 Dec 2026 21:33:48 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>A lightweight LLM distilled from a local teacher model for constrained hardware</title>
+      <link>https://github.com/MT25MB/Weightless</link>
+      <guid isPermaLink="false">https://github.com/MT25MB/Weightless</guid>
+      <category>model</category>
+      <pubDate>Thu, 24 Dec 2026 02:11:56 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -134,19 +134,35 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13707: server : read videos with vllm-d3 in /v1/systemone (#35240)</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13707</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13707</guid>
+      <title>llama.cpp: b13710</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13710</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13710</guid>
       <category>harness</category>
-      <pubDate>Thu, 24 Dec 2026 22:58:11 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 05:53:15 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13706</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13706</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13706</guid>
+      <title>llama.cpp: b13709</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13709</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13709</guid>
       <category>harness</category>
-      <pubDate>Thu, 24 Dec 2026 22:41:12 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 04:25:29 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13708</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13708</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13708</guid>
+      <category>harness</category>
+      <pubDate>Fri, 25 Dec 2026 00:54:35 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>ollama: v0.40.26</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.26</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.26</guid>
+      <category>harness</category>
+      <pubDate>Fri, 25 Dec 2026 00:38:52 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -155,22 +171,6 @@
       <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.36.0</guid>
       <category>harness</category>
       <pubDate>Thu, 24 Dec 2026 22:26:14 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>ollama: v0.40.26</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.26</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.26</guid>
-      <category>harness</category>
-      <pubDate>Thu, 24 Dec 2026 22:08:46 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13705</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13705</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13705</guid>
-      <category>harness</category>
-      <pubDate>Thu, 24 Dec 2026 21:09:31 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -198,20 +198,20 @@
       <source>rss</source>
     </item>
     <item>
-      <title>ollama: v0.40.26-rc0</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0</guid>
-      <category>harness</category>
-      <pubDate>Thu, 24 Dec 2026 01:23:21 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
       <title>Show HN: ROCm and TheRock GFX Compatibility Tracker (PyTorch, vLLM, Ollama)</title>
       <link>https://rocm-matrix.veribulletin.com/</link>
       <guid isPermaLink="false">https://rocm-matrix.veribulletin.com/</guid>
       <category>harness</category>
       <pubDate>Wed, 23 Dec 2026 13:51:31 +0000</pubDate>
       <source>hn</source>
+    </item>
+    <item>
+      <title>ollama: v0.40.26-rc0</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0</guid>
+      <category>harness</category>
+      <pubDate>Thu, 24 Dec 2026 01:23:21 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>koboldcpp: koboldcpp-1.127.1</title>
