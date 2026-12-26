@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T06:07:55.205570+00:00",
+  "generated_at": "2026-12-26T13:23:47.129817+00:00",
   "sections": {
     "model": [
       {
         "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
         "url": "https://github.com/italianconcerto/roguelm",
         "source": "hn",
-        "score": 76,
+        "score": 84,
         "published": "2026-12-25T17:48:18Z",
         "truthiness": {
           "label": "red",
@@ -36,17 +36,6 @@
         }
       },
       {
-        "title": "We backdoored an open-weight model in a day",
-        "url": "https://quesma.com/blog/backdooring-open-weight-models/",
-        "source": "hn",
-        "score": 14,
-        "published": "2026-12-25T14:48:07Z",
-        "truthiness": {
-          "label": "yellow",
-          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 10 points)"
-        }
-      },
-      {
         "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
         "url": "https://github.com/thom-heinrich/piratecontextprotocol",
         "source": "hn",
@@ -55,6 +44,17 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 197 points)"
+        }
+      },
+      {
+        "title": "We backdoored an open-weight model in a day",
+        "url": "https://quesma.com/blog/backdooring-open-weight-models/",
+        "source": "hn",
+        "score": 14,
+        "published": "2026-12-25T14:48:07Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 10 points)"
         }
       },
       {
@@ -124,14 +124,14 @@
         }
       },
       {
-        "title": "Spontaneous Misalignment in Open-Weight Models",
-        "url": "https://research.snyk.io/blog/spontaneous-misalignment-in-open-weight-models/",
+        "title": "NostrFace – Uncensorable open-weight AI models and datasets on Nostr",
+        "url": "https://nostrface.co/",
         "source": "hn",
-        "score": 3,
-        "published": "2026-12-23T13:52:26Z",
+        "score": 33,
+        "published": "2026-12-16T22:14:00Z",
         "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 33 points)"
         }
       }
     ],
@@ -172,33 +172,33 @@
     ],
     "harness": [
       {
+        "title": "llama.cpp: b13721",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-26T10:05:56+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13720",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13720",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-26T08:51:51+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
         "title": "llama.cpp: b13719",
         "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13719",
         "source": "rss",
         "score": 0,
         "published": "2026-12-26T02:19:39+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13718",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13718",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-26T02:04:56+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13717",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13717",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-26T01:42:56+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -271,6 +271,17 @@
         }
       },
       {
+        "title": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
+        "url": "https://github.com/theogravity/white-whale",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-21T21:33:10Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
         "title": "ollama: v0.40.26-rc0",
         "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0",
         "source": "rss",
@@ -290,17 +301,6 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
-        "title": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
-        "url": "https://github.com/theogravity/white-whale",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-21T21:33:10Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       }
     ]

@@ -4,7 +4,7 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Sat, 26 Dec 2026 06:07:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:23:47 +0000</lastBuildDate>
     <item>
       <title>Show HN: Rogue – Edit open-weight language models without using a refusal vector</title>
       <link>https://github.com/italianconcerto/roguelm</link>
@@ -30,19 +30,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>We backdoored an open-weight model in a day</title>
-      <link>https://quesma.com/blog/backdooring-open-weight-models/</link>
-      <guid isPermaLink="false">https://quesma.com/blog/backdooring-open-weight-models/</guid>
-      <category>model</category>
-      <pubDate>Fri, 25 Dec 2026 14:48:07 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)</title>
       <link>https://github.com/thom-heinrich/piratecontextprotocol</link>
       <guid isPermaLink="false">https://github.com/thom-heinrich/piratecontextprotocol</guid>
       <category>model</category>
       <pubDate>Tue, 22 Dec 2026 20:11:22 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>We backdoored an open-weight model in a day</title>
+      <link>https://quesma.com/blog/backdooring-open-weight-models/</link>
+      <guid isPermaLink="false">https://quesma.com/blog/backdooring-open-weight-models/</guid>
+      <category>model</category>
+      <pubDate>Fri, 25 Dec 2026 14:48:07 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -94,11 +94,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Spontaneous Misalignment in Open-Weight Models</title>
-      <link>https://research.snyk.io/blog/spontaneous-misalignment-in-open-weight-models/</link>
-      <guid isPermaLink="false">https://research.snyk.io/blog/spontaneous-misalignment-in-open-weight-models/</guid>
+      <title>NostrFace – Uncensorable open-weight AI models and datasets on Nostr</title>
+      <link>https://nostrface.co/</link>
+      <guid isPermaLink="false">https://nostrface.co/</guid>
       <category>model</category>
-      <pubDate>Wed, 23 Dec 2026 13:52:26 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 22:14:00 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -126,27 +126,27 @@
       <source>hn</source>
     </item>
     <item>
+      <title>llama.cpp: b13721</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13721</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13721</guid>
+      <category>harness</category>
+      <pubDate>Sat, 26 Dec 2026 10:05:56 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13720</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13720</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13720</guid>
+      <category>harness</category>
+      <pubDate>Sat, 26 Dec 2026 08:51:51 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
       <title>llama.cpp: b13719</title>
       <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13719</link>
       <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13719</guid>
       <category>harness</category>
       <pubDate>Sat, 26 Dec 2026 02:19:39 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13718</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13718</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13718</guid>
-      <category>harness</category>
-      <pubDate>Sat, 26 Dec 2026 02:04:56 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13717</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13717</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13717</guid>
-      <category>harness</category>
-      <pubDate>Sat, 26 Dec 2026 01:42:56 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -198,6 +198,14 @@
       <source>rss</source>
     </item>
     <item>
+      <title>Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM</title>
+      <link>https://github.com/theogravity/white-whale</link>
+      <guid isPermaLink="false">https://github.com/theogravity/white-whale</guid>
+      <category>harness</category>
+      <pubDate>Mon, 21 Dec 2026 21:33:10 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>ollama: v0.40.26-rc0</title>
       <link>https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0</link>
       <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0</guid>
@@ -211,14 +219,6 @@
       <guid isPermaLink="false">https://liquidcomputing.io/products/llamad/</guid>
       <category>harness</category>
       <pubDate>Tue, 22 Dec 2026 19:52:54 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM</title>
-      <link>https://github.com/theogravity/white-whale</link>
-      <guid isPermaLink="false">https://github.com/theogravity/white-whale</guid>
-      <category>harness</category>
-      <pubDate>Mon, 21 Dec 2026 21:33:10 +0000</pubDate>
       <source>hn</source>
     </item>
   </channel>
