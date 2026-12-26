@@ -1,0 +1,308 @@
+{
+  "generated_at": "2026-12-26T06:07:55.205570+00:00",
+  "sections": {
+    "model": [
+      {
+        "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+        "url": "https://github.com/italianconcerto/roguelm",
+        "source": "hn",
+        "score": 76,
+        "published": "2026-12-25T17:48:18Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
+        }
+      },
+      {
+        "title": "Upload your agent logs to accelerate open-source LLM research",
+        "url": "https://commontraces.org/",
+        "source": "hn",
+        "score": 944,
+        "published": "2026-12-21T19:52:37Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 362 points)"
+        }
+      },
+      {
+        "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+        "url": "https://github.com/erfanzar/inferrex",
+        "source": "hn",
+        "score": 336,
+        "published": "2026-12-23T13:43:24Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 290 points)"
+        }
+      },
+      {
+        "title": "We backdoored an open-weight model in a day",
+        "url": "https://quesma.com/blog/backdooring-open-weight-models/",
+        "source": "hn",
+        "score": 14,
+        "published": "2026-12-25T14:48:07Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 10 points)"
+        }
+      },
+      {
+        "title": "Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)",
+        "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+        "source": "hn",
+        "score": 197,
+        "published": "2026-12-22T20:11:22Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 197 points)"
+        }
+      },
+      {
+        "title": "Show HN: Local RAG – A self-hosted RSS reader with local LLM and MCP support",
+        "url": "https://github.com/jillesvangurp/local-rag",
+        "source": "hn",
+        "score": 4,
+        "published": "2026-12-25T12:26:51Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+        }
+      },
+      {
+        "title": "Veda 0.2.0 Runs Local LLM, TTS, and STT",
+        "url": "https://github.com/vahmoh/Veda",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-25T15:40:11Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "HTTP attack detection model – 70 MB, openweight",
+        "url": "https://www.tryelliot.app/blog/introducing-alderson/",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-12-25T08:51:17Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+        }
+      },
+      {
+        "title": "Askx – All your LLM subscription in a single Customizable AI Harness",
+        "url": "https://news.ycombinator.com/item?id=51050148",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-25T14:54:29Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Hugging Face's Local LLM Leaderboard",
+        "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+        "source": "hn",
+        "score": 17,
+        "published": "2026-12-22T21:33:48Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 10 points)"
+        }
+      },
+      {
+        "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
+        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+        "source": "hn",
+        "score": 43,
+        "published": "2026-12-17T02:59:38Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 43 points)"
+        }
+      },
+      {
+        "title": "Spontaneous Misalignment in Open-Weight Models",
+        "url": "https://research.snyk.io/blog/spontaneous-misalignment-in-open-weight-models/",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-12-23T13:52:26Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+        }
+      }
+    ],
+    "security": [
+      {
+        "title": "Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms",
+        "url": "https://github.com/anthod0/fast-prompt-guard",
+        "source": "hn",
+        "score": 16,
+        "published": "2026-12-24T16:04:57Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 11 points)"
+        }
+      },
+      {
+        "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
+        "url": "https://github.com/12123124/0prompt",
+        "source": "hn",
+        "score": 15,
+        "published": "2026-12-18T00:26:19Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 7 points)"
+        }
+      },
+      {
+        "title": "Prompt Injection as a Distribution Channel",
+        "url": "https://kosem.ai/blog/prompt-injection-as-a-distribution-channel",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-17T18:07:36Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      }
+    ],
+    "harness": [
+      {
+        "title": "llama.cpp: b13719",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13719",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-26T02:19:39+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13718",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13718",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-26T02:04:56+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13717",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13717",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-26T01:42:56+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "Universal Llama.cpp Model Loader",
+        "url": "https://github.com/CosmicLaca/local_llama",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-24T16:24:26Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "vLLM: v0.36.0",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-25T10:21:27+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "ollama: v0.40.26",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-25T00:38:52+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "Show HN: ROCm and TheRock GFX Compatibility Tracker (PyTorch, vLLM, Ollama)",
+        "url": "https://rocm-matrix.veribulletin.com/",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-23T13:51:31Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "vLLM: v0.36.0rc2",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-24T09:14:36+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "ollama: v0.40.26-rc1",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-24T04:00:55+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "ollama: v0.40.26-rc0",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-24T01:23:21+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "Llamad – Web control plane for distributed llama.cpp (RPC-server) GPU clusters",
+        "url": "https://liquidcomputing.io/products/llamad/",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-22T19:52:54Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
+        "url": "https://github.com/theogravity/white-whale",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-21T21:33:10Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      }
+    ]
+  }
+}

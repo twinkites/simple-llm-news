@@ -1,27 +1,16 @@
 {
-  "generated_at": "2026-12-25T18:49:34.307891+00:00",
+  "generated_at": "2026-12-26T06:07:55.205570+00:00",
   "sections": {
     "model": [
       {
-        "title": "Show HN: Rogue edits open-weight language models without using a refusal vector",
+        "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
         "url": "https://github.com/italianconcerto/roguelm",
         "source": "hn",
-        "score": 4,
+        "score": 76,
         "published": "2026-12-25T17:48:18Z",
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
-        }
-      },
-      {
-        "title": "We backdoored an open-weight model in a day",
-        "url": "https://quesma.com/blog/backdooring-open-weight-models/",
-        "source": "hn",
-        "score": 10,
-        "published": "2026-12-25T14:48:07Z",
-        "truthiness": {
-          "label": "yellow",
-          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 10 points)"
         }
       },
       {
@@ -47,14 +36,14 @@
         }
       },
       {
-        "title": "Veda 0.2.0 Runs Local LLM, TTS, and STT",
-        "url": "https://github.com/vahmoh/Veda",
+        "title": "We backdoored an open-weight model in a day",
+        "url": "https://quesma.com/blog/backdooring-open-weight-models/",
         "source": "hn",
-        "score": 2,
-        "published": "2026-12-25T15:40:11Z",
+        "score": 14,
+        "published": "2026-12-25T14:48:07Z",
         "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 10 points)"
         }
       },
       {
@@ -72,8 +61,30 @@
         "title": "Show HN: Local RAG – A self-hosted RSS reader with local LLM and MCP support",
         "url": "https://github.com/jillesvangurp/local-rag",
         "source": "hn",
-        "score": 3,
+        "score": 4,
         "published": "2026-12-25T12:26:51Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+        }
+      },
+      {
+        "title": "Veda 0.2.0 Runs Local LLM, TTS, and STT",
+        "url": "https://github.com/vahmoh/Veda",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-25T15:40:11Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "HTTP attack detection model – 70 MB, openweight",
+        "url": "https://www.tryelliot.app/blog/introducing-alderson/",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-12-25T08:51:17Z",
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
@@ -91,28 +102,6 @@
         }
       },
       {
-        "title": "We call upon Congress to protect open source and open-weight A.I.",
-        "url": "https://openintelligence.foundation/protect-open-models/",
-        "source": "hn",
-        "score": 1248,
-        "published": "2026-12-16T00:36:57Z",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 1248 points)"
-        }
-      },
-      {
-        "title": "HTTP attack detection model – 70 MB, openweight",
-        "url": "https://www.tryelliot.app/blog/introducing-alderson/",
-        "source": "hn",
-        "score": 3,
-        "published": "2026-12-25T08:51:17Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
-        }
-      },
-      {
         "title": "Hugging Face's Local LLM Leaderboard",
         "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
         "source": "hn",
@@ -124,14 +113,25 @@
         }
       },
       {
-        "title": "Show HN: InfiniteGPU splits a single LLM across a local network of shared PCs",
-        "url": "https://github.com/Scalerize/InfiniteGpu",
+        "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
+        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
         "source": "hn",
-        "score": 2,
-        "published": "2026-12-23T22:03:31Z",
+        "score": 43,
+        "published": "2026-12-17T02:59:38Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 43 points)"
+        }
+      },
+      {
+        "title": "Spontaneous Misalignment in Open-Weight Models",
+        "url": "https://research.snyk.io/blog/spontaneous-misalignment-in-open-weight-models/",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-12-23T13:52:26Z",
         "truthiness": {
           "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
         }
       }
     ],
@@ -140,7 +140,7 @@
         "title": "Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms",
         "url": "https://github.com/anthod0/fast-prompt-guard",
         "source": "hn",
-        "score": 15,
+        "score": 16,
         "published": "2026-12-24T16:04:57Z",
         "truthiness": {
           "label": "yellow",
@@ -168,59 +168,37 @@
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
-      },
-      {
-        "title": "Show HN: Copy-Paste Prompt Injection via ASCII Smuggler",
-        "url": "https://news.ycombinator.com/item?id=50911150",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-15T21:40:09Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
       }
     ],
     "harness": [
       {
-        "title": "llama.cpp: b13712",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13712",
+        "title": "llama.cpp: b13719",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13719",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-25T16:09:59+00:00",
+        "published": "2026-12-26T02:19:39+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13711",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13711",
+        "title": "llama.cpp: b13718",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13718",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-25T14:47:07+00:00",
+        "published": "2026-12-26T02:04:56+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "vLLM: v0.36.0",
-        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
+        "title": "llama.cpp: b13717",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13717",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-25T10:21:27+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13710",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13710",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-25T05:53:15+00:00",
+        "published": "2026-12-26T01:42:56+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -238,22 +216,22 @@
         }
       },
       {
-        "title": "ollama: v0.40.26",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+        "title": "vLLM: v0.36.0",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-25T00:38:52+00:00",
+        "published": "2026-12-25T10:21:27+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "vLLM: v0.36.0rc2",
-        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2",
+        "title": "ollama: v0.40.26",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-24T09:14:36+00:00",
+        "published": "2026-12-25T00:38:52+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -268,6 +246,17 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "vLLM: v0.36.0rc2",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-24T09:14:36+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
