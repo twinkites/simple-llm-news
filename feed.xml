@@ -4,13 +4,21 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 13:34:02 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 22:27:56 +0000</lastBuildDate>
     <item>
       <title>Upload your agent logs to accelerate open-source LLM research</title>
       <link>https://commontraces.org/</link>
       <guid isPermaLink="false">https://commontraces.org/</guid>
       <category>model</category>
       <pubDate>Mon, 21 Dec 2026 19:52:37 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
+      <link>https://github.com/erfanzar/inferrex</link>
+      <guid isPermaLink="false">https://github.com/erfanzar/inferrex</guid>
+      <category>model</category>
+      <pubDate>Wed, 23 Dec 2026 13:43:24 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -22,11 +30,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
-      <link>https://github.com/erfanzar/inferrex</link>
-      <guid isPermaLink="false">https://github.com/erfanzar/inferrex</guid>
+      <title>The Grug Brained AI-Developer: An LLM Appendix (2025)</title>
+      <link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
+      <guid isPermaLink="false">https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</guid>
       <category>model</category>
-      <pubDate>Wed, 23 Dec 2026 13:43:24 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 14:59:14 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Ask HN: How to use left over tokens of LLM subscriptions</title>
+      <link>https://news.ycombinator.com/item?id=51053043</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51053043</guid>
+      <category>model</category>
+      <pubDate>Fri, 25 Dec 2026 19:42:37 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -62,19 +78,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>HTTP attack detection model – 70 MB, openweight</title>
-      <link>https://www.tryelliot.app/blog/introducing-alderson/</link>
-      <guid isPermaLink="false">https://www.tryelliot.app/blog/introducing-alderson/</guid>
-      <category>model</category>
-      <pubDate>Fri, 25 Dec 2026 08:51:17 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Hugging Face&#x27;s Local LLM Leaderboard</title>
       <link>https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard</link>
       <guid isPermaLink="false">https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard</guid>
       <category>model</category>
       <pubDate>Tue, 22 Dec 2026 21:33:48 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>HTTP attack detection model – 70 MB, openweight</title>
+      <link>https://www.tryelliot.app/blog/introducing-alderson/</link>
+      <guid isPermaLink="false">https://www.tryelliot.app/blog/introducing-alderson/</guid>
+      <category>model</category>
+      <pubDate>Fri, 25 Dec 2026 08:51:17 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -86,19 +102,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Askx – All your LLM subscription in a single Customizable AI Harness</title>
-      <link>https://news.ycombinator.com/item?id=51050148</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51050148</guid>
-      <category>model</category>
-      <pubDate>Fri, 25 Dec 2026 14:54:29 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Spontaneous Misalignment in Open-Weight Models</title>
-      <link>https://research.snyk.io/blog/spontaneous-misalignment-in-open-weight-models/</link>
-      <guid isPermaLink="false">https://research.snyk.io/blog/spontaneous-misalignment-in-open-weight-models/</guid>
-      <category>model</category>
-      <pubDate>Wed, 23 Dec 2026 13:52:26 +0000</pubDate>
+      <title>No prompt injection: bypassing Muse and Stripe payment guardrails</title>
+      <link>https://trusources.ai/blog/spoofed-water-utility-stripe</link>
+      <guid isPermaLink="false">https://trusources.ai/blog/spoofed-water-utility-stripe</guid>
+      <category>security</category>
+      <pubDate>Sun, 27 Dec 2026 17:25:05 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -126,35 +134,27 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Prompt Injection as a Distribution Channel</title>
-      <link>https://kosem.ai/blog/prompt-injection-as-a-distribution-channel</link>
-      <guid isPermaLink="false">https://kosem.ai/blog/prompt-injection-as-a-distribution-channel</guid>
-      <category>security</category>
-      <pubDate>Thu, 17 Dec 2026 18:07:36 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13731</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13731</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13731</guid>
+      <title>llama.cpp: b13735</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13735</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13735</guid>
       <category>harness</category>
-      <pubDate>Sun, 27 Dec 2026 12:30:24 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 18:07:07 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13730</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13730</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13730</guid>
+      <title>llama.cpp: b13734</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13734</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13734</guid>
       <category>harness</category>
-      <pubDate>Sun, 27 Dec 2026 11:33:35 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 17:45:11 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13729</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13729</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13729</guid>
+      <title>llama.cpp: b13733</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13733</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13733</guid>
       <category>harness</category>
-      <pubDate>Sun, 27 Dec 2026 06:18:44 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 15:01:05 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -198,20 +198,20 @@
       <source>hn</source>
     </item>
     <item>
-      <title>vLLM: v0.36.0rc2</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2</link>
-      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2</guid>
-      <category>harness</category>
-      <pubDate>Thu, 24 Dec 2026 09:14:36 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
       <title>Llamad – Web control plane for distributed llama.cpp (RPC-server) GPU clusters</title>
       <link>https://liquidcomputing.io/products/llamad/</link>
       <guid isPermaLink="false">https://liquidcomputing.io/products/llamad/</guid>
       <category>harness</category>
       <pubDate>Tue, 22 Dec 2026 19:52:54 +0000</pubDate>
       <source>hn</source>
+    </item>
+    <item>
+      <title>vLLM: v0.36.0rc2</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2</link>
+      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2</guid>
+      <category>harness</category>
+      <pubDate>Thu, 24 Dec 2026 09:14:36 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>ollama: v0.40.26-rc1</title>

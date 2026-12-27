@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T13:34:02.182827+00:00",
+  "generated_at": "2026-12-27T22:27:56.065151+00:00",
   "sections": {
     "model": [
       {
@@ -14,17 +14,6 @@
         }
       },
       {
-        "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-        "url": "https://github.com/italianconcerto/roguelm",
-        "source": "hn",
-        "score": 93,
-        "published": "2026-12-25T17:48:18Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
-        }
-      },
-      {
         "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
         "url": "https://github.com/erfanzar/inferrex",
         "source": "hn",
@@ -33,6 +22,39 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 290 points)"
+        }
+      },
+      {
+        "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+        "url": "https://github.com/italianconcerto/roguelm",
+        "source": "hn",
+        "score": 94,
+        "published": "2026-12-25T17:48:18Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
+        }
+      },
+      {
+        "title": "The Grug Brained AI-Developer: An LLM Appendix (2025)",
+        "url": "https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a",
+        "source": "hn",
+        "score": 76,
+        "published": "2026-12-25T14:59:14Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 76 points)"
+        }
+      },
+      {
+        "title": "Ask HN: How to use left over tokens of LLM subscriptions",
+        "url": "https://news.ycombinator.com/item?id=51053043",
+        "source": "hn",
+        "score": 48,
+        "published": "2026-12-25T19:42:37Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 48 points)"
         }
       },
       {
@@ -80,17 +102,6 @@
         }
       },
       {
-        "title": "HTTP attack detection model – 70 MB, openweight",
-        "url": "https://www.tryelliot.app/blog/introducing-alderson/",
-        "source": "hn",
-        "score": 4,
-        "published": "2026-12-25T08:51:17Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
-        }
-      },
-      {
         "title": "Hugging Face's Local LLM Leaderboard",
         "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
         "source": "hn",
@@ -99,6 +110,17 @@
         "truthiness": {
           "label": "yellow",
           "reason": "Sober framing, moderate corroboration (a Hacker News submission, 10 points)"
+        }
+      },
+      {
+        "title": "HTTP attack detection model – 70 MB, openweight",
+        "url": "https://www.tryelliot.app/blog/introducing-alderson/",
+        "source": "hn",
+        "score": 4,
+        "published": "2026-12-25T08:51:17Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
         }
       },
       {
@@ -111,31 +133,20 @@
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
-      },
+      }
+    ],
+    "security": [
       {
-        "title": "Askx – All your LLM subscription in a single Customizable AI Harness",
-        "url": "https://news.ycombinator.com/item?id=51050148",
+        "title": "No prompt injection: bypassing Muse and Stripe payment guardrails",
+        "url": "https://trusources.ai/blog/spoofed-water-utility-stripe",
         "source": "hn",
         "score": 1,
-        "published": "2026-12-25T14:54:29Z",
+        "published": "2026-12-27T17:25:05Z",
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
-      {
-        "title": "Spontaneous Misalignment in Open-Weight Models",
-        "url": "https://research.snyk.io/blog/spontaneous-misalignment-in-open-weight-models/",
-        "source": "hn",
-        "score": 3,
-        "published": "2026-12-23T13:52:26Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
-        }
-      }
-    ],
-    "security": [
       {
         "title": "Show HN: Argus Guard 4B – open guard model for prompt injection and jailbreaks",
         "url": "https://github.com/Jalendar10/argus-guard",
@@ -168,48 +179,37 @@
           "label": "yellow",
           "reason": "Sober framing, moderate corroboration (a Hacker News submission, 7 points)"
         }
-      },
-      {
-        "title": "Prompt Injection as a Distribution Channel",
-        "url": "https://kosem.ai/blog/prompt-injection-as-a-distribution-channel",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-17T18:07:36Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
       }
     ],
     "harness": [
       {
-        "title": "llama.cpp: b13731",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13731",
+        "title": "llama.cpp: b13735",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13735",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-27T12:30:24+00:00",
+        "published": "2026-12-27T18:07:07+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13730",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13730",
+        "title": "llama.cpp: b13734",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13734",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-27T11:33:35+00:00",
+        "published": "2026-12-27T17:45:11+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13729",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13729",
+        "title": "llama.cpp: b13733",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13733",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-27T06:18:44+00:00",
+        "published": "2026-12-27T15:01:05+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -271,17 +271,6 @@
         }
       },
       {
-        "title": "vLLM: v0.36.0rc2",
-        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-24T09:14:36+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "Llamad – Web control plane for distributed llama.cpp (RPC-server) GPU clusters",
         "url": "https://liquidcomputing.io/products/llamad/",
         "source": "hn",
@@ -290,6 +279,17 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "vLLM: v0.36.0rc2",
+        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-24T09:14:36+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
