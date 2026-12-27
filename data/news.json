@@ -1,18 +1,7 @@
 {
-  "generated_at": "2026-12-26T22:02:03.917701+00:00",
+  "generated_at": "2026-12-27T05:57:22.857810+00:00",
   "sections": {
     "model": [
-      {
-        "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
-        "url": "https://github.com/italianconcerto/roguelm",
-        "source": "hn",
-        "score": 91,
-        "published": "2026-12-25T17:48:18Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
-        }
-      },
       {
         "title": "Upload your agent logs to accelerate open-source LLM research",
         "url": "https://commontraces.org/",
@@ -25,10 +14,21 @@
         }
       },
       {
+        "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+        "url": "https://github.com/italianconcerto/roguelm",
+        "source": "hn",
+        "score": 92,
+        "published": "2026-12-25T17:48:18Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
+        }
+      },
+      {
         "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
         "url": "https://github.com/erfanzar/inferrex",
         "source": "hn",
-        "score": 337,
+        "score": 338,
         "published": "2026-12-23T13:43:24Z",
         "truthiness": {
           "label": "green",
@@ -47,17 +47,6 @@
         }
       },
       {
-        "title": "Can-I-Run-This-LLM: Physics-based local LLM VRAM and bandwidth matrix",
-        "url": "https://github.com/Jybzer/can-i-run-llm",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-26T13:32:33Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
         "title": "We backdoored an open-weight model in a day",
         "url": "https://quesma.com/blog/backdooring-open-weight-models/",
         "source": "hn",
@@ -66,6 +55,17 @@
         "truthiness": {
           "label": "yellow",
           "reason": "Sober framing, moderate corroboration (a Hacker News submission, 10 points)"
+        }
+      },
+      {
+        "title": "Can-I-Run-This-LLM: Physics-based local LLM VRAM and bandwidth matrix",
+        "url": "https://github.com/Jybzer/can-i-run-llm",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-26T13:32:33Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
       {
@@ -91,17 +91,6 @@
         }
       },
       {
-        "title": "Veda 0.2.0 Runs Local LLM, TTS, and STT",
-        "url": "https://github.com/vahmoh/Veda",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-25T15:40:11Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
         "title": "Hugging Face's Local LLM Leaderboard",
         "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
         "source": "hn",
@@ -110,6 +99,17 @@
         "truthiness": {
           "label": "yellow",
           "reason": "Sober framing, moderate corroboration (a Hacker News submission, 10 points)"
+        }
+      },
+      {
+        "title": "Veda 0.2.0 Runs Local LLM, TTS, and STT",
+        "url": "https://github.com/vahmoh/Veda",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-25T15:40:11Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -124,14 +124,14 @@
         }
       },
       {
-        "title": "Safe AI bill would make frontier open weight models infeasible [pdf]",
-        "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+        "title": "Spontaneous Misalignment in Open-Weight Models",
+        "url": "https://research.snyk.io/blog/spontaneous-misalignment-in-open-weight-models/",
         "source": "hn",
-        "score": 43,
-        "published": "2026-12-17T02:59:38Z",
+        "score": 3,
+        "published": "2026-12-23T13:52:26Z",
         "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 43 points)"
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
         }
       }
     ],
@@ -140,7 +140,7 @@
         "title": "Show HN: Argus Guard 4B – open guard model for prompt injection and jailbreaks",
         "url": "https://github.com/Jalendar10/argus-guard",
         "source": "hn",
-        "score": 2,
+        "score": 3,
         "published": "2026-12-26T19:53:25Z",
         "truthiness": {
           "label": "red",
@@ -183,33 +183,33 @@
     ],
     "harness": [
       {
-        "title": "llama.cpp: b13723",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13723",
+        "title": "llama.cpp: b13729",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13729",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-26T18:55:49+00:00",
+        "published": "2026-12-27T05:30:21+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13722",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13722",
+        "title": "llama.cpp: b13728",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13728",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-26T17:32:42+00:00",
+        "published": "2026-12-27T04:21:38+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13721",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13721",
+        "title": "llama.cpp: b13727",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13727",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-26T10:05:56+00:00",
+        "published": "2026-12-27T03:41:37+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -282,17 +282,6 @@
         }
       },
       {
-        "title": "ollama: v0.40.26-rc1",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-24T04:00:55+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "Llamad – Web control plane for distributed llama.cpp (RPC-server) GPU clusters",
         "url": "https://liquidcomputing.io/products/llamad/",
         "source": "hn",
@@ -301,6 +290,17 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "ollama: v0.40.26-rc1",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc1",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-24T04:00:55+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
