@@ -4,7 +4,7 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Sun, 27 Dec 2026 05:57:22 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:34:02 +0000</lastBuildDate>
     <item>
       <title>Upload your agent logs to accelerate open-source LLM research</title>
       <link>https://commontraces.org/</link>
@@ -134,27 +134,27 @@
       <source>hn</source>
     </item>
     <item>
+      <title>llama.cpp: b13731</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13731</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13731</guid>
+      <category>harness</category>
+      <pubDate>Sun, 27 Dec 2026 12:30:24 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13730</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13730</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13730</guid>
+      <category>harness</category>
+      <pubDate>Sun, 27 Dec 2026 11:33:35 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
       <title>llama.cpp: b13729</title>
       <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13729</link>
       <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13729</guid>
       <category>harness</category>
-      <pubDate>Sun, 27 Dec 2026 05:30:21 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13728</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13728</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13728</guid>
-      <category>harness</category>
-      <pubDate>Sun, 27 Dec 2026 04:21:38 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13727</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13727</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13727</guid>
-      <category>harness</category>
-      <pubDate>Sun, 27 Dec 2026 03:41:37 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 06:18:44 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -190,20 +190,20 @@
       <source>hn</source>
     </item>
     <item>
-      <title>vLLM: v0.36.0rc2</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2</link>
-      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2</guid>
-      <category>harness</category>
-      <pubDate>Thu, 24 Dec 2026 09:14:36 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
       <title>Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM</title>
       <link>https://github.com/theogravity/white-whale</link>
       <guid isPermaLink="false">https://github.com/theogravity/white-whale</guid>
       <category>harness</category>
       <pubDate>Mon, 21 Dec 2026 21:33:10 +0000</pubDate>
       <source>hn</source>
+    </item>
+    <item>
+      <title>vLLM: v0.36.0rc2</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2</link>
+      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2</guid>
+      <category>harness</category>
+      <pubDate>Thu, 24 Dec 2026 09:14:36 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>Llamad – Web control plane for distributed llama.cpp (RPC-server) GPU clusters</title>
