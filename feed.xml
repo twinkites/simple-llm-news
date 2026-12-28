@@ -4,21 +4,13 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 06:53:09 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 22:39:33 +0000</lastBuildDate>
     <item>
-      <title>Ask HN: What does your local LLM setup look like?</title>
-      <link>https://news.ycombinator.com/item?id=51081027</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51081027</guid>
+      <title>Show HN: Stem Fission, a new music source separation model</title>
+      <link>https://github.com/facebookresearch/stem-fission</link>
+      <guid isPermaLink="false">https://github.com/facebookresearch/stem-fission</guid>
       <category>model</category>
-      <pubDate>Mon, 28 Dec 2026 02:54:36 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: Sloppy vibez: iOS local model and agent in iSH sandbox</title>
-      <link>https://github.com/alex0com/AgentiSH</link>
-      <guid isPermaLink="false">https://github.com/alex0com/AgentiSH</guid>
-      <category>model</category>
-      <pubDate>Mon, 28 Dec 2026 03:56:10 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 21:28:47 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -30,11 +22,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>VeXov – Zero-login chip-to-130kW-rack, photonics, and local LLM sizer</title>
-      <link>https://www.vexov.app/</link>
-      <guid isPermaLink="false">https://www.vexov.app/</guid>
+      <title>Which Attention Mechanisms Do Open-Weight LLMs Use in 2026?</title>
+      <link>https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html</link>
+      <guid isPermaLink="false">https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html</guid>
       <category>model</category>
-      <pubDate>Mon, 28 Dec 2026 02:19:09 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 15:17:02 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -43,6 +35,14 @@
       <guid isPermaLink="false">https://github.com/erfanzar/inferrex</guid>
       <category>model</category>
       <pubDate>Wed, 23 Dec 2026 13:43:24 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Ask HN: What does your local LLM setup look like?</title>
+      <link>https://news.ycombinator.com/item?id=51081027</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51081027</guid>
+      <category>model</category>
+      <pubDate>Mon, 28 Dec 2026 02:54:36 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -62,6 +62,14 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)</title>
+      <link>https://github.com/thom-heinrich/piratecontextprotocol</link>
+      <guid isPermaLink="false">https://github.com/thom-heinrich/piratecontextprotocol</guid>
+      <category>model</category>
+      <pubDate>Tue, 22 Dec 2026 20:11:22 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>Ask HN: How to use left over tokens of LLM subscriptions</title>
       <link>https://news.ycombinator.com/item?id=51053043</link>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=51053043</guid>
@@ -70,11 +78,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)</title>
-      <link>https://github.com/thom-heinrich/piratecontextprotocol</link>
-      <guid isPermaLink="false">https://github.com/thom-heinrich/piratecontextprotocol</guid>
+      <title>VeXov – Zero-login chip-to-130kW-rack, photonics, and local LLM sizer</title>
+      <link>https://www.vexov.app/</link>
+      <guid isPermaLink="false">https://www.vexov.app/</guid>
       <category>model</category>
-      <pubDate>Tue, 22 Dec 2026 20:11:22 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 02:19:09 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Show HN: Sloppy vibez: iOS local model and agent in iSH sandbox</title>
+      <link>https://github.com/alex0com/AgentiSH</link>
+      <guid isPermaLink="false">https://github.com/alex0com/AgentiSH</guid>
+      <category>model</category>
+      <pubDate>Mon, 28 Dec 2026 03:56:10 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -86,35 +102,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Hugging Face&#x27;s Local LLM Leaderboard</title>
-      <link>https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard</link>
-      <guid isPermaLink="false">https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard</guid>
-      <category>model</category>
-      <pubDate>Tue, 22 Dec 2026 21:33:48 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: Local RAG – A self-hosted RSS reader with local LLM and MCP support</title>
-      <link>https://github.com/jillesvangurp/local-rag</link>
-      <guid isPermaLink="false">https://github.com/jillesvangurp/local-rag</guid>
-      <category>model</category>
-      <pubDate>Fri, 25 Dec 2026 12:26:51 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>No prompt injection: bypassing Muse and Stripe payment guardrails</title>
       <link>https://trusources.ai/blog/spoofed-water-utility-stripe</link>
       <guid isPermaLink="false">https://trusources.ai/blog/spoofed-water-utility-stripe</guid>
       <category>security</category>
       <pubDate>Sun, 27 Dec 2026 17:25:05 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: Argus Guard 4B – open guard model for prompt injection and jailbreaks</title>
-      <link>https://github.com/Jalendar10/argus-guard</link>
-      <guid isPermaLink="false">https://github.com/Jalendar10/argus-guard</guid>
-      <category>security</category>
-      <pubDate>Sat, 26 Dec 2026 19:53:25 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -126,19 +118,35 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13743</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13743</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13743</guid>
+      <title>Show HN: Argus Guard 4B – open guard model for prompt injection and jailbreaks</title>
+      <link>https://github.com/Jalendar10/argus-guard</link>
+      <guid isPermaLink="false">https://github.com/Jalendar10/argus-guard</guid>
+      <category>security</category>
+      <pubDate>Sat, 26 Dec 2026 19:53:25 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13773</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13773</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13773</guid>
       <category>harness</category>
-      <pubDate>Mon, 28 Dec 2026 06:38:25 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 22:37:44 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13742</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13742</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13742</guid>
+      <title>llama.cpp: b13762</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13762</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13762</guid>
       <category>harness</category>
-      <pubDate>Mon, 28 Dec 2026 05:39:01 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 22:06:19 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13774: hexagon: support permuted src0/dst in binary ops (#35758)</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13774</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13774</guid>
+      <category>harness</category>
+      <pubDate>Mon, 28 Dec 2026 22:00:13 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -148,14 +156,6 @@
       <category>harness</category>
       <pubDate>Mon, 28 Dec 2026 01:15:40 +0000</pubDate>
       <source>hn</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13741</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13741</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13741</guid>
-      <category>harness</category>
-      <pubDate>Mon, 28 Dec 2026 03:29:47 +0000</pubDate>
-      <source>rss</source>
     </item>
     <item>
       <title>Universal Llama.cpp Model Loader</title>
@@ -182,20 +182,20 @@
       <source>hn</source>
     </item>
     <item>
-      <title>ollama: v0.40.26</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.26</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.26</guid>
-      <category>harness</category>
-      <pubDate>Fri, 25 Dec 2026 00:38:52 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
       <title>Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM</title>
       <link>https://github.com/theogravity/white-whale</link>
       <guid isPermaLink="false">https://github.com/theogravity/white-whale</guid>
       <category>harness</category>
       <pubDate>Mon, 21 Dec 2026 21:33:10 +0000</pubDate>
       <source>hn</source>
+    </item>
+    <item>
+      <title>ollama: v0.40.26</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.40.26</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.26</guid>
+      <category>harness</category>
+      <pubDate>Fri, 25 Dec 2026 00:38:52 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>Llamad – Web control plane for distributed llama.cpp (RPC-server) GPU clusters</title>
