@@ -1,16 +1,49 @@
 {
-  "generated_at": "2026-12-27T22:27:56.065151+00:00",
+  "generated_at": "2026-12-28T06:53:09.385370+00:00",
   "sections": {
     "model": [
+      {
+        "title": "Ask HN: What does your local LLM setup look like?",
+        "url": "https://news.ycombinator.com/item?id=51081027",
+        "source": "hn",
+        "score": 8,
+        "published": "2026-12-28T02:54:36Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 8 points)"
+        }
+      },
+      {
+        "title": "Show HN: Sloppy vibez: iOS local model and agent in iSH sandbox",
+        "url": "https://github.com/alex0com/AgentiSH",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-28T03:56:10Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
       {
         "title": "Upload your agent logs to accelerate open-source LLM research",
         "url": "https://commontraces.org/",
         "source": "hn",
-        "score": 946,
+        "score": 947,
         "published": "2026-12-21T19:52:37Z",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 362 points)"
+        }
+      },
+      {
+        "title": "VeXov – Zero-login chip-to-130kW-rack, photonics, and local LLM sizer",
+        "url": "https://www.vexov.app/",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-28T02:19:09Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -28,7 +61,7 @@
         "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
         "url": "https://github.com/italianconcerto/roguelm",
         "source": "hn",
-        "score": 94,
+        "score": 97,
         "published": "2026-12-25T17:48:18Z",
         "truthiness": {
           "label": "red",
@@ -50,7 +83,7 @@
         "title": "Ask HN: How to use left over tokens of LLM subscriptions",
         "url": "https://news.ycombinator.com/item?id=51053043",
         "source": "hn",
-        "score": 48,
+        "score": 51,
         "published": "2026-12-25T19:42:37Z",
         "truthiness": {
           "label": "green",
@@ -80,28 +113,6 @@
         }
       },
       {
-        "title": "Can-I-Run-This-LLM: Physics-based local LLM VRAM and bandwidth matrix",
-        "url": "https://github.com/Jybzer/can-i-run-llm",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-26T13:32:33Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
-        "title": "Show HN: Local RAG – A self-hosted RSS reader with local LLM and MCP support",
-        "url": "https://github.com/jillesvangurp/local-rag",
-        "source": "hn",
-        "score": 4,
-        "published": "2026-12-25T12:26:51Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
-        }
-      },
-      {
         "title": "Hugging Face's Local LLM Leaderboard",
         "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
         "source": "hn",
@@ -113,25 +124,14 @@
         }
       },
       {
-        "title": "HTTP attack detection model – 70 MB, openweight",
-        "url": "https://www.tryelliot.app/blog/introducing-alderson/",
+        "title": "Show HN: Local RAG – A self-hosted RSS reader with local LLM and MCP support",
+        "url": "https://github.com/jillesvangurp/local-rag",
         "source": "hn",
         "score": 4,
-        "published": "2026-12-25T08:51:17Z",
+        "published": "2026-12-25T12:26:51Z",
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
-        }
-      },
-      {
-        "title": "Veda 0.2.0 Runs Local LLM, TTS, and STT",
-        "url": "https://github.com/vahmoh/Veda",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-25T15:40:11Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       }
     ],
@@ -168,48 +168,48 @@
           "label": "yellow",
           "reason": "Sober framing, moderate corroboration (a Hacker News submission, 11 points)"
         }
-      },
-      {
-        "title": "0prompt – Automated red-teaming, prompt injection, for LLM endpoints",
-        "url": "https://github.com/12123124/0prompt",
-        "source": "hn",
-        "score": 15,
-        "published": "2026-12-18T00:26:19Z",
-        "truthiness": {
-          "label": "yellow",
-          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 7 points)"
-        }
       }
     ],
     "harness": [
       {
-        "title": "llama.cpp: b13735",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13735",
+        "title": "llama.cpp: b13743",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13743",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-27T18:07:07+00:00",
+        "published": "2026-12-28T06:38:25+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13734",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13734",
+        "title": "llama.cpp: b13742",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13742",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-27T17:45:11+00:00",
+        "published": "2026-12-28T05:39:01+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
-        "title": "llama.cpp: b13733",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13733",
+        "title": "Show HN: Study1Central – Offline-first study workspace (BYOK AI or Ollama)",
+        "url": "https://study1central.pages.dev/",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-12-28T01:15:40Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13741",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13741",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-27T15:01:05+00:00",
+        "published": "2026-12-28T03:29:47+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -238,17 +238,6 @@
         }
       },
       {
-        "title": "ollama: v0.40.26",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-25T00:38:52+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
         "title": "Show HN: ROCm and TheRock GFX Compatibility Tracker (PyTorch, vLLM, Ollama)",
         "url": "https://rocm-matrix.veribulletin.com/",
         "source": "hn",
@@ -257,6 +246,17 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "ollama: v0.40.26",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-25T00:38:52+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
@@ -298,17 +298,6 @@
         "source": "rss",
         "score": 0,
         "published": "2026-12-24T04:00:55+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "ollama: v0.40.26-rc0",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.40.26-rc0",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-24T01:23:21+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
