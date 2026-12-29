@@ -4,13 +4,13 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 07:21:17 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 20:09:01 +0000</lastBuildDate>
     <item>
-      <title>Show HN: Stem Fission, a new music source separation model</title>
-      <link>https://github.com/facebookresearch/stem-fission</link>
-      <guid isPermaLink="false">https://github.com/facebookresearch/stem-fission</guid>
+      <title>Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model</title>
+      <link>https://kantiai.com/</link>
+      <guid isPermaLink="false">https://kantiai.com/</guid>
       <category>model</category>
-      <pubDate>Mon, 28 Dec 2026 21:28:47 +0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 14:34:56 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -30,19 +30,19 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Show HN: DrawerLLM – Always-on local OpenAI-compatible LLM server for Android</title>
+      <link>https://yazlabs.com/case-studies/drawerllm/</link>
+      <guid isPermaLink="false">https://yazlabs.com/case-studies/drawerllm/</guid>
+      <category>model</category>
+      <pubDate>Tue, 29 Dec 2026 10:54:50 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>Show HN: Rogue – Edit open-weight language models without using a refusal vector</title>
       <link>https://github.com/italianconcerto/roguelm</link>
       <guid isPermaLink="false">https://github.com/italianconcerto/roguelm</guid>
       <category>model</category>
       <pubDate>Fri, 25 Dec 2026 17:48:18 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>The Grug Brained AI-Developer: An LLM Appendix (2025)</title>
-      <link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
-      <guid isPermaLink="false">https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</guid>
-      <category>model</category>
-      <pubDate>Fri, 25 Dec 2026 14:59:14 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -54,14 +54,6 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Which Attention Mechanisms Do Open-Weight LLMs Use in 2026?</title>
-      <link>https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html</link>
-      <guid isPermaLink="false">https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html</guid>
-      <category>model</category>
-      <pubDate>Mon, 28 Dec 2026 15:17:02 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Ask HN: What does your local LLM setup look like?</title>
       <link>https://news.ycombinator.com/item?id=51081027</link>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=51081027</guid>
@@ -70,11 +62,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Ask HN: How to use left over tokens of LLM subscriptions</title>
-      <link>https://news.ycombinator.com/item?id=51053043</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51053043</guid>
+      <title>Which Attention Mechanisms Do Open-Weight LLMs Use in 2026?</title>
+      <link>https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html</link>
+      <guid isPermaLink="false">https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html</guid>
       <category>model</category>
-      <pubDate>Fri, 25 Dec 2026 19:42:37 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 15:17:02 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>We backdoored an open-weight model in a day</title>
+      <link>https://quesma.com/blog/backdooring-open-weight-models/</link>
+      <guid isPermaLink="false">https://quesma.com/blog/backdooring-open-weight-models/</guid>
+      <category>model</category>
+      <pubDate>Fri, 25 Dec 2026 14:48:07 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -94,11 +94,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>We backdoored an open-weight model in a day</title>
-      <link>https://quesma.com/blog/backdooring-open-weight-models/</link>
-      <guid isPermaLink="false">https://quesma.com/blog/backdooring-open-weight-models/</guid>
+      <title>Hugging Face&#x27;s Local LLM Leaderboard</title>
+      <link>https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard</link>
+      <guid isPermaLink="false">https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard</guid>
       <category>model</category>
-      <pubDate>Fri, 25 Dec 2026 14:48:07 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 21:33:48 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -110,6 +110,14 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Show HN: Argus Guard 4B – open guard model for prompt injection and jailbreaks</title>
+      <link>https://github.com/Jalendar10/argus-guard</link>
+      <guid isPermaLink="false">https://github.com/Jalendar10/argus-guard</guid>
+      <category>security</category>
+      <pubDate>Sat, 26 Dec 2026 19:53:25 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>No prompt injection: bypassing Muse and Stripe payment guardrails</title>
       <link>https://trusources.ai/blog/spoofed-water-utility-stripe</link>
       <guid isPermaLink="false">https://trusources.ai/blog/spoofed-water-utility-stripe</guid>
@@ -118,11 +126,43 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: Argus Guard 4B – open guard model for prompt injection and jailbreaks</title>
-      <link>https://github.com/Jalendar10/argus-guard</link>
-      <guid isPermaLink="false">https://github.com/Jalendar10/argus-guard</guid>
-      <category>security</category>
-      <pubDate>Sat, 26 Dec 2026 19:53:25 +0000</pubDate>
+      <title>llama.cpp: b13806</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13806</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13806</guid>
+      <category>harness</category>
+      <pubDate>Tue, 29 Dec 2026 17:49:15 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>Stop LLM overthinking via log-odds early exit (1.74x vLLM speedup)</title>
+      <link>https://github.com/Thoybur-Rohman/llm-overthinking</link>
+      <guid isPermaLink="false">https://github.com/Thoybur-Rohman/llm-overthinking</guid>
+      <category>harness</category>
+      <pubDate>Tue, 29 Dec 2026 15:39:08 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13805</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13805</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13805</guid>
+      <category>harness</category>
+      <pubDate>Tue, 29 Dec 2026 17:00:04 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13804</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13804</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13804</guid>
+      <category>harness</category>
+      <pubDate>Tue, 29 Dec 2026 16:38:57 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>Pendulum: Training-free personality tuning for local GGUF models</title>
+      <link>https://github.com/Extraltodeus/PENDULUM</link>
+      <guid isPermaLink="false">https://github.com/Extraltodeus/PENDULUM</guid>
+      <category>harness</category>
+      <pubDate>Tue, 29 Dec 2026 10:18:35 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -132,30 +172,6 @@
       <category>harness</category>
       <pubDate>Tue, 29 Dec 2026 05:52:20 +0000</pubDate>
       <source>hn</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13793</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13793</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13793</guid>
-      <category>harness</category>
-      <pubDate>Tue, 29 Dec 2026 07:05:21 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13792</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13792</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13792</guid>
-      <category>harness</category>
-      <pubDate>Tue, 29 Dec 2026 00:17:38 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13791</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13791</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13791</guid>
-      <category>harness</category>
-      <pubDate>Tue, 29 Dec 2026 00:01:10 +0000</pubDate>
-      <source>rss</source>
     </item>
     <item>
       <title>Show HN: Study1Central – Offline-first study workspace (BYOK AI or Ollama)</title>
@@ -182,14 +198,6 @@
       <source>hn</source>
     </item>
     <item>
-      <title>vLLM: v0.36.0</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0</link>
-      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.36.0</guid>
-      <category>harness</category>
-      <pubDate>Fri, 25 Dec 2026 10:21:27 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
       <title>Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM</title>
       <link>https://github.com/theogravity/white-whale</link>
       <guid isPermaLink="false">https://github.com/theogravity/white-whale</guid>
@@ -198,11 +206,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>ollama: v0.40.26</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.40.26</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.40.26</guid>
+      <title>vLLM: v0.36.0</title>
+      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0</link>
+      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.36.0</guid>
       <category>harness</category>
-      <pubDate>Fri, 25 Dec 2026 00:38:52 +0000</pubDate>
+      <pubDate>Fri, 25 Dec 2026 10:21:27 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -212,14 +220,6 @@
       <category>harness</category>
       <pubDate>Tue, 22 Dec 2026 19:52:54 +0000</pubDate>
       <source>hn</source>
-    </item>
-    <item>
-      <title>vLLM: v0.36.0rc2</title>
-      <link>https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2</link>
-      <guid isPermaLink="false">https://github.com/vllm-project/vllm/releases/tag/v0.36.0rc2</guid>
-      <category>harness</category>
-      <pubDate>Thu, 24 Dec 2026 09:14:36 +0000</pubDate>
-      <source>rss</source>
     </item>
   </channel>
 </rss>
