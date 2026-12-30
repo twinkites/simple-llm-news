@@ -4,7 +4,15 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Wed, 30 Dec 2026 06:46:31 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 19:45:03 +0000</lastBuildDate>
+    <item>
+      <title>NearGPU: Open-weights models for OpenCode, Pi, fx on your local/remote GPUs</title>
+      <link>https://neargpu.com/</link>
+      <guid isPermaLink="false">https://neargpu.com/</guid>
+      <category>model</category>
+      <pubDate>Wed, 30 Dec 2026 18:51:41 +0000</pubDate>
+      <source>hn</source>
+    </item>
     <item>
       <title>Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model</title>
       <link>https://kantiai.com/</link>
@@ -14,19 +22,19 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Show HN: Openloss – Benchmarking 172 open-weight base LLMs by compression</title>
+      <link>https://openloss.com/</link>
+      <guid isPermaLink="false">https://openloss.com/</guid>
+      <category>model</category>
+      <pubDate>Wed, 30 Dec 2026 16:05:09 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>NVIDIA open weight model Nemotron 4 reported to beat Claude Fable 5.2</title>
       <link>https://twitter.com/QadmiriOmar/status/2137953039151755546</link>
       <guid isPermaLink="false">https://twitter.com/QadmiriOmar/status/2137953039151755546</guid>
       <category>model</category>
       <pubDate>Tue, 29 Dec 2026 21:48:17 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: Stem Fission, a new music source separation model</title>
-      <link>https://github.com/facebookresearch/stem-fission</link>
-      <guid isPermaLink="false">https://github.com/facebookresearch/stem-fission</guid>
-      <category>model</category>
-      <pubDate>Mon, 28 Dec 2026 21:28:47 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -54,22 +62,6 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)</title>
-      <link>https://github.com/thom-heinrich/piratecontextprotocol</link>
-      <guid isPermaLink="false">https://github.com/thom-heinrich/piratecontextprotocol</guid>
-      <category>model</category>
-      <pubDate>Tue, 22 Dec 2026 20:11:22 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: DrawerLLM – Always-on local OpenAI-compatible LLM server for Android</title>
-      <link>https://yazlabs.com/case-studies/drawerllm/</link>
-      <guid isPermaLink="false">https://yazlabs.com/case-studies/drawerllm/</guid>
-      <category>model</category>
-      <pubDate>Tue, 29 Dec 2026 10:54:50 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Ask HN: What does your local LLM setup look like?</title>
       <link>https://news.ycombinator.com/item?id=51081027</link>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=51081027</guid>
@@ -78,11 +70,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Which Attention Mechanisms Do Open-Weight LLMs Use in 2026?</title>
-      <link>https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html</link>
-      <guid isPermaLink="false">https://sebastianraschka.com/blog/2026/attention-in-open-weight-llms.html</guid>
+      <title>Show HN: DrawerLLM – Always-on local OpenAI-compatible LLM server for Android</title>
+      <link>https://yazlabs.com/case-studies/drawerllm/</link>
+      <guid isPermaLink="false">https://yazlabs.com/case-studies/drawerllm/</guid>
       <category>model</category>
-      <pubDate>Mon, 28 Dec 2026 15:17:02 +0000</pubDate>
+      <pubDate>Tue, 29 Dec 2026 10:54:50 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -99,6 +91,22 @@
       <guid isPermaLink="false">https://www.vexov.app/</guid>
       <category>model</category>
       <pubDate>Mon, 28 Dec 2026 02:19:09 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Hugging Face&#x27;s Local LLM Leaderboard</title>
+      <link>https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard</link>
+      <guid isPermaLink="false">https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard</guid>
+      <category>model</category>
+      <pubDate>Tue, 22 Dec 2026 21:33:48 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Prompt Injection Is (Sort of) a Policy Problem</title>
+      <link>https://ianbarber.blog/2026/12/30/prompt-injection-is-sort-of-a-policy-problem/</link>
+      <guid isPermaLink="false">https://ianbarber.blog/2026/12/30/prompt-injection-is-sort-of-a-policy-problem/</guid>
+      <category>security</category>
+      <pubDate>Wed, 30 Dec 2026 17:26:22 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -126,44 +134,44 @@
       <source>hn</source>
     </item>
     <item>
-      <title>ollama: v0.41.0-rc1</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1</guid>
+      <title>Compress Any LLM 3x in One Click, Near-Lossless, vLLM Successor</title>
+      <link>https://github.com/NeuraCryption/SPECTRA_NEURACRYPTION</link>
+      <guid isPermaLink="false">https://github.com/NeuraCryption/SPECTRA_NEURACRYPTION</guid>
       <category>harness</category>
-      <pubDate>Wed, 30 Dec 2026 01:05:36 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 18:11:07 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13842: server : wake the yield worker only when a task is queued (#36248)</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13842</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13842</guid>
+      <category>harness</category>
+      <pubDate>Wed, 30 Dec 2026 19:18:00 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13810</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13810</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13810</guid>
+      <title>llama.cpp: b13840</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13840</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13840</guid>
       <category>harness</category>
-      <pubDate>Tue, 29 Dec 2026 23:56:31 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 19:17:28 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13809</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13809</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13809</guid>
+      <title>llama.cpp: b13841: speculative : add native DFly2 drafting for HY4 Flash (#35929)</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13841</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13841</guid>
       <category>harness</category>
-      <pubDate>Tue, 29 Dec 2026 23:53:48 +0000</pubDate>
+      <pubDate>Wed, 30 Dec 2026 19:11:11 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>ollama: v0.41.0-rc0</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0</guid>
+      <title>Show HN: Oragon – Like Ollama, but for production and many requests at once</title>
+      <link>https://github.com/OragonLabs/oragon-sdk</link>
+      <guid isPermaLink="false">https://github.com/OragonLabs/oragon-sdk</guid>
       <category>harness</category>
-      <pubDate>Tue, 29 Dec 2026 23:45:53 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13808</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13808</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13808</guid>
-      <category>harness</category>
-      <pubDate>Tue, 29 Dec 2026 22:40:18 +0000</pubDate>
-      <source>rss</source>
+      <pubDate>Wed, 30 Dec 2026 14:16:45 +0000</pubDate>
+      <source>hn</source>
     </item>
     <item>
       <title>Stop LLM overthinking via log-odds early exit (1.74x vLLM speedup)</title>
@@ -174,12 +182,28 @@
       <source>hn</source>
     </item>
     <item>
+      <title>ollama: v0.41.0-rc1</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1</guid>
+      <category>harness</category>
+      <pubDate>Wed, 30 Dec 2026 01:05:36 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
       <title>Can Your Laptop Replace ChatGPT? Ollama&#x27;s Co-Founder Explains</title>
       <link>https://www.youtube.com/watch?v=34rtpELmUQw</link>
       <guid isPermaLink="false">https://www.youtube.com/watch?v=34rtpELmUQw</guid>
       <category>harness</category>
       <pubDate>Tue, 29 Dec 2026 05:52:20 +0000</pubDate>
       <source>hn</source>
+    </item>
+    <item>
+      <title>ollama: v0.41.0-rc0</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0</guid>
+      <category>harness</category>
+      <pubDate>Tue, 29 Dec 2026 23:45:53 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>Pendulum: Training-free personality tuning for local GGUF models</title>
@@ -203,22 +227,6 @@
       <guid isPermaLink="false">https://github.com/CosmicLaca/local_llama</guid>
       <category>harness</category>
       <pubDate>Thu, 24 Dec 2026 16:24:26 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM</title>
-      <link>https://github.com/theogravity/white-whale</link>
-      <guid isPermaLink="false">https://github.com/theogravity/white-whale</guid>
-      <category>harness</category>
-      <pubDate>Mon, 21 Dec 2026 21:33:10 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: ROCm and TheRock GFX Compatibility Tracker (PyTorch, vLLM, Ollama)</title>
-      <link>https://rocm-matrix.veribulletin.com/</link>
-      <guid isPermaLink="false">https://rocm-matrix.veribulletin.com/</guid>
-      <category>harness</category>
-      <pubDate>Wed, 23 Dec 2026 13:51:31 +0000</pubDate>
       <source>hn</source>
     </item>
   </channel>
