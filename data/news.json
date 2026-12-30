@@ -1,16 +1,38 @@
 {
-  "generated_at": "2026-12-29T20:09:01.984414+00:00",
+  "generated_at": "2026-12-30T06:46:31.079899+00:00",
   "sections": {
     "model": [
       {
         "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
         "url": "https://kantiai.com/",
         "source": "hn",
-        "score": 181,
+        "score": 217,
         "published": "2026-12-29T14:34:56Z",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 181 points)"
+        }
+      },
+      {
+        "title": "NVIDIA open weight model Nemotron 4 reported to beat Claude Fable 5.2",
+        "url": "https://twitter.com/QadmiriOmar/status/2137953039151755546",
+        "source": "hn",
+        "score": 26,
+        "published": "2026-12-29T21:48:17Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 26 points)"
+        }
+      },
+      {
+        "title": "Show HN: Stem Fission, a new music source separation model",
+        "url": "https://github.com/facebookresearch/stem-fission",
+        "source": "hn",
+        "score": 155,
+        "published": "2026-12-28T21:28:47Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 155 points)"
         }
       },
       {
@@ -36,17 +58,6 @@
         }
       },
       {
-        "title": "Show HN: DrawerLLM – Always-on local OpenAI-compatible LLM server for Android",
-        "url": "https://yazlabs.com/case-studies/drawerllm/",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-29T10:54:50Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
         "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
         "url": "https://github.com/italianconcerto/roguelm",
         "source": "hn",
@@ -66,6 +77,17 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 197 points)"
+        }
+      },
+      {
+        "title": "Show HN: DrawerLLM – Always-on local OpenAI-compatible LLM server for Android",
+        "url": "https://yazlabs.com/case-studies/drawerllm/",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-29T10:54:50Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
       {
@@ -111,28 +133,6 @@
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
-      },
-      {
-        "title": "Show HN: Sloppy vibez: iOS local model and agent in iSH sandbox",
-        "url": "https://github.com/alex0com/AgentiSH",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-28T03:56:10Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
-        "title": "Hugging Face's Local LLM Leaderboard",
-        "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
-        "source": "hn",
-        "score": 17,
-        "published": "2026-12-22T21:33:48Z",
-        "truthiness": {
-          "label": "yellow",
-          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 17 points)"
-        }
       }
     ],
     "security": [
@@ -172,11 +172,55 @@
     ],
     "harness": [
       {
-        "title": "llama.cpp: b13806",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13806",
+        "title": "ollama: v0.41.0-rc1",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1",
         "source": "rss",
         "score": 0,
-        "published": "2026-12-29T17:49:15+00:00",
+        "published": "2026-12-30T01:05:36+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13810",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13810",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-29T23:56:31+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13809",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13809",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-29T23:53:48+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "ollama: v0.41.0-rc0",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-29T23:45:53+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13808",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13808",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-29T22:40:18+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -194,25 +238,14 @@
         }
       },
       {
-        "title": "llama.cpp: b13805",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13805",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-29T17:00:04+00:00",
+        "title": "Can Your Laptop Replace ChatGPT? Ollama's Co-Founder Explains",
+        "url": "https://www.youtube.com/watch?v=34rtpELmUQw",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-29T05:52:20Z",
         "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13804",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13804",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-29T16:38:57+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -224,17 +257,6 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
-        "title": "Can Your Laptop Replace ChatGPT? Ollama's Co-Founder Explains",
-        "url": "https://www.youtube.com/watch?v=34rtpELmUQw",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-29T05:52:20Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -260,17 +282,6 @@
         }
       },
       {
-        "title": "Show HN: ROCm and TheRock GFX Compatibility Tracker (PyTorch, vLLM, Ollama)",
-        "url": "https://rocm-matrix.veribulletin.com/",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-23T13:51:31Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
         "title": "Show HN: I built a custom inference engine for DeepSeek Flash 4.1 to beat vLLM",
         "url": "https://github.com/theogravity/white-whale",
         "source": "hn",
@@ -282,22 +293,11 @@
         }
       },
       {
-        "title": "vLLM: v0.36.0",
-        "url": "https://github.com/vllm-project/vllm/releases/tag/v0.36.0",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-25T10:21:27+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "Llamad – Web control plane for distributed llama.cpp (RPC-server) GPU clusters",
-        "url": "https://liquidcomputing.io/products/llamad/",
+        "title": "Show HN: ROCm and TheRock GFX Compatibility Tracker (PyTorch, vLLM, Ollama)",
+        "url": "https://rocm-matrix.veribulletin.com/",
         "source": "hn",
         "score": 1,
-        "published": "2026-12-22T19:52:54Z",
+        "published": "2026-12-23T13:51:31Z",
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
