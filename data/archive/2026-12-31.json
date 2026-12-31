@@ -1,0 +1,330 @@
+{
+  "generated_at": "2026-12-31T06:42:34.447086+00:00",
+  "sections": {
+    "model": [
+      {
+        "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+        "url": "https://kantiai.com/",
+        "source": "hn",
+        "score": 248,
+        "published": "2026-12-29T14:34:56Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 181 points)"
+        }
+      },
+      {
+        "title": "The state of Rust LLM inference",
+        "url": "https://news.ycombinator.com/item?id=51128386",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-31T03:48:26Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Upload your agent logs to accelerate open-source LLM research",
+        "url": "https://commontraces.org/",
+        "source": "hn",
+        "score": 951,
+        "published": "2026-12-21T19:52:37Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 362 points)"
+        }
+      },
+      {
+        "title": "NVIDIA open weight model Nemotron 4 reported to beat Claude Fable 5.2",
+        "url": "https://twitter.com/QadmiriOmar/status/2137953039151755546",
+        "source": "hn",
+        "score": 27,
+        "published": "2026-12-29T21:48:17Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 26 points)"
+        }
+      },
+      {
+        "title": "NearGPU: Open-weights models for OpenCode, Pi, fx on your local/remote GPUs",
+        "url": "https://neargpu.com/",
+        "source": "hn",
+        "score": 4,
+        "published": "2026-12-30T18:51:41Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
+        }
+      },
+      {
+        "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+        "url": "https://github.com/erfanzar/inferrex",
+        "source": "hn",
+        "score": 338,
+        "published": "2026-12-23T13:43:24Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 290 points)"
+        }
+      },
+      {
+        "title": "Show HN: Openloss – Benchmarking 172 open-weight base LLMs by compression",
+        "url": "https://openloss.com/",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-12-30T16:05:09Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+        }
+      },
+      {
+        "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+        "url": "https://github.com/italianconcerto/roguelm",
+        "source": "hn",
+        "score": 101,
+        "published": "2026-12-25T17:48:18Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
+        }
+      },
+      {
+        "title": "Ask HN: What does your local LLM setup look like?",
+        "url": "https://news.ycombinator.com/item?id=51081027",
+        "source": "hn",
+        "score": 9,
+        "published": "2026-12-28T02:54:36Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 8 points)"
+        }
+      },
+      {
+        "title": "We backdoored an open-weight model in a day",
+        "url": "https://quesma.com/blog/backdooring-open-weight-models/",
+        "source": "hn",
+        "score": 14,
+        "published": "2026-12-25T14:48:07Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 10 points)"
+        }
+      },
+      {
+        "title": "Show HN: DrawerLLM – Always-on local OpenAI-compatible LLM server for Android",
+        "url": "https://yazlabs.com/case-studies/drawerllm/",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-29T10:54:50Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Hugging Face's Local LLM Leaderboard",
+        "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+        "source": "hn",
+        "score": 17,
+        "published": "2026-12-22T21:33:48Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 17 points)"
+        }
+      }
+    ],
+    "security": [
+      {
+        "title": "Reakpoint – a prompt injection arena, try to jailbreak an LLM",
+        "url": "https://trybreakpoint.vercel.app",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-30T21:14:55Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "Prompt Injection Is (Sort of) a Policy Problem",
+        "url": "https://ianbarber.blog/2026/12/30/prompt-injection-is-sort-of-a-policy-problem/",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-30T17:26:22Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms",
+        "url": "https://github.com/anthod0/fast-prompt-guard",
+        "source": "hn",
+        "score": 16,
+        "published": "2026-12-24T16:04:57Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 11 points)"
+        }
+      },
+      {
+        "title": "Show HN: Argus Guard 4B – open guard model for prompt injection and jailbreaks",
+        "url": "https://github.com/Jalendar10/argus-guard",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-12-26T19:53:25Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "No prompt injection: bypassing Muse and Stripe payment guardrails",
+        "url": "https://trusources.ai/blog/spoofed-water-utility-stripe",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-27T17:25:05Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      }
+    ],
+    "harness": [
+      {
+        "title": "llama.cpp: b13851",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13851",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-31T06:42:26+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13852: openvino: resolve view inputs in SSM_CONV (#36373)",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13852",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-31T06:30:46+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13850",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13850",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-31T06:24:44+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "Compress Any LLM 3x in One Click, Near-Lossless, vLLM Successor",
+        "url": "https://github.com/NeuraCryption/SPECTRA_NEURACRYPTION",
+        "source": "hn",
+        "score": 5,
+        "published": "2026-12-30T18:11:07Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 5 points)"
+        }
+      },
+      {
+        "title": "Show HN: Oragon – Like Ollama, but for production and many requests at once",
+        "url": "https://github.com/OragonLabs/oragon-sdk",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-12-30T14:16:45Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+        }
+      },
+      {
+        "title": "Can Your Laptop Replace ChatGPT? Ollama's Co-Founder Explains",
+        "url": "https://www.youtube.com/watch?v=34rtpELmUQw",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-29T05:52:20Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "Stop LLM overthinking via log-odds early exit (1.74x vLLM speedup)",
+        "url": "https://github.com/Thoybur-Rohman/llm-overthinking",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-29T15:39:08Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Pendulum: Training-free personality tuning for local GGUF models",
+        "url": "https://github.com/Extraltodeus/PENDULUM",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-29T10:18:35Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "ollama: v0.41.0-rc1",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-30T01:05:36+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "ollama: v0.41.0-rc0",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-29T23:45:53+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "Show HN: Study1Central – Offline-first study workspace (BYOK AI or Ollama)",
+        "url": "https://study1central.pages.dev/",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-12-28T01:15:40Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+        }
+      },
+      {
+        "title": "Universal Llama.cpp Model Loader",
+        "url": "https://github.com/CosmicLaca/local_llama",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-24T16:24:26Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      }
+    ]
+  }
+}

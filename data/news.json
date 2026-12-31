@@ -1,23 +1,12 @@
 {
-  "generated_at": "2026-12-30T19:45:03.720836+00:00",
+  "generated_at": "2026-12-31T06:42:34.447086+00:00",
   "sections": {
     "model": [
-      {
-        "title": "NearGPU: Open-weights models for OpenCode, Pi, fx on your local/remote GPUs",
-        "url": "https://neargpu.com/",
-        "source": "hn",
-        "score": 4,
-        "published": "2026-12-30T18:51:41Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
-        }
-      },
       {
         "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
         "url": "https://kantiai.com/",
         "source": "hn",
-        "score": 244,
+        "score": 248,
         "published": "2026-12-29T14:34:56Z",
         "truthiness": {
           "label": "green",
@@ -25,14 +14,25 @@
         }
       },
       {
-        "title": "Show HN: Openloss – Benchmarking 172 open-weight base LLMs by compression",
-        "url": "https://openloss.com/",
+        "title": "The state of Rust LLM inference",
+        "url": "https://news.ycombinator.com/item?id=51128386",
         "source": "hn",
-        "score": 3,
-        "published": "2026-12-30T16:05:09Z",
+        "score": 1,
+        "published": "2026-12-31T03:48:26Z",
         "truthiness": {
           "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Upload your agent logs to accelerate open-source LLM research",
+        "url": "https://commontraces.org/",
+        "source": "hn",
+        "score": 951,
+        "published": "2026-12-21T19:52:37Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 362 points)"
         }
       },
       {
@@ -47,14 +47,14 @@
         }
       },
       {
-        "title": "Upload your agent logs to accelerate open-source LLM research",
-        "url": "https://commontraces.org/",
+        "title": "NearGPU: Open-weights models for OpenCode, Pi, fx on your local/remote GPUs",
+        "url": "https://neargpu.com/",
         "source": "hn",
-        "score": 950,
-        "published": "2026-12-21T19:52:37Z",
+        "score": 4,
+        "published": "2026-12-30T18:51:41Z",
         "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, well-corroborated (a Hacker News submission, 362 points)"
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
         }
       },
       {
@@ -66,6 +66,17 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 290 points)"
+        }
+      },
+      {
+        "title": "Show HN: Openloss – Benchmarking 172 open-weight base LLMs by compression",
+        "url": "https://openloss.com/",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-12-30T16:05:09Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
         }
       },
       {
@@ -91,17 +102,6 @@
         }
       },
       {
-        "title": "Show HN: DrawerLLM – Always-on local OpenAI-compatible LLM server for Android",
-        "url": "https://yazlabs.com/case-studies/drawerllm/",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-29T10:54:50Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
         "title": "We backdoored an open-weight model in a day",
         "url": "https://quesma.com/blog/backdooring-open-weight-models/",
         "source": "hn",
@@ -113,14 +113,14 @@
         }
       },
       {
-        "title": "VeXov – Zero-login chip-to-130kW-rack, photonics, and local LLM sizer",
-        "url": "https://www.vexov.app/",
+        "title": "Show HN: DrawerLLM – Always-on local OpenAI-compatible LLM server for Android",
+        "url": "https://yazlabs.com/case-studies/drawerllm/",
         "source": "hn",
-        "score": 2,
-        "published": "2026-12-28T02:19:09Z",
+        "score": 1,
+        "published": "2026-12-29T10:54:50Z",
         "truthiness": {
           "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
       {
@@ -136,6 +136,17 @@
       }
     ],
     "security": [
+      {
+        "title": "Reakpoint – a prompt injection arena, try to jailbreak an LLM",
+        "url": "https://trybreakpoint.vercel.app",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-30T21:14:55Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
       {
         "title": "Prompt Injection Is (Sort of) a Policy Problem",
         "url": "https://ianbarber.blog/2026/12/30/prompt-injection-is-sort-of-a-policy-problem/",
@@ -183,6 +194,39 @@
     ],
     "harness": [
       {
+        "title": "llama.cpp: b13851",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13851",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-31T06:42:26+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13852: openvino: resolve view inputs in SSM_CONV (#36373)",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13852",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-31T06:30:46+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13850",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13850",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-31T06:24:44+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
         "title": "Compress Any LLM 3x in One Click, Near-Lossless, vLLM Successor",
         "url": "https://github.com/NeuraCryption/SPECTRA_NEURACRYPTION",
         "source": "hn",
@@ -191,39 +235,6 @@
         "truthiness": {
           "label": "yellow",
           "reason": "Sober framing, moderate corroboration (a Hacker News submission, 5 points)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13842: server : wake the yield worker only when a task is queued (#36248)",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13842",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-30T19:18:00+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13840",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13840",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-30T19:17:28+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13841: speculative : add native DFly2 drafting for HY4 Flash (#35929)",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13841",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-30T19:11:11+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
@@ -238,11 +249,33 @@
         }
       },
       {
+        "title": "Can Your Laptop Replace ChatGPT? Ollama's Co-Founder Explains",
+        "url": "https://www.youtube.com/watch?v=34rtpELmUQw",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-29T05:52:20Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
         "title": "Stop LLM overthinking via log-odds early exit (1.74x vLLM speedup)",
         "url": "https://github.com/Thoybur-Rohman/llm-overthinking",
         "source": "hn",
         "score": 1,
         "published": "2026-12-29T15:39:08Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Pendulum: Training-free personality tuning for local GGUF models",
+        "url": "https://github.com/Extraltodeus/PENDULUM",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-29T10:18:35Z",
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
@@ -260,17 +293,6 @@
         }
       },
       {
-        "title": "Can Your Laptop Replace ChatGPT? Ollama's Co-Founder Explains",
-        "url": "https://www.youtube.com/watch?v=34rtpELmUQw",
-        "source": "hn",
-        "score": 2,
-        "published": "2026-12-29T05:52:20Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
-        }
-      },
-      {
         "title": "ollama: v0.41.0-rc0",
         "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc0",
         "source": "rss",
@@ -279,17 +301,6 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "Pendulum: Training-free personality tuning for local GGUF models",
-        "url": "https://github.com/Extraltodeus/PENDULUM",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-29T10:18:35Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
       {
