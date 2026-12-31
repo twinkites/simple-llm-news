@@ -4,29 +4,29 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Thu, 31 Dec 2026 06:42:34 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 19:59:43 +0000</lastBuildDate>
     <item>
-      <title>Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model</title>
-      <link>https://kantiai.com/</link>
-      <guid isPermaLink="false">https://kantiai.com/</guid>
+      <title>River-1-Base: 2.66T-parameter open-weight model</title>
+      <link>https://river.ai/river-1-base</link>
+      <guid isPermaLink="false">https://river.ai/river-1-base</guid>
       <category>model</category>
-      <pubDate>Tue, 29 Dec 2026 14:34:56 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 18:35:42 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
-      <title>The state of Rust LLM inference</title>
-      <link>https://news.ycombinator.com/item?id=51128386</link>
-      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51128386</guid>
+      <title>River-1-Base: a 2.66T-parameter open-weight model</title>
+      <link>https://twitter.com/river_ai_inc/status/2138699338805301254</link>
+      <guid isPermaLink="false">https://twitter.com/river_ai_inc/status/2138699338805301254</guid>
       <category>model</category>
-      <pubDate>Thu, 31 Dec 2026 03:48:26 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 19:10:04 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
-      <title>Upload your agent logs to accelerate open-source LLM research</title>
-      <link>https://commontraces.org/</link>
-      <guid isPermaLink="false">https://commontraces.org/</guid>
+      <title>Show HN: Neuro-symbolic MCP microkernel – 100% compliance on a local 14B LLM</title>
+      <link>https://github.com/1timnightingale/neuroSymbolic</link>
+      <guid isPermaLink="false">https://github.com/1timnightingale/neuroSymbolic</guid>
       <category>model</category>
-      <pubDate>Mon, 21 Dec 2026 19:52:37 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 15:01:48 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -38,14 +38,6 @@
       <source>hn</source>
     </item>
     <item>
-      <title>NearGPU: Open-weights models for OpenCode, Pi, fx on your local/remote GPUs</title>
-      <link>https://neargpu.com/</link>
-      <guid isPermaLink="false">https://neargpu.com/</guid>
-      <category>model</category>
-      <pubDate>Wed, 30 Dec 2026 18:51:41 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
       <link>https://github.com/erfanzar/inferrex</link>
       <guid isPermaLink="false">https://github.com/erfanzar/inferrex</guid>
@@ -54,11 +46,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: Openloss – Benchmarking 172 open-weight base LLMs by compression</title>
-      <link>https://openloss.com/</link>
-      <guid isPermaLink="false">https://openloss.com/</guid>
+      <title>Comparison of Local LLM Engines: Same Model, Same M4 Pro, 3x Faster</title>
+      <link>https://eitherway.io/posts/llm-engine-comparison/</link>
+      <guid isPermaLink="false">https://eitherway.io/posts/llm-engine-comparison/</guid>
       <category>model</category>
-      <pubDate>Wed, 30 Dec 2026 16:05:09 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 10:06:34 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>NearGPU: Open-weights models for OpenCode, Pi, fx on your local/remote GPUs</title>
+      <link>https://neargpu.com/</link>
+      <guid isPermaLink="false">https://neargpu.com/</guid>
+      <category>model</category>
+      <pubDate>Wed, 30 Dec 2026 18:51:41 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -70,35 +70,35 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)</title>
+      <link>https://github.com/thom-heinrich/piratecontextprotocol</link>
+      <guid isPermaLink="false">https://github.com/thom-heinrich/piratecontextprotocol</guid>
+      <category>model</category>
+      <pubDate>Tue, 22 Dec 2026 20:11:22 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>The state of Rust LLM inference</title>
+      <link>https://news.ycombinator.com/item?id=51128386</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51128386</guid>
+      <category>model</category>
+      <pubDate>Thu, 31 Dec 2026 03:48:26 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Show HN: Openloss – Benchmarking 172 open-weight base LLMs by compression</title>
+      <link>https://openloss.com/</link>
+      <guid isPermaLink="false">https://openloss.com/</guid>
+      <category>model</category>
+      <pubDate>Wed, 30 Dec 2026 16:05:09 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>Ask HN: What does your local LLM setup look like?</title>
       <link>https://news.ycombinator.com/item?id=51081027</link>
       <guid isPermaLink="false">https://news.ycombinator.com/item?id=51081027</guid>
       <category>model</category>
       <pubDate>Mon, 28 Dec 2026 02:54:36 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>We backdoored an open-weight model in a day</title>
-      <link>https://quesma.com/blog/backdooring-open-weight-models/</link>
-      <guid isPermaLink="false">https://quesma.com/blog/backdooring-open-weight-models/</guid>
-      <category>model</category>
-      <pubDate>Fri, 25 Dec 2026 14:48:07 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: DrawerLLM – Always-on local OpenAI-compatible LLM server for Android</title>
-      <link>https://yazlabs.com/case-studies/drawerllm/</link>
-      <guid isPermaLink="false">https://yazlabs.com/case-studies/drawerllm/</guid>
-      <category>model</category>
-      <pubDate>Tue, 29 Dec 2026 10:54:50 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Hugging Face&#x27;s Local LLM Leaderboard</title>
-      <link>https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard</link>
-      <guid isPermaLink="false">https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard</guid>
-      <category>model</category>
-      <pubDate>Tue, 22 Dec 2026 21:33:48 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -142,27 +142,27 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13851</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13851</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13851</guid>
+      <title>llama.cpp: b13876</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13876</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13876</guid>
       <category>harness</category>
-      <pubDate>Thu, 31 Dec 2026 06:42:26 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 18:55:38 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13852: openvino: resolve view inputs in SSM_CONV (#36373)</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13852</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13852</guid>
+      <title>llama.cpp: b13875</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13875</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13875</guid>
       <category>harness</category>
-      <pubDate>Thu, 31 Dec 2026 06:30:46 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 18:38:41 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
-      <title>llama.cpp: b13850</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13850</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13850</guid>
+      <title>llama.cpp: v1.3.0</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/v1.3.0</guid>
       <category>harness</category>
-      <pubDate>Thu, 31 Dec 2026 06:24:44 +0000</pubDate>
+      <pubDate>Thu, 31 Dec 2026 14:33:25 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -206,6 +206,14 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Show HN: Study1Central – Offline-first study workspace (BYOK AI or Ollama)</title>
+      <link>https://study1central.pages.dev/</link>
+      <guid isPermaLink="false">https://study1central.pages.dev/</guid>
+      <category>harness</category>
+      <pubDate>Mon, 28 Dec 2026 01:15:40 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>ollama: v0.41.0-rc1</title>
       <link>https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1</link>
       <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1</guid>
@@ -220,14 +228,6 @@
       <category>harness</category>
       <pubDate>Tue, 29 Dec 2026 23:45:53 +0000</pubDate>
       <source>rss</source>
-    </item>
-    <item>
-      <title>Show HN: Study1Central – Offline-first study workspace (BYOK AI or Ollama)</title>
-      <link>https://study1central.pages.dev/</link>
-      <guid isPermaLink="false">https://study1central.pages.dev/</guid>
-      <category>harness</category>
-      <pubDate>Mon, 28 Dec 2026 01:15:40 +0000</pubDate>
-      <source>hn</source>
     </item>
     <item>
       <title>Universal Llama.cpp Model Loader</title>
