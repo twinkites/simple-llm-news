@@ -4,7 +4,7 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 07:09:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 20:01:27 +0000</lastBuildDate>
     <item>
       <title>River-1-Base: 2.66T-parameter open-weight model</title>
       <link>https://river.ai/river-1-base</link>
@@ -22,14 +22,6 @@
       <source>hn</source>
     </item>
     <item>
-      <title>New Local LLM Application for Windows and macOS</title>
-      <link>https://aukenid.com/</link>
-      <guid isPermaLink="false">https://aukenid.com/</guid>
-      <category>model</category>
-      <pubDate>Fri, 01 Jan 2027 02:10:44 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>River-1-Base: a 2.66T-parameter open-weight model</title>
       <link>https://twitter.com/river_ai_inc/status/2138699338805301254</link>
       <guid isPermaLink="false">https://twitter.com/river_ai_inc/status/2138699338805301254</guid>
@@ -43,6 +35,14 @@
       <guid isPermaLink="false">https://github.com/erfanzar/inferrex</guid>
       <category>model</category>
       <pubDate>Wed, 23 Dec 2026 13:43:24 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>New Local LLM Application for Windows and macOS</title>
+      <link>https://aukenid.com/</link>
+      <guid isPermaLink="false">https://aukenid.com/</guid>
+      <category>model</category>
+      <pubDate>Fri, 01 Jan 2027 02:10:44 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -70,19 +70,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: Neuro-symbolic MCP microkernel – 100% compliance on a local 14B LLM</title>
-      <link>https://github.com/1timnightingale/neuroSymbolic</link>
-      <guid isPermaLink="false">https://github.com/1timnightingale/neuroSymbolic</guid>
-      <category>model</category>
-      <pubDate>Thu, 31 Dec 2026 15:01:48 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>NearGPU: Open-weights models for OpenCode, Pi, fx on your local/remote GPUs</title>
       <link>https://neargpu.com/</link>
       <guid isPermaLink="false">https://neargpu.com/</guid>
       <category>model</category>
       <pubDate>Wed, 30 Dec 2026 18:51:41 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Show HN: Neuro-symbolic MCP microkernel – 100% compliance on a local 14B LLM</title>
+      <link>https://github.com/1timnightingale/neuroSymbolic</link>
+      <guid isPermaLink="false">https://github.com/1timnightingale/neuroSymbolic</guid>
+      <category>model</category>
+      <pubDate>Thu, 31 Dec 2026 15:01:48 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -142,6 +142,30 @@
       <source>hn</source>
     </item>
     <item>
+      <title>llama.cpp: b13894: CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ (#36172)</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13894</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13894</guid>
+      <category>harness</category>
+      <pubDate>Fri, 01 Jan 2027 19:41:06 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13893</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13893</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13893</guid>
+      <category>harness</category>
+      <pubDate>Fri, 01 Jan 2027 19:04:22 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13888</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13888</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13888</guid>
+      <category>harness</category>
+      <pubDate>Fri, 01 Jan 2027 18:45:19 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
       <title>From Requests to Programs: Agent-Aware Scheduling in vLLM-Router</title>
       <link>https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling</link>
       <guid isPermaLink="false">https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling</guid>
@@ -150,35 +174,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13880</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13880</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13880</guid>
+      <title>ollama: v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183)</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3</guid>
       <category>harness</category>
-      <pubDate>Fri, 01 Jan 2027 04:22:57 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13879</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13879</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13879</guid>
-      <category>harness</category>
-      <pubDate>Fri, 01 Jan 2027 03:16:01 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13877</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13877</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13877</guid>
-      <category>harness</category>
-      <pubDate>Fri, 01 Jan 2027 02:56:30 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>ollama: v0.41.0-rc2: cmd/tui: delete whole characters from the selector filter (#21162)</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2</guid>
-      <category>harness</category>
-      <pubDate>Thu, 31 Dec 2026 23:15:50 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 10:59:28 +0000</pubDate>
       <source>rss</source>
     </item>
     <item>
@@ -188,6 +188,14 @@
       <category>harness</category>
       <pubDate>Wed, 30 Dec 2026 18:11:07 +0000</pubDate>
       <source>hn</source>
+    </item>
+    <item>
+      <title>ollama: v0.41.0-rc2: cmd/tui: delete whole characters from the selector filter (#21162)</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2</guid>
+      <category>harness</category>
+      <pubDate>Thu, 31 Dec 2026 23:15:50 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>Show HN: Oragon – Like Ollama, but for production and many requests at once</title>
@@ -228,14 +236,6 @@
       <category>harness</category>
       <pubDate>Tue, 29 Dec 2026 10:18:35 +0000</pubDate>
       <source>hn</source>
-    </item>
-    <item>
-      <title>ollama: v0.41.0-rc1</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1</guid>
-      <category>harness</category>
-      <pubDate>Wed, 30 Dec 2026 01:05:36 +0000</pubDate>
-      <source>rss</source>
     </item>
   </channel>
 </rss>

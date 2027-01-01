@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T07:09:13.009224+00:00",
+  "generated_at": "2027-01-01T20:01:27.184674+00:00",
   "sections": {
     "model": [
       {
         "title": "River-1-Base: 2.66T-parameter open-weight model",
         "url": "https://river.ai/river-1-base",
         "source": "hn",
-        "score": 779,
+        "score": 1041,
         "published": "2026-12-31T18:35:42Z",
         "truthiness": {
           "label": "green",
@@ -17,22 +17,11 @@
         "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
         "url": "https://kantiai.com/",
         "source": "hn",
-        "score": 254,
+        "score": 255,
         "published": "2026-12-29T14:34:56Z",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 254 points)"
-        }
-      },
-      {
-        "title": "New Local LLM Application for Windows and macOS",
-        "url": "https://aukenid.com/",
-        "source": "hn",
-        "score": 2,
-        "published": "2027-01-01T02:10:44Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -55,6 +44,17 @@
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, well-corroborated (a Hacker News submission, 290 points)"
+        }
+      },
+      {
+        "title": "New Local LLM Application for Windows and macOS",
+        "url": "https://aukenid.com/",
+        "source": "hn",
+        "score": 2,
+        "published": "2027-01-01T02:10:44Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
         }
       },
       {
@@ -91,17 +91,6 @@
         }
       },
       {
-        "title": "Show HN: Neuro-symbolic MCP microkernel – 100% compliance on a local 14B LLM",
-        "url": "https://github.com/1timnightingale/neuroSymbolic",
-        "source": "hn",
-        "score": 1,
-        "published": "2026-12-31T15:01:48Z",
-        "truthiness": {
-          "label": "red",
-          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
         "title": "NearGPU: Open-weights models for OpenCode, Pi, fx on your local/remote GPUs",
         "url": "https://neargpu.com/",
         "source": "hn",
@@ -110,6 +99,17 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
+        }
+      },
+      {
+        "title": "Show HN: Neuro-symbolic MCP microkernel – 100% compliance on a local 14B LLM",
+        "url": "https://github.com/1timnightingale/neuroSymbolic",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-31T15:01:48Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
         }
       },
       {
@@ -194,6 +194,39 @@
     ],
     "harness": [
       {
+        "title": "llama.cpp: b13894: CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ (#36172)",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13894",
+        "source": "rss",
+        "score": 0,
+        "published": "2027-01-01T19:41:06+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13893",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13893",
+        "source": "rss",
+        "score": 0,
+        "published": "2027-01-01T19:04:22+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13888",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13888",
+        "source": "rss",
+        "score": 0,
+        "published": "2027-01-01T18:45:19+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
         "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
         "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
         "source": "hn",
@@ -205,44 +238,11 @@
         }
       },
       {
-        "title": "llama.cpp: b13880",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13880",
+        "title": "ollama: v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183)",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3",
         "source": "rss",
         "score": 0,
-        "published": "2027-01-01T04:22:57+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13879",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13879",
-        "source": "rss",
-        "score": 0,
-        "published": "2027-01-01T03:16:01+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "llama.cpp: b13877",
-        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13877",
-        "source": "rss",
-        "score": 0,
-        "published": "2027-01-01T02:56:30+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
-        }
-      },
-      {
-        "title": "ollama: v0.41.0-rc2: cmd/tui: delete whole characters from the selector filter (#21162)",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-31T23:15:50+00:00",
+        "published": "2027-01-01T10:59:28+00:00",
         "truthiness": {
           "label": "green",
           "reason": "Sober framing, official release feed (an official release feed)"
@@ -257,6 +257,17 @@
         "truthiness": {
           "label": "yellow",
           "reason": "Sober framing, moderate corroboration (a Hacker News submission, 5 points)"
+        }
+      },
+      {
+        "title": "ollama: v0.41.0-rc2: cmd/tui: delete whole characters from the selector filter (#21162)",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-31T23:15:50+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
         }
       },
       {
@@ -312,17 +323,6 @@
         "truthiness": {
           "label": "red",
           "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
-        }
-      },
-      {
-        "title": "ollama: v0.41.0-rc1",
-        "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc1",
-        "source": "rss",
-        "score": 0,
-        "published": "2026-12-30T01:05:36+00:00",
-        "truthiness": {
-          "label": "green",
-          "reason": "Sober framing, official release feed (an official release feed)"
         }
       }
     ]
