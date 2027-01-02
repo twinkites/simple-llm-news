@@ -1,0 +1,341 @@
+{
+  "generated_at": "2027-01-02T06:42:09.295334+00:00",
+  "sections": {
+    "model": [
+      {
+        "title": "River-1-Base: 2.66T-parameter open-weight model",
+        "url": "https://river.ai/river-1-base",
+        "source": "hn",
+        "score": 1099,
+        "published": "2026-12-31T18:35:42Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 82 points)"
+        }
+      },
+      {
+        "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+        "url": "https://kantiai.com/",
+        "source": "hn",
+        "score": 257,
+        "published": "2026-12-29T14:34:56Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 254 points)"
+        }
+      },
+      {
+        "title": "Mosaic: Open-weight, No-limit Hold'em Model",
+        "url": "https://github.com/icosalab/mosaic-poker",
+        "source": "hn",
+        "score": 2,
+        "published": "2027-01-01T21:51:51Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "River-1-Base: a 2.66T-parameter open-weight model",
+        "url": "https://twitter.com/river_ai_inc/status/2138699338805301254",
+        "source": "hn",
+        "score": 7,
+        "published": "2026-12-31T19:10:04Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
+        }
+      },
+      {
+        "title": "NVIDIA open weight model Nemotron 4 reported to beat Claude Fable 5.2",
+        "url": "https://twitter.com/QadmiriOmar/status/2137953039151755546",
+        "source": "hn",
+        "score": 28,
+        "published": "2026-12-29T21:48:17Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 26 points)"
+        }
+      },
+      {
+        "title": "Show HN: Rogue – Edit open-weight language models without using a refusal vector",
+        "url": "https://github.com/italianconcerto/roguelm",
+        "source": "hn",
+        "score": 101,
+        "published": "2026-12-25T17:48:18Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
+        }
+      },
+      {
+        "title": "New Local LLM Application for Windows and macOS",
+        "url": "https://aukenid.com/",
+        "source": "hn",
+        "score": 2,
+        "published": "2027-01-01T02:10:44Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "Ask HN: How to use left over tokens of LLM subscriptions",
+        "url": "https://news.ycombinator.com/item?id=51053043",
+        "source": "hn",
+        "score": 52,
+        "published": "2026-12-25T19:42:37Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 52 points)"
+        }
+      },
+      {
+        "title": "NearGPU: Open-weights models for OpenCode, Pi, fx on your local/remote GPUs",
+        "url": "https://neargpu.com/",
+        "source": "hn",
+        "score": 4,
+        "published": "2026-12-30T18:51:41Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 4 points)"
+        }
+      },
+      {
+        "title": "Show HN: Neuro-symbolic MCP microkernel – 100% compliance on a local 14B LLM",
+        "url": "https://github.com/1timnightingale/neuroSymbolic",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-31T15:01:48Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Show HN: Openloss – Benchmarking 172 open-weight base LLMs by compression",
+        "url": "https://openloss.com/",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-12-30T16:05:09Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+        }
+      },
+      {
+        "title": "Comparison of Local LLM Engines: Same Model, Same M4 Pro, 3x Faster",
+        "url": "https://eitherway.io/posts/llm-engine-comparison/",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-31T10:06:34Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      }
+    ],
+    "security": [
+      {
+        "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+        "url": "https://news.ycombinator.com/item?id=51153304",
+        "source": "hn",
+        "score": 36,
+        "published": "2027-01-01T22:47:43Z",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, well-corroborated (a Hacker News submission, 36 points)"
+        }
+      },
+      {
+        "title": "Reakpoint – a prompt injection arena, try to jailbreak an LLM",
+        "url": "https://trybreakpoint.vercel.app",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-30T21:14:55Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "Prompt Injection Is (Sort of) a Policy Problem",
+        "url": "https://ianbarber.blog/2026/12/30/prompt-injection-is-sort-of-a-policy-problem/",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-30T17:26:22Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms",
+        "url": "https://github.com/anthod0/fast-prompt-guard",
+        "source": "hn",
+        "score": 16,
+        "published": "2026-12-24T16:04:57Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 11 points)"
+        }
+      },
+      {
+        "title": "Show HN: Argus Guard 4B – open guard model for prompt injection and jailbreaks",
+        "url": "https://github.com/Jalendar10/argus-guard",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-12-26T19:53:25Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "No prompt injection: bypassing Muse and Stripe payment guardrails",
+        "url": "https://trusources.ai/blog/spoofed-water-utility-stripe",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-27T17:25:05Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      }
+    ],
+    "harness": [
+      {
+        "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+        "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+        "source": "hn",
+        "score": 17,
+        "published": "2027-01-01T01:24:45Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 16 points)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13897",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13897",
+        "source": "rss",
+        "score": 0,
+        "published": "2027-01-01T22:43:51+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13895",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13895",
+        "source": "rss",
+        "score": 0,
+        "published": "2027-01-01T21:57:01+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "llama.cpp: b13894",
+        "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13894",
+        "source": "rss",
+        "score": 0,
+        "published": "2027-01-01T21:34:51+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "ollama: v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183)",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc3",
+        "source": "rss",
+        "score": 0,
+        "published": "2027-01-01T10:59:28+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "Compress Any LLM 3x in One Click, Near-Lossless, vLLM Successor",
+        "url": "https://github.com/NeuraCryption/SPECTRA_NEURACRYPTION",
+        "source": "hn",
+        "score": 5,
+        "published": "2026-12-30T18:11:07Z",
+        "truthiness": {
+          "label": "yellow",
+          "reason": "Sober framing, moderate corroboration (a Hacker News submission, 5 points)"
+        }
+      },
+      {
+        "title": "Show HN: Oragon – Like Ollama, but for production and many requests at once",
+        "url": "https://github.com/OragonLabs/oragon-sdk",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-12-30T14:16:45Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+        }
+      },
+      {
+        "title": "ollama: v0.41.0-rc2: cmd/tui: delete whole characters from the selector filter (#21162)",
+        "url": "https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2",
+        "source": "rss",
+        "score": 0,
+        "published": "2026-12-31T23:15:50+00:00",
+        "truthiness": {
+          "label": "green",
+          "reason": "Sober framing, official release feed (an official release feed)"
+        }
+      },
+      {
+        "title": "Can Your Laptop Replace ChatGPT? Ollama's Co-Founder Explains",
+        "url": "https://www.youtube.com/watch?v=34rtpELmUQw",
+        "source": "hn",
+        "score": 2,
+        "published": "2026-12-29T05:52:20Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 2 points)"
+        }
+      },
+      {
+        "title": "Show HN: Study1Central – Offline-first study workspace (BYOK AI or Ollama)",
+        "url": "https://study1central.pages.dev/",
+        "source": "hn",
+        "score": 3,
+        "published": "2026-12-28T01:15:40Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 3 points)"
+        }
+      },
+      {
+        "title": "Stop LLM overthinking via log-odds early exit (1.74x vLLM speedup)",
+        "url": "https://github.com/Thoybur-Rohman/llm-overthinking",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-29T15:39:08Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      },
+      {
+        "title": "Pendulum: Training-free personality tuning for local GGUF models",
+        "url": "https://github.com/Extraltodeus/PENDULUM",
+        "source": "hn",
+        "score": 1,
+        "published": "2026-12-29T10:18:35Z",
+        "truthiness": {
+          "label": "red",
+          "reason": "Sober framing but low corroboration (a Hacker News submission, 1 points)"
+        }
+      }
+    ]
+  }
+}

@@ -4,7 +4,7 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Fri, 01 Jan 2027 20:01:27 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 06:42:09 +0000</lastBuildDate>
     <item>
       <title>River-1-Base: 2.66T-parameter open-weight model</title>
       <link>https://river.ai/river-1-base</link>
@@ -22,27 +22,19 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Mosaic: Open-weight, No-limit Hold&#x27;em Model</title>
+      <link>https://github.com/icosalab/mosaic-poker</link>
+      <guid isPermaLink="false">https://github.com/icosalab/mosaic-poker</guid>
+      <category>model</category>
+      <pubDate>Fri, 01 Jan 2027 21:51:51 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>River-1-Base: a 2.66T-parameter open-weight model</title>
       <link>https://twitter.com/river_ai_inc/status/2138699338805301254</link>
       <guid isPermaLink="false">https://twitter.com/river_ai_inc/status/2138699338805301254</guid>
       <category>model</category>
       <pubDate>Thu, 31 Dec 2026 19:10:04 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB</title>
-      <link>https://github.com/erfanzar/inferrex</link>
-      <guid isPermaLink="false">https://github.com/erfanzar/inferrex</guid>
-      <category>model</category>
-      <pubDate>Wed, 23 Dec 2026 13:43:24 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>New Local LLM Application for Windows and macOS</title>
-      <link>https://aukenid.com/</link>
-      <guid isPermaLink="false">https://aukenid.com/</guid>
-      <category>model</category>
-      <pubDate>Fri, 01 Jan 2027 02:10:44 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -54,19 +46,27 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: Give any Web-LLM read/write access to your stuff with just a link (PCP)</title>
-      <link>https://github.com/thom-heinrich/piratecontextprotocol</link>
-      <guid isPermaLink="false">https://github.com/thom-heinrich/piratecontextprotocol</guid>
-      <category>model</category>
-      <pubDate>Tue, 22 Dec 2026 20:11:22 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Show HN: Rogue – Edit open-weight language models without using a refusal vector</title>
       <link>https://github.com/italianconcerto/roguelm</link>
       <guid isPermaLink="false">https://github.com/italianconcerto/roguelm</guid>
       <category>model</category>
       <pubDate>Fri, 25 Dec 2026 17:48:18 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>New Local LLM Application for Windows and macOS</title>
+      <link>https://aukenid.com/</link>
+      <guid isPermaLink="false">https://aukenid.com/</guid>
+      <category>model</category>
+      <pubDate>Fri, 01 Jan 2027 02:10:44 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Ask HN: How to use left over tokens of LLM subscriptions</title>
+      <link>https://news.ycombinator.com/item?id=51053043</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51053043</guid>
+      <category>model</category>
+      <pubDate>Fri, 25 Dec 2026 19:42:37 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -86,6 +86,14 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Show HN: Openloss – Benchmarking 172 open-weight base LLMs by compression</title>
+      <link>https://openloss.com/</link>
+      <guid isPermaLink="false">https://openloss.com/</guid>
+      <category>model</category>
+      <pubDate>Wed, 30 Dec 2026 16:05:09 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>Comparison of Local LLM Engines: Same Model, Same M4 Pro, 3x Faster</title>
       <link>https://eitherway.io/posts/llm-engine-comparison/</link>
       <guid isPermaLink="false">https://eitherway.io/posts/llm-engine-comparison/</guid>
@@ -94,11 +102,11 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: Openloss – Benchmarking 172 open-weight base LLMs by compression</title>
-      <link>https://openloss.com/</link>
-      <guid isPermaLink="false">https://openloss.com/</guid>
-      <category>model</category>
-      <pubDate>Wed, 30 Dec 2026 16:05:09 +0000</pubDate>
+      <title>Claude fraud modules use prompt injection to deter agents from doing writeups</title>
+      <link>https://news.ycombinator.com/item?id=51153304</link>
+      <guid isPermaLink="false">https://news.ycombinator.com/item?id=51153304</guid>
+      <category>security</category>
+      <pubDate>Fri, 01 Jan 2027 22:47:43 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -142,36 +150,36 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13894: CUDA: use aligned 32-bit loads for MXFP4 in MMVQ and MMQ (#36172)</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13894</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13894</guid>
-      <category>harness</category>
-      <pubDate>Fri, 01 Jan 2027 19:41:06 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13893</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13893</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13893</guid>
-      <category>harness</category>
-      <pubDate>Fri, 01 Jan 2027 19:04:22 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13888</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13888</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13888</guid>
-      <category>harness</category>
-      <pubDate>Fri, 01 Jan 2027 18:45:19 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
       <title>From Requests to Programs: Agent-Aware Scheduling in vLLM-Router</title>
       <link>https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling</link>
       <guid isPermaLink="false">https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling</guid>
       <category>harness</category>
       <pubDate>Fri, 01 Jan 2027 01:24:45 +0000</pubDate>
       <source>hn</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13897</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13897</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13897</guid>
+      <category>harness</category>
+      <pubDate>Fri, 01 Jan 2027 22:43:51 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13895</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13895</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13895</guid>
+      <category>harness</category>
+      <pubDate>Fri, 01 Jan 2027 21:57:01 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13894</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13894</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13894</guid>
+      <category>harness</category>
+      <pubDate>Fri, 01 Jan 2027 21:34:51 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>ollama: v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183)</title>
@@ -190,20 +198,20 @@
       <source>hn</source>
     </item>
     <item>
-      <title>ollama: v0.41.0-rc2: cmd/tui: delete whole characters from the selector filter (#21162)</title>
-      <link>https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2</link>
-      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2</guid>
-      <category>harness</category>
-      <pubDate>Thu, 31 Dec 2026 23:15:50 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
       <title>Show HN: Oragon – Like Ollama, but for production and many requests at once</title>
       <link>https://github.com/OragonLabs/oragon-sdk</link>
       <guid isPermaLink="false">https://github.com/OragonLabs/oragon-sdk</guid>
       <category>harness</category>
       <pubDate>Wed, 30 Dec 2026 14:16:45 +0000</pubDate>
       <source>hn</source>
+    </item>
+    <item>
+      <title>ollama: v0.41.0-rc2: cmd/tui: delete whole characters from the selector filter (#21162)</title>
+      <link>https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2</link>
+      <guid isPermaLink="false">https://github.com/ollama/ollama/releases/tag/v0.41.0-rc2</guid>
+      <category>harness</category>
+      <pubDate>Thu, 31 Dec 2026 23:15:50 +0000</pubDate>
+      <source>rss</source>
     </item>
     <item>
       <title>Can Your Laptop Replace ChatGPT? Ollama&#x27;s Co-Founder Explains</title>
@@ -214,19 +222,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Stop LLM overthinking via log-odds early exit (1.74x vLLM speedup)</title>
-      <link>https://github.com/Thoybur-Rohman/llm-overthinking</link>
-      <guid isPermaLink="false">https://github.com/Thoybur-Rohman/llm-overthinking</guid>
-      <category>harness</category>
-      <pubDate>Tue, 29 Dec 2026 15:39:08 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Show HN: Study1Central – Offline-first study workspace (BYOK AI or Ollama)</title>
       <link>https://study1central.pages.dev/</link>
       <guid isPermaLink="false">https://study1central.pages.dev/</guid>
       <category>harness</category>
       <pubDate>Mon, 28 Dec 2026 01:15:40 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Stop LLM overthinking via log-odds early exit (1.74x vLLM speedup)</title>
+      <link>https://github.com/Thoybur-Rohman/llm-overthinking</link>
+      <guid isPermaLink="false">https://github.com/Thoybur-Rohman/llm-overthinking</guid>
+      <category>harness</category>
+      <pubDate>Tue, 29 Dec 2026 15:39:08 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
