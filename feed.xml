@@ -4,7 +4,7 @@
     <title>Simple News</title>
     <link>https://twinkites.github.io/simple-llm-news/</link>
     <description>Local open-weight model news, security news, and harness news.</description>
-    <lastBuildDate>Sat, 02 Jan 2027 06:42:09 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 18:34:43 +0000</lastBuildDate>
     <item>
       <title>River-1-Base: 2.66T-parameter open-weight model</title>
       <link>https://river.ai/river-1-base</link>
@@ -22,19 +22,19 @@
       <source>hn</source>
     </item>
     <item>
+      <title>Show HN: Stem Fission, a new music source separation model</title>
+      <link>https://github.com/facebookresearch/stem-fission</link>
+      <guid isPermaLink="false">https://github.com/facebookresearch/stem-fission</guid>
+      <category>model</category>
+      <pubDate>Mon, 28 Dec 2026 21:28:47 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
       <title>Mosaic: Open-weight, No-limit Hold&#x27;em Model</title>
       <link>https://github.com/icosalab/mosaic-poker</link>
       <guid isPermaLink="false">https://github.com/icosalab/mosaic-poker</guid>
       <category>model</category>
       <pubDate>Fri, 01 Jan 2027 21:51:51 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>River-1-Base: a 2.66T-parameter open-weight model</title>
-      <link>https://twitter.com/river_ai_inc/status/2138699338805301254</link>
-      <guid isPermaLink="false">https://twitter.com/river_ai_inc/status/2138699338805301254</guid>
-      <category>model</category>
-      <pubDate>Thu, 31 Dec 2026 19:10:04 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -54,11 +54,27 @@
       <source>hn</source>
     </item>
     <item>
-      <title>New Local LLM Application for Windows and macOS</title>
-      <link>https://aukenid.com/</link>
-      <guid isPermaLink="false">https://aukenid.com/</guid>
+      <title>OWASP LLM v2.0 and NIST AI 600-1 vendor procurement kit and CLI</title>
+      <link>https://github.com/Aligned-Institute/owasp-llm-procurement-checklist</link>
+      <guid isPermaLink="false">https://github.com/Aligned-Institute/owasp-llm-procurement-checklist</guid>
       <category>model</category>
-      <pubDate>Fri, 01 Jan 2027 02:10:44 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 20:15:36 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>River-1-Base: a 2.66T-parameter open-weight model</title>
+      <link>https://twitter.com/river_ai_inc/status/2138699338805301254</link>
+      <guid isPermaLink="false">https://twitter.com/river_ai_inc/status/2138699338805301254</guid>
+      <category>model</category>
+      <pubDate>Thu, 31 Dec 2026 19:10:04 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>The Grug Brained AI-Developer: An LLM Appendix (2025)</title>
+      <link>https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</link>
+      <guid isPermaLink="false">https://blog.remote-mcp.com/p/the-grug-brained-ai-developer-an-e3a</guid>
+      <category>model</category>
+      <pubDate>Fri, 25 Dec 2026 14:59:14 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -70,35 +86,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>NearGPU: Open-weights models for OpenCode, Pi, fx on your local/remote GPUs</title>
-      <link>https://neargpu.com/</link>
-      <guid isPermaLink="false">https://neargpu.com/</guid>
+      <title>Rust&#x27;s LLM policy doesn&#x27;t work</title>
+      <link>https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/</link>
+      <guid isPermaLink="false">https://txt.ltdk.xyz/rusts-llm-policy-doesnt-work/</guid>
       <category>model</category>
-      <pubDate>Wed, 30 Dec 2026 18:51:41 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 14:29:52 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
-      <title>Show HN: Neuro-symbolic MCP microkernel – 100% compliance on a local 14B LLM</title>
-      <link>https://github.com/1timnightingale/neuroSymbolic</link>
-      <guid isPermaLink="false">https://github.com/1timnightingale/neuroSymbolic</guid>
+      <title>New Local LLM Application for Windows and macOS</title>
+      <link>https://aukenid.com/</link>
+      <guid isPermaLink="false">https://aukenid.com/</guid>
       <category>model</category>
-      <pubDate>Thu, 31 Dec 2026 15:01:48 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Show HN: Openloss – Benchmarking 172 open-weight base LLMs by compression</title>
-      <link>https://openloss.com/</link>
-      <guid isPermaLink="false">https://openloss.com/</guid>
-      <category>model</category>
-      <pubDate>Wed, 30 Dec 2026 16:05:09 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
-      <title>Comparison of Local LLM Engines: Same Model, Same M4 Pro, 3x Faster</title>
-      <link>https://eitherway.io/posts/llm-engine-comparison/</link>
-      <guid isPermaLink="false">https://eitherway.io/posts/llm-engine-comparison/</guid>
-      <category>model</category>
-      <pubDate>Thu, 31 Dec 2026 10:06:34 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 02:10:44 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -118,19 +118,19 @@
       <source>hn</source>
     </item>
     <item>
-      <title>Prompt Injection Is (Sort of) a Policy Problem</title>
-      <link>https://ianbarber.blog/2026/12/30/prompt-injection-is-sort-of-a-policy-problem/</link>
-      <guid isPermaLink="false">https://ianbarber.blog/2026/12/30/prompt-injection-is-sort-of-a-policy-problem/</guid>
-      <category>security</category>
-      <pubDate>Wed, 30 Dec 2026 17:26:22 +0000</pubDate>
-      <source>hn</source>
-    </item>
-    <item>
       <title>Show HN: A 1.15 MB prompt injection model in TypeScript that runs in 0.15ms</title>
       <link>https://github.com/anthod0/fast-prompt-guard</link>
       <guid isPermaLink="false">https://github.com/anthod0/fast-prompt-guard</guid>
       <category>security</category>
       <pubDate>Thu, 24 Dec 2026 16:04:57 +0000</pubDate>
+      <source>hn</source>
+    </item>
+    <item>
+      <title>Prompt Injection Is (Sort of) a Policy Problem</title>
+      <link>https://ianbarber.blog/2026/12/30/prompt-injection-is-sort-of-a-policy-problem/</link>
+      <guid isPermaLink="false">https://ianbarber.blog/2026/12/30/prompt-injection-is-sort-of-a-policy-problem/</guid>
+      <category>security</category>
+      <pubDate>Wed, 30 Dec 2026 17:26:22 +0000</pubDate>
       <source>hn</source>
     </item>
     <item>
@@ -150,6 +150,30 @@
       <source>hn</source>
     </item>
     <item>
+      <title>llama.cpp: b13920</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13920</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13920</guid>
+      <category>harness</category>
+      <pubDate>Sat, 02 Jan 2027 18:30:17 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13918</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13918</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13918</guid>
+      <category>harness</category>
+      <pubDate>Sat, 02 Jan 2027 17:02:41 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
+      <title>llama.cpp: b13917</title>
+      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13917</link>
+      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13917</guid>
+      <category>harness</category>
+      <pubDate>Sat, 02 Jan 2027 15:36:24 +0000</pubDate>
+      <source>rss</source>
+    </item>
+    <item>
       <title>From Requests to Programs: Agent-Aware Scheduling in vLLM-Router</title>
       <link>https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling</link>
       <guid isPermaLink="false">https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling</guid>
@@ -158,28 +182,12 @@
       <source>hn</source>
     </item>
     <item>
-      <title>llama.cpp: b13897</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13897</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13897</guid>
+      <title>Compress Any LLM 3x in One Click, Near-Lossless, vLLM Successor</title>
+      <link>https://github.com/NeuraCryption/SPECTRA_NEURACRYPTION</link>
+      <guid isPermaLink="false">https://github.com/NeuraCryption/SPECTRA_NEURACRYPTION</guid>
       <category>harness</category>
-      <pubDate>Fri, 01 Jan 2027 22:43:51 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13895</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13895</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13895</guid>
-      <category>harness</category>
-      <pubDate>Fri, 01 Jan 2027 21:57:01 +0000</pubDate>
-      <source>rss</source>
-    </item>
-    <item>
-      <title>llama.cpp: b13894</title>
-      <link>https://github.com/ggml-org/llama.cpp/releases/tag/b13894</link>
-      <guid isPermaLink="false">https://github.com/ggml-org/llama.cpp/releases/tag/b13894</guid>
-      <category>harness</category>
-      <pubDate>Fri, 01 Jan 2027 21:34:51 +0000</pubDate>
-      <source>rss</source>
+      <pubDate>Wed, 30 Dec 2026 18:11:07 +0000</pubDate>
+      <source>hn</source>
     </item>
     <item>
       <title>ollama: v0.41.0-rc3: app: fix upgrades with Move to Applications on macOS (#21183)</title>
@@ -188,14 +196,6 @@
       <category>harness</category>
       <pubDate>Fri, 01 Jan 2027 10:59:28 +0000</pubDate>
       <source>rss</source>
-    </item>
-    <item>
-      <title>Compress Any LLM 3x in One Click, Near-Lossless, vLLM Successor</title>
-      <link>https://github.com/NeuraCryption/SPECTRA_NEURACRYPTION</link>
-      <guid isPermaLink="false">https://github.com/NeuraCryption/SPECTRA_NEURACRYPTION</guid>
-      <category>harness</category>
-      <pubDate>Wed, 30 Dec 2026 18:11:07 +0000</pubDate>
-      <source>hn</source>
     </item>
     <item>
       <title>Show HN: Oragon – Like Ollama, but for production and many requests at once</title>
